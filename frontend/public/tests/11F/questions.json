@@ -1,0 +1,1336 @@
+[
+  {
+    "id": 1,
+    "question": "Enumeraţi care din reacţiile de biotransformare se referă la reacţii de conjugare a barbituricelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acetilarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucuronconjugarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metilarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Determinați hipnoticele barbiturice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Barbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentobarbital",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Enumerați barbituricele cu acțiune anestezică generală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Amobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hexobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metohexital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiopental",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Enumerați barbituricele cu durata lungă de acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ciclobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hexobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mefobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Secobarbital",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectaţi care hipnotice au postacţiune mai accentuată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Barbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ciclobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Identificați indicațiile pentru administrarea fenobarbitalului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Coprostază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colestază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperbilirubinemie neconjugată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipobilirubinemie neconjugată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Icter nuclear",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Stabiliți efectele ce le manifestă fenobarbitalul în doze mici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Anestezic local",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiaritmic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihistaminic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativ",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Numiţi simptomele principale ale intoxicaţiei cu barbiturice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diminuarea excitaţiei reflexe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excitaţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stare comatoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tahipnee",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Determinați simptomele clinice la intoxicația ușoară cu barbiturice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Excitație",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colaps",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipsa dereglărilor respiratorii și cardiovasculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Somnolență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Respirație aritmică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Marcaţi ce efecte pot apărea la utilizarea îndelungată a barbituricelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dependenţă medicamentoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dereglări extrapiramidale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Idiosincrazie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aritmii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toleranţă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Marcaţi contraidicațiile la utilizarea barbituricelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insuficiența hepatică severă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insuficiența renală severă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insuficiența respiratorie avansată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Determinați particularitățile acțiunii etanolului asupra stomacului în concentrația de 3-12%:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Crește secreția gastrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scade secreția gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește aciditatea totală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Crește conținutul de HCI",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Micșorează aciditatea totală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Marcați particularitățile acțiunii etanolului asupra stomacului în concentrația de 25-50%:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Inhibă secreția gastrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipoproducție de mucus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperproducție de mucus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Crește secreția gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acțiune cauterizantă asupra mucoasei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Precizați cum influenţează alcoolul etilic în concentraţii mari (40% şi mai mult) asupra funcţiilor stomacului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Intensifică producţia mucusului de către glandele gastrice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează secreţia glandelor gastrice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimă activitatea digestivă a sucului gastric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă spasm piloric şi diminuiază activitatea motorie a stomacului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă relaxarea pilorului şi măreşte activitatea motorie a stomacului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Menționați în ce scopuri se foloseşte alcoolul etilic în practica terapeutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În calitate de remediu iritant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În calitate de antiseptic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru tratarea intoxicaţiilor cu metanol şi etilenglicol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca remediu anestezic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca preparat antişoc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Selectați particularitățile influenței etanolului asupra termoreglării:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vasoconstricție cutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea termolizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilatație cutanată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu influețează asupra termoreglării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea termolizei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Marcați particularitățile acțiunii etanolului asupra sistemului uroexcretor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creșterea diurezei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea reabsorbției tubulare de apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiposecreția hormonului antidiuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Micșorarea diurezei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipersecreția hormonului antidiuretic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați grupele de preparate psihoanaleptice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Analeptice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antidepresive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excitante ale SNC",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nootrope",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tranchilizante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Menționați grupele de preparate stimulante ale funcției SNC:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adaptogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nootrope",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Analeptice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sedative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tranchilizante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Determinați în ce constă mecanismul de acţiune al metilxatinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Inhibă MAO",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blochează receptorii adenozinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă fosfodiesteraza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează fosfodiesteraza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Identificați indicațiile metilxantinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Angor pectoral",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tahiaritmii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertireoidism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Migrenă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Enumerați contraindicațiile pentru administrarea metilxantinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cardiopatia ischemică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aritmii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anxietate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insomnie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Evidențiați contraindicațiile administrării inhibitorilor MAO:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Depresie cu agitație sau excitație",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Afecțuni hepatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vârsta înaintată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Evidențiați preparatele nootrope:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acid gamma-aminobutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aniracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Piracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicaţi care din medicamentele enumerate mai jos se referă la nootrope:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mianserină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piritinol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trazodon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aniracetam",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Marcați preparatele nootrope reprezentanți ai derivaților GABA:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acid salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid gama-aminobutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxibat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenibut",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid nicotinoil gama-aminobutiric",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Menționați derivații de pirolidonă din generația II-a:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Piracetam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aniracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxiracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Etiracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nefiracetam",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Notați preparatele cerebrovasculare ce posedă acțiune nootropă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vinpocetina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cinarizina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentoxifilina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Remantadina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lovastatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Menționați efectele farmacologice al nootropelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Efect timoleptic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sporesc reabilitarea bolnavilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efect sedativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efect antipsihotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cresc adaptarea organismului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Precizați indicațiile pentru administrarea nootropelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Encefalopatii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stări ale insuficienței cerebrovasculare cronice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcoolism cronic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Psihoze endogene cu neliniște și agitații",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cerebroastenie de diversă geneză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicaţi spectrul de acţiune al piracetamului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Efect miorelaxant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efect diuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efect anxiolitic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Îmbunătăţește memoria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Crește adaptarea organismului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Numiți preparatele din Gingo Biloba:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Memoplant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bilobil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanacan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gingobil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Panax",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Precizați grupele de stimulante generale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulantele medulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulantele bulbare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plante tonizante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Plante adaptogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pantocrin",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Menționați efectele farmacologice survenite la administrarea tonizantelor generale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reduc modificările nefavorabile ale metabolismului în reacțiile de stres",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sindromul parkinsonian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Preîntâmpină epuizarea sistemului hipofiză-medulosuprarenale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Măresc treptat și moderat performanța fizică și psihică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cresc moderat rezistența la factorii exogeni nefavorabili",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicaţi spectrul de acţiune al tonizantelor generale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Efect anticonvulsivant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşte performanţa de muncă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Amplifică şi intensifică reacţiile motorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efect antipsihotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşte funcţia analizatorilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Determinați care din preparatele enumerate mai jos se referă la antidepresivele biciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Citalopram",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nortriptilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trazodonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sertralină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Imipramină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Indicaţi care din preparatele enumerate mai jos se referă la antidepresivele triciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Amitriptilină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nortriptilină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trazodonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fluoracizină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Imipramină",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q37_option5.png"
+      }
+    ],
+    "source_page": 14,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Indicaţi spectrul de acţiune al antidepresivelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Blochează receptorii serotoninergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blochează adrenoreceptorii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează receptorii serotoninergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează sistemul GABA-ergic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă sistemul GABA-ergic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  }
+]

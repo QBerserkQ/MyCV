@@ -1,0 +1,916 @@
+[
+  {
+    "id": 1,
+    "question": "Alegeți afirmația corectă cu privire la biosinteza eicosanoizilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acidul arahidonic este eliberat sub acțiunea fosfolipazei A₂ din fosfolipidele membranare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc numai în celulele sistemului nervos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "După biosinteză prostaglandinele sunt stocate în celule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul arahidonic este eliberat sub acțiunea fosfolipazei C din trigliceridele membranare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în glandele endocrine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Alegeți afirmația corectă cu privire la biosinteza eicosanoizilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Leucotrienele sunt produse din endoperoxizi ai prostaglandinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aspirină activează ciclooxigenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza prostaciclinei predomină în sistemul nervos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tipurile de prostaglandine sintetizate sunt aceleași în toate țesuturile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina inhibă sinteza prostaglandinelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Biosinteza eicosanoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acidul arahidonic este eliberat sub acţiunea fosfolipazei C din trigliceridele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul arahidonic este eliberat sub acţiunea fosfolipazei A₂ din fosfolipidele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc numai în celulele sistemului nervos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În diferite celule se sintetizează diferite tipuri de prostaglandine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "După sinteză prostaglandinele se depozitează în celule",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Biosinteza eicosanoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Din endoperoxizii prostaglandinici se obţin leucotrienele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza prostaciclinelor predomină în endoteliul vascular, inimă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina activează ciclooxigenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina diminuează sinteza prostaglandinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Profilul enzimatic al celulei determină tipul prostaglandinei sintetizate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Ciclooxigenaza:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Participă la sinteza de prostaglandine, prostacicline și tromboxani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o hidrolază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este implicată în sinteza de leucotriene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are activitate izomerazică și transferazică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o flavoproteină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Ciclooxigenaza:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este o hidrolază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la biosinteza acidului arahidonic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este implicată în sinteza de leucotriene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o nucleoproteină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are activitate dioxigenazică și peroxidazică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Ciclooxigenaza:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este implicată în sinteza de leucotriene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are activitate izomerazică și transferazică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o hidrolază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o hemoproteină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la sinteza acidului arahidonic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Ciclooxigenaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Posedă activitate dioxigenazică şi peroxidazică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are activitate hidrolazică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la sinteza leucotrienelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la sinteza prostaciclinelor şi a tromboxanilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o hemoproteină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Lipooxigenaza:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Participă la sinteza de leucotriene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la scindarea trigliceridelor din țesutul adipos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este prezentă în toate țesuturile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o hidrolază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este implicată în sinteza de prostaglandine, prostacicline și tromboxani",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Eicosanoizii (efecte biologice):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sunt implicați în reglarea nivelului de glucoză din sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Leucotrienele sunt implicate în procesele inflamatorii și alergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prostaciclinele reglează masa musculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanii sunt utilizați ca agenți antiulceroși",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Presiunea sângelui depinde de echilibrul leucotriene/tromboxani",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Eicosanoizii (efecte biologice):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Prostaciclinele reglează masa musculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Agregarea plachetară depinde de echilibrul prostacicline/tromboxani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanii sunt implicați în procesele inflamatorii și alergice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanii sunt utilizați ca agenți antiulceroși",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanii sunt implicați în reglarea digestiei lipidelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Eicosanoizii (efectele biologice):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Leucotrienele sunt implicate în procesele inflamatoare şi alergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prostaciclinele reglează masa musculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Agregarea plachetară depinde de echilibrul leucotriene/tromboxani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanii sunt utilizaţi ca agenţi antiulcerogeni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la reglarea funcţiei de reproducere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Eicosanoizii (mecanism de acțiune):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Modifica concentrația de Mg²⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează extracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nu poate influența transcrierea genei și sinteza proteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează nivelul intracelular de K⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modifică concentrația nucleotidelor ciclice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Eicosanoizii (mecanism de acțiune):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Nu modifică concentrația de nucleotide ciclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modifică concentrația de Mg²⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează extracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influențează transcrierea genei și sinteza proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modulează nivelul intracelular al K⁺",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Eicosanoizii (mecanismul de acțiune):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acţionează extracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modifică concentrația nucleotidelor ciclice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modulează nivelul intracelular de Ca²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modifică concentrația ionilor de Mg²⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţează transcrierea genelor şi sinteza proteinelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Eicosanoizii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sunt secretați de glandele endocrine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivați ai acidului arahidonic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt componente structurale ale membranelor celulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivați ai ciclopentanoperhidrofenantrenei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt compuși proteici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Eicosanoizii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt substanţe cu acţiune autocrină şi paracrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt substanțe de natura proteică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivă de la acidul prostanoic – C₂₀",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt secretate de glandele endocrine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivaţi ai steranuliui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Precursorul eicosanoizilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acidul behenic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul arahidonic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidul linolenic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fosfatidic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul arahic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Reglarea biosintezei eicosanoizilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aspirina inhibă lipooxigenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticosteroizii activează sinteza leucotrienelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticosteroizii activează sinteza prostaglandinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticosteroizii inhibă activitatea fosfolipazei A ₂, diminuând biosinteza de prostaglandine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina activează cicloxigenaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Reglarea biosintezei eicosanoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Corticosteroizii activează sinteza prostaglandinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticosteroizii inhibă fosfolipaza A ₂, diminuând biosinteza prostaglandinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina activează sinteza leucotrienelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina inhibă ciclooxigenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina inhibă lipooxigenaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Următorul compus se referă la eicosanoizi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Histamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endorfina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trombina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prostaciclina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Endotelina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Următorul compus se referă la eicosanoizi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Leucotriena",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trombina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endotelina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endorfina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Următorul compus se referă la eicosanoizi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Endorfina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endotelina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trombina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tromboxanul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "La eicosanoizi se referă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tromboxanii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Endotelinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endorfinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prostaciclinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Leucotrienele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Anionul superoxid:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se obţine prin reducerea incompletă a oxigenului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă o specie reactivă a oxigenului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Protejază lipidele, proteinele, acizii nucleici de oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se transformă în H ₂O₂ sub acţiunea superoxid dismutazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "H ₂O₂ se obţine numai sub acţiunea superoxid dismutazei din anionul superoxid",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q25_option5.png"
+      }
+    ],
+    "source_page": 10,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Glutation peroxidaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Participă la formarea H ₂O₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la scindarea H ₂O₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţia de sinteză a glutationului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizeaza reacţia H ₂O₂ + 2G-SH → 2H ₂O + G-S-S-G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Funcționează în ansamblu cu glutation reductaza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  }
+]

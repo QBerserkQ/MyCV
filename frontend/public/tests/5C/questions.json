@@ -1,0 +1,2418 @@
+[
+  {
+    "id": 1,
+    "question": "Selectați hormonii care acționează prin mecanismul membrano-intracelular:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calcitonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Testosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Selectați hormonii care acționează prin mecanismul membrano-intracelular:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Testosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Factorul natriuretic atrial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Selectați hormonii care acționează prin mecanismul membrano-intracelular:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Corticoliberina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Progesteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triiodtironina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați hormonii care acționează prin mecanismul membrano-intracelular:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adrenalina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Estradiolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insulina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Mecanismul membrano-intracelular de acţiune a hormonilor este caracteristic pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calcitriol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucagon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cortizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteron",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Ce este caracteristic pentru mecanismul membrano-intracelular de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nu necesită mesageri secundari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nu necesită receptori hormonali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii peptidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Implică activarea proteinkinazelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru iodtironine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Ce este caracteristic pentru mecanismul membrano-intracelular de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc reglarea activității enzimelor, proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul trece prin membrana plasmatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii hormonali sunt localizați în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este lent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru catecolamine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Ce este caracteristic pentru mecanismul membrano-intracelular de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorii hormonali sunt localizați în nucleu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc reglarea expresiei genelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică participarea mesagerilor secundari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un mecanism rapid",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Referitor la mecanismul membranaro-intracelular sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorii sunt situaţi pe membrana plasmatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul serveşte drept mesager secundar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Complexul hormon-receptor pătrunde în nucleu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E caracteristic pentru hormonii peptidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un mecanism lent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Referitor la mecanismul membranaro-intracelular sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorii sunt situaţi în nucleu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii pătrund în celulă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică formarea complexului hormon-receptor membranar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La transducţia mesajului hormonal participă mesagerii secunzi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Referitor la mecanismul membranaro-intracelular de acțiune a hormonilor mediat de diacilglicerol (DAG) și inozitoltrifosfat (IP ₃) sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "DAG şi IP₃ se formează sub acţiunea fosfolipazei A₂ din fosfatidilinozitol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DAG inhibă proteinkinazele C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii liposolubili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DAG şi IP₃ se formează sub acţiunea fosfolipazei C din fosfatidilinozitol-4,5-difosfat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic hormonilor, receptorii cărora sunt cuplaţi cu proteina G",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "p Referitor la mecanismul membranaro-intracelular de acțiune a hormonilor mediat de diacilglicerol (DAG) și inozitoltrifosfat (IP ₃) sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este caracteristic hormonilor, receptorii cărora sunt cuplaţi cu proteina G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "q DAG şi IP₃ se formează sub acţiunea fosfolipazei A₂ din fosfatidilinozitol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DAG şi IP₃ se formează sub acţiunea fosfolipazei C din fosfatidilinozitol-4,5-difosfat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "DAG inhibă proteinkinazele C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii liposolubili",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Referitor la mecanismul membranaro-intracelular de acțiune a hormonilor mediat de diacilglicerol (DAG) și inozitoltrifosfat (IP ₃) sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Proteina G inhibă adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "p Proteina G activează fosfolipaza C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "p Proteina G activează adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "p Sub acțiunea complexului hormon-receptor are loc activarea proteinei G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "p Proteina G activează guanilatciclaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "p Mecanismul membrano-intracelular de acţiune a hormonilor mediat de AMPc:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este specific numai insulinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică activarea proteinkinazelor A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru cortizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă un mecanism de reglare a expresiei genelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conduce la fosforilarea unor enzime reglatoare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Selectați hormonii care acționează prin mecanismul citozolic-nuclear:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Progesteronul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul antidiuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parathormonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Selectați hormonii care acționează prin mecanismul citozolic-nuclear:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triiodtironina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Estradiolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectați hormonii care acționează prin mecanismul citozolic-nuclear:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Insulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireoliberina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați hormonii care acționează prin mecanismul citozolic-nuclear:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calcitriolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Corticoliberina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucagonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Factorul natriuretic atrial",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Testosteronul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Mecanismul citozolic-nuclear de acţiune a hormonilor este caracteristic pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Catecolamine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii steroidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormoni hidrofili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii de natură proteică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii lipofili",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Mecanismul citozolic-nuclear de acţiune a hormonilor este caracteristic pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Iodtironine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucagon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Mecanismul citozolic-nuclear de acţiune a hormonilor este caracteristic pentru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticoliberină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul paratiroidian",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Ce este caracteristic pentru mecanismul citozolic-nuclear de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este caracteristic pentru iodotironine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu necesită receptori hormonali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesită mesageri secundari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii peptidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un mecanism lent",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Ce este caracteristic pentru mecanismul citozolic-nuclear de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorii hormonali sunt localizați în citozol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul trece prin membrana plasmatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Implică activarea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru catecolamine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc reglarea activității enzimelor, proteinelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Ce este caracteristic pentru mecanismul citozolic-nuclear de acțiune a hormonilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un mecanism rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii steroidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii hormonali sunt localizați în mitocondrii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică participarea mesagerilor secundari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc reglarea expresiei genelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Referitor la mecanismul citozolic-nuclear de acțiune a hormonilor sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorii hormonali sunt localizați pe membrana citoplasmatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un mecanism rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Complexul hormon-receptor reglează expresia genelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii hormonali sunt localizați în nucleu sau citozol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc prin intermediul mesagerilor secundari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Referitor la mecanismul citozolic-nuclear de acțiune a hormonilor sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Implică activarea proteinkinazelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un mecanism rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Complexul hormon-receptor reglează expresia genelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii hormonali sunt localizați în nucleu sau citozol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc prin intermediul mesagerilor secundari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Referitor la mecanismul citozolic-nuclear de acțiune a hormonilor sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hormonul nu trece în celulă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul acționează prin interemediul mesagerilor secundari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii steroidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este caracteristic pentru hormonii de natură proteică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul se leagă cu receptorii din citozol sau nucleu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectați mesagerii secundari ai semnalului hormonal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Triacilglicerolii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "CMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMP ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inozitol-fosfații",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prostaglandinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Selectați mesagerii secundari ai semnalului hormonal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diacilglicerolii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acetilcolina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serotonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "UMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "GMP ciclic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectați mesagerii secundari ai semnalului hormonal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "AMP ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Serotonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "GTP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca²⁺",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Selectaţi mesagerii secunzi ai hormonilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "AMP-ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "GTP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "CMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inozitolfosfaţii",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Selectați compusul care activează guanilatciclaza citoplasmatică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Prostaglandinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii alfa)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serotonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidul de azot",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melatonina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectați hormonul care activează guanilatciclaza membranară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hormonul antidiuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peptida natriuretică atrială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii beta)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Referitor la guanilatciclaza membranară sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Domeniul extracelular reprezintă receptor hormonal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Domeniul intracelular posedă acțiune catalitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă o proteină transmembranară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Guanilatciclaza este activată de proteina G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Catalizează reacția de hidroliză a GMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Toxina holerică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activează fosfoproteinfosfatazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă proteinkinazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă activitatea GTP-azică intrinsecă a proteinei G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "s Mărește numărul de receptori membranari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează fosfodiesteraza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Viagra inhibă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fosfoprotein fosfatazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfodiesteraza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Proteinkinazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Proteina G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Cofeina inhibă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fosfoprotein fosfatazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfodiesteraza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Proteinkinazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Proteina G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Fosfodiesteraza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Catalizează reacţia de scindare a AMPc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţia de formare a AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de cofeină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este inhibată de viagră",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E localizată în nucleu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Fosfodiesterazele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Catalizează reacția de fosforilare a unor enzime reglatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de scindare a AMP-lui ciclic până la AMP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt activate de adenilatciclază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacțiile de sinteză a AMPc și GMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de scindare a GMP-lui ciclic până la GMP",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Fosfoprotein fosfatazele:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Catalizează reacția de scindare hidrolitică a fosfatului de la enzime, proteine reglatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de fosforilare a unor enzime, proteine reglatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează ca acceptor de fosfat ADP-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează ca donor de fosfat ATP-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de scindare a AMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Fosfoprotein fosfatazele catalizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Formarea AMP ciclic din ATP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Defosforilarea unor enzime reglatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fosforilarea enzimelor reglatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea proteinkinazelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea proteinelor G",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "s La scindarea fosfatidilinozitol-4,5-difosfaților membranari sub acțiunea fosfolipazei C se obțin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "GMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calmodulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inozitol-1,4,5-trifosfați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diacilgliceroli",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Diacilglicerolii (în calitate de mesageri secundari):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activează guanilatciclaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă fosfodiesterazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează proteinkinazele A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează adenilatciclaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează proteinkinazele C",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Inozitol-1,4,5-trifosfații:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activează guanilatciclaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă fosfodiesterazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de sinteză a GMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de sinteză a AMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Măresc concentrația citoplasmatică de calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Referitor la proteinele G sunt corecte afiramțiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Catalizează reacția de sinteză a AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de sinteză a GMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt localizate în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt proteine oligomere alcătuite din subunitățile alfa, beta și gama",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt legate cu nucleotidele guanilice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Proteinele G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Sunt proteine-trimeri alcătuite din subunităţile alfa, beta şi gama",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt amplasate pe suprafaţa externă a membranei citoplasmatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posedă un domeniu de legare cu proteinkinazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt cuplate cu adenilatciclaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează sinteza AMPc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați hormonii receptorii cărora sunt cuplați cu proteina G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Somatostatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii beta)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați hormonii receptorii cărora sunt cuplați cu proteina G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Glucagonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parathormonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Activarea proteinei G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Are loc sub acțiunea complexului hormon-receptor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constă în disocierea proteinei G inactive în alfa-GTP și dimerul beta-gama",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces ireversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică substituirea GDP-lui din proteina G inactivă cu GTP",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Proteina G activă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Activează adenilatciclaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este inactivată de fosfodiesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este mesager secundar al semnalului hormonal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă complexul alfa-GTP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează proteinkinazele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Inactivarea proteinei G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "s Are loc sub acțiunea fosfodiesterazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implică asocierea subunităților beta și gama la complexul alfa-GDP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Implică hidroliza GTP-lui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conduce la creșterea concentrației AMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Selectați hormonii receptorii cărora sunt cuplați cu proteina G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "i Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii alfa2)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Angiotenzina II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucagonul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Activarea proteinei G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "i Are loc sub acțiunea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea complexului hormon-receptor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conduce la inactivarea adenilatciclazei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este însoțită de micșorarea concentrației AMP-lui ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces ireversibil",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Adenilatciclaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este inactivată de fosfodiesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată alosteric de proteina G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "s Este receptor pentru hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de sinteză a AMPc din ATP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este situată pe suprafața externă a membranei plasmatice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Adenilatciclaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este enzimă citoplasmatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Generează inozitolfosfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează formarea AMPc din ATP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este inhibată de proteina G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "i Participă la sinteza ATP-lui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "AMP ciclic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Precursor în sinteza acizilor nucleici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mesager secundar al semnalului hormonal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Produs intermediar în metabolismul energetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Predecesor în procesele de biosinteză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nucleozidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "AMP ciclic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează sub acțiunea adenilatciclazei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează din AMP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează proteinkinaza A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează proteina G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Este scindat până la AMP de către fosfodiesterază",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Activarea proteinkinazei A:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc sub acțiunea AMP-lui ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu necesită participarea AMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constă în disociera subunităților reglatoare (R) de la subunitățile catalitice (C)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea proteinei G",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "s Proteinkinaza A neactivă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Reprezintă un tetramer proteic alcătuit din 2 subunități catalitice (C) și 2 subunități reglatoare (R)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de sinteză a AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de fosfodiesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de defosforilare hidrolitică a unor enzime, proteine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de adenilatciclază",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Proteinkinaza A activă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Catalizează reacția de sinteză a AMP-lui ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de fosforilare a unor enzime, proteine reglatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de hidroliză a fosfatului de la enzime, proteine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează ca donor de fosfat AMP-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează ca donor de fosfat pirofosfatul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Proteinkinaza A:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este inhibată de adenilatciclază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de AMP ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţia de fosforilare a unor enzime reglatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este localizată în nucleu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectați mecanismele prin care este posibilă întreruperea semnalului hormonal generat de creșterea concentra- ției AMP-lui ciclic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activarea fosfodiesterazei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea adenilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea proteinkinazei A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Desensitizarea receptorului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea proteinei G",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "s Selectați mecanismele prin care este posibilă întreruperea semnalului hormonal generat de creșterea concentra- ției AMP-lui ciclic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activarea fosfoprotein fosfatazelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea fosfolipazei A₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inactivarea proteinei G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "s Activarea fosfolipazei C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea proteinkinazei C",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Selectați hormonii receptorii cărora sunt cuplați cu proteina G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "p Vasopresina (receptorii V1)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii alfa1)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina (receptorii beta)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Selectați hormonii receptorii cărora sunt cuplați cu proteina G :",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "p Adrenalina (receptorii alfa2)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Angiotensina II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucagonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxitocina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Iodtironinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 66,
+    "question": "Fosfolipaza „C\":",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este localizată în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează fosfolipidele membranare, generând prostaglandine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de proteina G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "q Este activată de hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este inhibată de cofeină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 67,
+    "question": "Referitor la fosfolipaza C sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este activată de proteina G",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "p Catalizează reacția de scindare a fosfatidilinozitol-4,5-difosfaților",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de proteina G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Catalizează reacția de scindare a fosfatidcolinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează fosfodiesteraza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 68,
+    "question": "Referitor la fosfolipaza C sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este inhibată de cofeină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este localizată în membrana citoplasmatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de scindare a acidului arahidonic din fosfolipidele membranare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de hormonii steroidici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacția de scindare a fosfatidilinozitol-4,5-difosfaților",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 69,
+    "question": "Referitor la receptorii adrenergici sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Toți receptorii adrenergici sunt cuplați cu proteina G și determină creșterea concentrației AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Receptorii β sunt cuplați cu proteina G și determină formarea diacilglicerolilor și a inozitolfosfaților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "p Receptorii α₂ sunt cuplați cu proteina G și determină scăderea AMPc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "i Receptorii α₁ și α₂ sunt cuplați cu adenilatciclaza prin intermediul proteinei G și determină creșterea de AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Receptorii α₁ determină creșterea concentrației citoplasmatice de Ca²⁺",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  }
+]

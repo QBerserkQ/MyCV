@@ -1,0 +1,1616 @@
+[
+  {
+    "id": 1,
+    "question": "Инструкция к тесту Автор: Lion, The King 16:39:00 Biochimie III (Structura și Funcțiile Hormonilor) Biochimie III (Structura și Funcțiile Hormonilor) Hormonii sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanţe biologice active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Compuşi chimici cu specificitate înaltă de acţiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sintetizaţi în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizatori biologici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptori cu activitate reglatoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Activitate biologică posedă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hormonul liber",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prohormonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Preprohormonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul legat cu proteina de transport",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nivelul total al hormonului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Clasificarea structurală a hormonilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Proteino-peptide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai fosfolipidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Steroizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai aminoacizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai nucleotidelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Clasificarea structurală a hormonilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Toţi hormonii sunt proteine simple",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii pot fi derivaţi ai colesterolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toţi hormonii sunt proteine conjugate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii hipotalamusului sunt de natură steroidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catecolaminele sunt derivaţi ai aminoacizilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Receptorii hormonali sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cromoproteine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Proteine multidomeniale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glicoproteine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metaloproteine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipoproteine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Adrenalina",
+        "left_image": null,
+        "right": "Mărește presiunea arterială"
+      },
+      {
+        "left": "Estradiolul",
+        "left_image": null,
+        "right": "Reglează dezvoltarea caracterelor sexuale"
+      },
+      {
+        "left": "Triiodtironina",
+        "left_image": null,
+        "right": "Reglează metabolismul energetic"
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Calcitriolul",
+        "left_image": null,
+        "right": "Reglează metabolismul calciului și al fosfaților"
+      },
+      {
+        "left": "Aldosteronul",
+        "left_image": null,
+        "right": "Reglează metabolismul hidro-salin"
+      },
+      {
+        "left": "Glucagonul",
+        "left_image": null,
+        "right": "Reglează metabolismul glucidic"
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Vasopresina",
+        "left_image": null,
+        "right": "Reglează metabolismul hidro-salin"
+      },
+      {
+        "left": "Calcitonina",
+        "left_image": null,
+        "right": "Reglează metabolismul calciului și al fosfaților"
+      },
+      {
+        "left": "Insulina",
+        "left_image": null,
+        "right": "Reglează metabolismul glucidic"
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Reglează metabolismul glucidic"
+      },
+      {
+        "left": "Factorul natriuretic atrial",
+        "left_image": null,
+        "right": "Reglează metabolismul hidro-salin"
+      },
+      {
+        "left": "Hormonul foliculostimulant",
+        "left_image": null,
+        "right": "Reglează dezvoltarea celulelor sexuale"
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Somatotropina",
+        "left_image": null,
+        "right": "Reglează procesele de creștere"
+      },
+      {
+        "left": "Aldosteronul",
+        "left_image": null,
+        "right": "Reglează metabolismul hidro-salin"
+      },
+      {
+        "left": "Parathormonul",
+        "left_image": null,
+        "right": "Reglează metabolismul calciului și al fosfaților"
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Posedă acțiune antiinflamatoare"
+      },
+      {
+        "left": "Progesteronul",
+        "left_image": null,
+        "right": "Reglează dezvoltarea corpului galben"
+      },
+      {
+        "left": "Melatonina",
+        "left_image": null,
+        "right": "Reglează ciclul veghe-somn"
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Ce funcții îndeplinesc următorii hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Funcția îndeplinită"
+    },
+    "pairs": [
+      {
+        "left": "Testosteronul",
+        "left_image": null,
+        "right": "Reglează dezvoltarea caracterelor sexuale"
+      },
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Posedă acțiune imunosupresoare"
+      },
+      {
+        "left": "Triiodtironina",
+        "left_image": null,
+        "right": "Reglează diferențierea celulelor nervoase și osoase"
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q13_pair1_left.png",
+        "right": "Adrenalina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q13_pair2_left.png",
+        "right": "Dopamina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q13_pair3_left.png",
+        "right": "Tirozina"
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q14_pair1_left.png",
+        "right": "Tirozina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q14_pair2_left.png",
+        "right": "Noradrenalina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q14_pair3_left.png",
+        "right": "DOPA"
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q15_pair1_left.png",
+        "right": "Dopamina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q15_pair2_left.png",
+        "right": "DOPA"
+      },
+      {
+        "left": "",
+        "left_image": "images/q15_pair3_left.png",
+        "right": "Adrenalina"
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q16_pair1_left.png",
+        "right": "Triiodtironina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q16_pair2_left.png",
+        "right": "Tironina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q16_pair3_left.png",
+        "right": "Tirozina"
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q17_pair1_left.png",
+        "right": "Tirozina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q17_pair2_left.png",
+        "right": "Tiroxina"
+      },
+      {
+        "left": "",
+        "left_image": "images/q17_pair3_left.png",
+        "right": "Tironina"
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q18_pair1_left.png",
+        "right": "Aldosteron"
+      },
+      {
+        "left": "",
+        "left_image": "images/q18_pair2_left.png",
+        "right": "Colesterol"
+      },
+      {
+        "left": "",
+        "left_image": "images/q18_pair3_left.png",
+        "right": "Cortizol"
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q19_pair1_left.png",
+        "right": "Estradiol"
+      },
+      {
+        "left": "",
+        "left_image": "images/q19_pair2_left.png",
+        "right": "Colesterol"
+      },
+      {
+        "left": "",
+        "left_image": "images/q19_pair3_left.png",
+        "right": "Testosteron"
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q20_pair1_left.png",
+        "right": "Testosteron"
+      },
+      {
+        "left": "",
+        "left_image": "images/q20_pair2_left.png",
+        "right": "Progesteron"
+      },
+      {
+        "left": "",
+        "left_image": "images/q20_pair3_left.png",
+        "right": "Pregnenolonă"
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Numiți structurile chimice:",
+    "type": "matching",
+    "columns": {
+      "left": "Structura chimică",
+      "right": "Denumirea"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q21_pair1_left.png",
+        "right": "Pregnenolonă"
+      },
+      {
+        "left": "",
+        "left_image": "images/q21_pair2_left.png",
+        "right": "Cortizol"
+      },
+      {
+        "left": "",
+        "left_image": "images/q21_pair3_left.png",
+        "right": "Estradiol"
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Selectați hormonii care se sintetizează în următoarele glande endocrine:",
+    "type": "matching",
+    "columns": {
+      "left": "Glanda endocrină",
+      "right": "Hormonul sintetizat"
+    },
+    "pairs": [
+      {
+        "left": "Glanda tiroidă",
+        "left_image": null,
+        "right": "Calcitonina"
+      },
+      {
+        "left": "Adenohipofiză",
+        "left_image": null,
+        "right": "Hormonul luteinizant"
+      },
+      {
+        "left": "Pancreas",
+        "left_image": null,
+        "right": "Insulina"
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați hormonii care se sintetizează în următoarele glande endocrine:",
+    "type": "matching",
+    "columns": {
+      "left": "Glanda endocrină",
+      "right": "Hormonul sintetizat"
+    },
+    "pairs": [
+      {
+        "left": "Epifiză",
+        "left_image": null,
+        "right": "Melatonina"
+      },
+      {
+        "left": "Adenohipofiză",
+        "left_image": null,
+        "right": "Hormonul luteinizant"
+      },
+      {
+        "left": "Hipotalamus",
+        "left_image": null,
+        "right": "Prolactostatina"
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați hormonii care se sintetizează în următoarele glande endocrine:",
+    "type": "matching",
+    "columns": {
+      "left": "Glanda endocrină",
+      "right": "Hormonul sintetizat"
+    },
+    "pairs": [
+      {
+        "left": "Glandele paratiroide",
+        "left_image": null,
+        "right": "Parathormonul"
+      },
+      {
+        "left": "Pancreas",
+        "left_image": null,
+        "right": "Glucagonul"
+      },
+      {
+        "left": "Adenohipofiză",
+        "left_image": null,
+        "right": "Prolactina"
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "Corticotropina",
+        "left_image": null,
+        "right": "Adenohipofiza"
+      },
+      {
+        "left": "Tireoliberina",
+        "left_image": null,
+        "right": "Hipotalamusul"
+      },
+      {
+        "left": "Hormonul paratiroidian",
+        "left_image": null,
+        "right": "Glandele paratiroide"
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "Hormonul foliculostimulant",
+        "left_image": null,
+        "right": "Adenohipofiza"
+      },
+      {
+        "left": "Prolactostatina",
+        "left_image": null,
+        "right": "Hipotalamusul"
+      },
+      {
+        "left": "Glucagonul",
+        "left_image": null,
+        "right": "Pancreasul"
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "Insulina",
+        "left_image": null,
+        "right": "Pancreasul"
+      },
+      {
+        "left": "Melatonina",
+        "left_image": null,
+        "right": "Epifiza"
+      },
+      {
+        "left": "Hormonul luteinizant",
+        "left_image": null,
+        "right": "Adenohipofiza"
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "Calcitonina",
+        "left_image": null,
+        "right": "Glanda tiroidă"
+      },
+      {
+        "left": "Hormonul de creștere",
+        "left_image": null,
+        "right": "Adenohipofiza"
+      },
+      {
+        "left": "Gonadoliberina",
+        "left_image": null,
+        "right": "Hipotalamusul"
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q29_pair1_left.png",
+        "right": "Medulosuprarenală"
+      },
+      {
+        "left": "",
+        "left_image": "images/q29_pair2_left.png",
+        "right": "Celulele Leydig"
+      },
+      {
+        "left": "",
+        "left_image": "images/q29_pair3_left.png",
+        "right": "Glanda tiroidă"
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q30_pair1_left.png",
+        "right": "Cortexul suprarenal"
+      },
+      {
+        "left": "",
+        "left_image": "images/q30_pair2_left.png",
+        "right": "Glanda tiroidă"
+      },
+      {
+        "left": "",
+        "left_image": "images/q30_pair3_left.png",
+        "right": "Corpul galben"
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Care este sediul sintezei următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Sediul sintezei"
+    },
+    "pairs": [
+      {
+        "left": "",
+        "left_image": "images/q31_pair1_left.png",
+        "right": "Foliculii ovarieni"
+      },
+      {
+        "left": "",
+        "left_image": "images/q31_pair2_left.png",
+        "right": "Cortexul suprarenal"
+      },
+      {
+        "left": "",
+        "left_image": "images/q31_pair3_left.png",
+        "right": "Medulosuprarenală"
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Selectați hormonii care se sintetizează în medulosuprarenală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "",
+        "correct": true,
+        "image_only": true,
+        "image": "images/q32_option1.png"
+      },
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q32_option2.png"
+      },
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q32_option3.png"
+      },
+      {
+        "text": "",
+        "correct": true,
+        "image_only": true,
+        "image": "images/q32_option4.png"
+      },
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q32_option5.png"
+      }
+    ],
+    "source_page": 20,
+    "warnings": [
+      "5 вариант(а) представлены изображениями или не содержат извлекаемого текста"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectați hormonii care se sintetizează în glanda tiroidă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q33_option1.png"
+      },
+      {
+        "text": "",
+        "correct": true,
+        "image_only": true,
+        "image": "images/q33_option2.png"
+      },
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q33_option3.png"
+      },
+      {
+        "text": "",
+        "correct": false,
+        "image_only": true,
+        "image": "images/q33_option4.png"
+      },
+      {
+        "text": "",
+        "correct": true,
+        "image_only": true,
+        "image": "images/q33_option5.png"
+      }
+    ],
+    "source_page": 21,
+    "warnings": [
+      "5 вариант(а) представлены изображениями или не содержат извлекаемого текста"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Care este natura chimică a următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Natura chimică"
+    },
+    "pairs": [
+      {
+        "left": "Corticotropina",
+        "left_image": null,
+        "right": "Peptidă"
+      },
+      {
+        "left": "Aldosteronul",
+        "left_image": null,
+        "right": "Steroid"
+      },
+      {
+        "left": "Adrenalina",
+        "left_image": null,
+        "right": "Derivat al tirozinei"
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Care este natura chimică a următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Natura chimică"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Steroid"
+      },
+      {
+        "left": "Hormonul antidiuretic",
+        "left_image": null,
+        "right": "Peptidă"
+      },
+      {
+        "left": "T₃",
+        "left_image": null,
+        "right": "Derivat al tirozinei"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Care este natura chimică a următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Natura chimică"
+    },
+    "pairs": [
+      {
+        "left": "Calcitriolul",
+        "left_image": null,
+        "right": "Steroid"
+      },
+      {
+        "left": "T₄",
+        "left_image": null,
+        "right": "Derivat al tirozinei"
+      },
+      {
+        "left": "Calcitonina",
+        "left_image": null,
+        "right": "Peptidă"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Care este natura chimică a următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Natura chimică"
+    },
+    "pairs": [
+      {
+        "left": "Oxitocina",
+        "left_image": null,
+        "right": "Peptidă"
+      },
+      {
+        "left": "Estradiolul",
+        "left_image": null,
+        "right": "Steroid"
+      },
+      {
+        "left": "Melatonina",
+        "left_image": null,
+        "right": "Derivat al triptofanului"
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Care este natura chimică a următorilor hormoni?",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Natura chimică"
+    },
+    "pairs": [
+      {
+        "left": "Gonadoliberina",
+        "left_image": null,
+        "right": "Peptidă"
+      },
+      {
+        "left": "Tromboxanii",
+        "left_image": null,
+        "right": "Derivați ai acidului arahidonic"
+      },
+      {
+        "left": "Testosteronul",
+        "left_image": null,
+        "right": "Steroid"
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Selectați hormonii ce reglează metabolismul hidro-salin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Somatotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul paratiroidian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Factorul natriuretic atrial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectați hormonii ce reglează metabolismul hidro-salin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Triiodtironina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Factorul natriuretic atrial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului calciului și al fosfaților:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adrenalina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Triiodtironina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului calciului și al fosfaților:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tiroxina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parathormonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului glucidic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calcitonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucagonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melanotropina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului lipidic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucagonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului lipidic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cortizolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parathormonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insulina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului proteic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Melatonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați hormonii ce participă la reglarea metabolismului proteic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triiodtironina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insulina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitriolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați enzimele active în formă defosforilată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Piruvat dehidrogenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucozo-6-fosfataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piruvat carboxilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acil-CoA carboxilaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hexokinaza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Selectați enzimele active în formă fosforilată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hexokinaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piruvat dehidrogenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acil-CoA carboxilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piruvat carboxilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucozo-6-fosfataza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Selectați enzimele active în formă defosforilată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glicogen fosforilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triglicerid lipaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicogen sintaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructozo-1,6-difosfataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piruvatkinaza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Selectați enzimele active în formă fosforilată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fructozo-1,6-difosfataza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Triglicerid lipaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glicogen sintaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicogen fosforilaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Piruvatkinaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  }
+]

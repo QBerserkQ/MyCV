@@ -1,0 +1,2223 @@
+[
+  {
+    "id": 1,
+    "question": "Selectați celulele pancreatice în care se sintetizează următorii hormone:",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Celula pancreatică producătoare"
+    },
+    "pairs": [
+      {
+        "left": "Insulina",
+        "left_image": null,
+        "right": "Celulele beta"
+      },
+      {
+        "left": "Somatostatina",
+        "left_image": null,
+        "right": "Celulele D"
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Selectați celulele pancreatice în care se sintetizează următorii hormone:",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul",
+      "right": "Celula pancreatică producătoare"
+    },
+    "pairs": [
+      {
+        "left": "Polipeptida pancreatică",
+        "left_image": null,
+        "right": "Celulele F"
+      },
+      {
+        "left": "Glucagonul",
+        "left_image": null,
+        "right": "Celulele alfa"
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Sinteza hormonilor pancreatici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celulele insulare alfa produc şi secretă insulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Celulele insulare beta produc şi secretă glucagonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Celulele insulare D produc şi secretă somatostatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peptida C este sintetizată de celulele C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polipeptida pancreatică este sintetizată de celulele F",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Glucagonul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimulează sinteza proteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă lipoliza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhiba catabolismul proteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează gluconeogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează lipogeneza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Glucagonul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o polipeptidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în celulele insulare beta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un derivat al triptofanului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în celulele insulare alfa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un compus de natură steroidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Glucagonul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are efect hipoglicemiant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este sintetizat în formă de pre-pro-glucagon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se transformă în hormon activ prin proteoliză limitată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în formă activă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Secreția de glucagon este inhibată de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Somatotropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipoglicemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipocalciemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipernatriemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Secreția de glucagon este stimulată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hiperglicemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipoglicemie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Agoniştii beta adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipernatriemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Secreţia de glucagon este:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Inhibată de somatostatină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulată de hiperglicemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibată de hipoglicemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulată de agoniştii beta adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activată de insulină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Insulina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are acţiune hiperglicemiantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în formă activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este alcătuită din lanţurile polipeptidice A (21 aminoacizi) şi B (30 aminoacizi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este produsă de celulele beta ale pancreasului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este hormon de natură steroidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Insulina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are acţiune hiperglicemiantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lanţurile A şi B sunt legate prin legături necovalente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este alcătuită din lanţurile polipeptidice A (21 aminoacizi) şi B (30 aminoacizi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este produsă de celulele beta ale pancreasului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este hormon de natură steroidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Secreţia de insulină este inhibată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adrenalină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Secreţia de insulină este activată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Somatotropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Secreţia de insulină este activată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructoză, manoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serotonină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Somatostatina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în hipotalamus, pancreas (celule D), tractul gastrointestinal, creier",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează secreţia de glucagon şi insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă secreţia de glucagon şi de insulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează secreţia unor hormoni gastrointestinali ca: secretina, colecistokinina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Referitor la mecanismul de acţiune a insulinei sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Subunitățile beta ale receptorului insulinic posedă activitate tirozinkinazică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subunitățile beta ale receptorului insulinic sunt situate extracelular şi leagă insulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptorul insulinic este cuplat cu proteinele G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "s Mecanismul de acţiune a insulinei este o formă particulară a celui membrano-intracelular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Receptorul insulinei este un complex heterotetrameric α2β2",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Referitor la mecanismul de acţiune a insulinei sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Receptorul insulinic este cuplat cu proteinele G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "p Subunitățile alfa ale receptorului insulinic sunt situate extracelular şi leagă insulina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subunitățile alfa ale receptorului insulinic posedă activitate tirozinkinazică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insulina este lipofilă și trece prin membrana citoplasmatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptorul insulinei este localizat în membrana citoplasmatică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați efectele metabolice ale insulinei asupra metabolismului glucidic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activează enzimele reglatoare ale gluconeogenezei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Induce sinteza glucokinazei în hepatocite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează glicogenfosforilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă enzimele reglatoare ale glicolizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă glicogensintaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Selectați efectele insulinei asupra metabolismului proteic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimulează degradarea proteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Determină bilanț azotat negativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează biosinteza proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă biosinteza proteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează conversia aminoacizilor în glucoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Selectați efectele insulinei asupra metabolismului lipidic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activează lipoproteinlipaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă sinteza lipidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Măreşte sinteza corpilor cetonici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează lipoliza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă trigliceridlipaza din ţesutul adipos",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Insulina stimulează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Utilizarea glucozei în ciclul pentozofosfaţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transformarea aminoacizilor în glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindarea glicogenului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportul glucozei în ţesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conversia glicerolului în glucoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Insulina stimulează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Transportul glucozei în ţesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conversia glicerolului în glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transformarea aminoacizilor în glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizarea glucozei în ciclul pentozofosfaţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Viteza sintezei transportorilor de glucoză (GLUT)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați efectele metabolice ale insulinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Exercită acțiuni mitogene: influențează creșterea fetală, diferențierea celulară, procesele de regenerare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează sinteza ATP-lui și producerea căldurii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Favorizează sinteza trigliceridelor, glicogenului, proteinelor (efect anabolic)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează concentrația calciului și a fosfaților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sporește degradarea lipidelor, glicogenului, proteinelor (efect catabolic)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați ce modificări sunt caracteristice pentru diabetul zaharat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creșterea concentrației plasmatice de fosfolipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micșorarea concentrației plasmatice de acizi grași liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperglicemie și glucozurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cetonemie și cetonurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperproteinemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Selectați ce manifestări clinice sunt caracteristice pentru diabetul zaharat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tahicardie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exoftalmie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperpigmentație",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Retard mental",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polidipsie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectați ce manifestări clinice sunt caracteristice pentru diabetul zaharat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bradicardie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Litiază biliară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polifagie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertermie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Poliurie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Diabetul zaharat se caracterizează prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hiperglicemie şi glucozurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipercetonemie şi cetonurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uremie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polifagie, polidipsie, poliurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oligurie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Catecolaminele sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dopamina, noradrenalina, adrenalina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai tirozinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai treoninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormoni ai cortexului suprarenal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormoni proteino-peptidici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Referitor la biosinteza catecolaminelor sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Succesiunea reacţiilor este: tirozină → dopamină → noradrenalină → adrenalină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Succesiunea reacţiilor este: tirozină → noradrenalină → dopamină → adrenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în cortexul suprarenal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Succesiunea reacţiilor este: tirozină → adrenalină → noradrenalină → dopamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în medulosuprarenale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectaţi efectele metabolice ale catecolaminelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimularea secreţiei de insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea gluconeogenezei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea glicogenolizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea lipolizei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Micşorarea tensiunii arteriale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Selectaţi efectele metabolice ale catecolaminelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creșterea consumului de oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Micșorarea temperaturii corpului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea lipogenezei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea glicogenolizei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea sintezei de glicogen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Referitor la sinteza hormonilor steroidici sunt corecte afirmaţiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Toţi hormonii de natură steroidică se sintetizează doar în suprarenale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pregnenolona este intermediar comun în sinteza hormonilor steroidici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Estrogenii se sintetizează în cortexul suprarenal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortizolul se sintetizează în foliculii ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza hormonilor steroidici nu se reglează",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectaţi hormonii care se sintetizează în cortexul suprarenal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cortizolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adrenalina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Noradrenalina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Progesterona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Corticosteroizii se utilizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ca imunodepresanţi în transplantarea organelor şi ţesuturilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În calitate de hemostatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În tratamentul colagenozelor (reumatism, poliartrită nespecifică)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca agenţi fibrinolitici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca agenţi desensibilizanţi (în astmul bronșic, bolile alergice)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Referitor la mecanismul de acţiune a glucocorticoizilor sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activează fosfolipaza C și implicit sinteza diacilglicerolilor și a inozitolfosfaților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează receptori membranari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează adenilatciclaza și implicit sinteza de AMPc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează receptori citozolici",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Selectați efectele metabolice ale glucocorticoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Favorizează depozitarea calciului și a fosfaților în oase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posedă efect permisiv asupra catecolaminelor, glucagonului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posedă efect antiinflamator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă hipoglicemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În concentrații mari stimulează sinteza anticorpilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Selectați efectele metabolice ale glucocorticoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Induc biosinteza proteinelor în ficat şi rinichi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează transportul de glucoză și aminoacizi în muşchi și ţesut adipos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează gluconeogeneza din aminoacizi în ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Induc sinteza proteinelor în muşchi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează glicoliza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Selectați efectele metabolice ale glucocorticoizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Scad concentraţia acizilor graşi liberi în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Favorizează depunerea de lipide la nivelul trunchiului, gâtului, feţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă cetogeneza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă lipoliza în ţesutul adipos al membrelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă mobilizarea grăsimilor de la extremităţi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Referitor la reglarea sintezei şi secreţiei glucocorticoizilor (cortizolului) sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Corticotropina inhibă sinteza şi secreţia de cortizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza maximală de cortizol are loc seara",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secreţia de cortizol este dependentă de concentraţia natriului şi a potasiului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În stări de stres are loc stimularea secreţiei de corticoliberină şi corticotropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nivelul plasmatic al cortizolului suferă variaţii diurne (ritm circadian)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Mineralocorticoizii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Se sintetizează din colesterol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în medula suprarenalelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează concentraţia de calciu şi fosfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează metabolismul energetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul membranaro-intracelular",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Mineralocorticoizii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în medulosuprarenale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul membranaro-intracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează din colesterol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează concentraţia de calciu şi fosfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldosteronul este principalul mineralocorticoid la om",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Mineralocorticosteroizii reglează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glicemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza calcitriolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentrația natriului și a potasiului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Concentrația ionilor de calciu și fosfați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Homeostazia hidrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "La nivel de rinichi, mineralocorticoizii favorizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reabsorbţia de Ca⁺⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eliminarea de K ⁺, H ⁺, NH₄⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eliminarea de Na ⁺, Cl⁻ şi apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reabsorbţia Na ⁺, Cl⁻ şi a apei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reabsorbţia de fosfaţi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Angiotensina II:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Are efect vasodilatator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă secreţia de aldosteron",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în formă activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Măreşte presiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este de natură steroidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Angiotensina II:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Măreşte presiunea sângelui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are efect vasodilatator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă secreţia de aldosteron",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în formă inactivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este de natură steroidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Referitor la reglarea sintezei şi secreţiei aldosteronului sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creşterea volemiei şi a concentraţiei de natriu stimulează secreţia reninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Renina transformă angiotenzinogenul în angiotenzină II",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzima de conversie transformă angiotenzina I în angiotenzină II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Angiotenzina II inhibă secreţia aldosteronului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglarea are loc prin intermediul sistemului renină-angiotensină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați manifestările clinice ale hiperaldosteronismului (sindromul Conn):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Retard mental",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Poliurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Edeme",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperpigmentație",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Hiperaldosteronismul (sindromul Conn) se caracterizează prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hiperpigmentarea tegumentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea concentraţiei de Na⁺ in sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea concentraţiei de K⁺ în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mărirea excitabilităţii miocardului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Care este cauza sindromului Cushing?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Insuficiența hormonului antidiuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insuficiența de insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipofuncția glandei tiroide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipersecreția cortizolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipersecreția glucagonului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Sindromul Cushing:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este cauzat de hiposecreţia glucocorticoizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se caracterizează prin obezitate centripetă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se manifestă prin hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este însoţit de diabet insipid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se caracterizează prin hipoglicemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Selectați manifestările clinice ale sindromului Cushing:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hiperglicemia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poliuria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exoftalmia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Obezitatea centripetă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Selectați manifestările clinice ale sindromului Cushing:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipoglicemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperpigmentația tegumentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Osteoporoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertermia",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Feocromocitomul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este cauzat de hiposecreţia de cortizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se manifestă clinic prin hipertensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este determinat de sinteza sporită a melaninei în piele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se caracterizează prin sinteza sporită a aldosteronului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este determinat de hiperplazia cortexului suprarenalelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Selectați ce este caracteristic pentru hipocorticism (boala Adison):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Micșorarea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Exoftalmia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Edeme",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperglicemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea temperaturii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Selectați manifestările clinice ale hipocorticismului (boala Adison):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hiperpigmentația tegumentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipoglicemia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polifagia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Obezitatea centripetă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Hipocorticismul (boala Adison) se caracterizează prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Obezitate centripetă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea conţinutului de Na ⁺, Cl⁻ şi creşterea K⁺ în sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperglicemie, glucozurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperpigmentarea tegumentelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Hormonii sexuali:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Se sintetizează numai în glandele sexuale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul membranaro-intracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivaţi ai aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt reglaţi prin intermediul gonadotropinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează receptori membranari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Hormonii sexuali sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Folitropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Testosteronul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul luteinizant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Estradiolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Progesterona",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Referitor la hormonii sexuali feminini sunt corecte afirmaţiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Estrogenii se sintetizează în corpul galben",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Progesterona se sintetizează în folicului ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În prima fază a ciclului ovarian se sintetizează în special progesterona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În prima fază a ciclului ovarian se sintetizează în special estrogenii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În faza a doua a ciclului ovarian se sintetizează în special estrogenii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Referitor la reglarea sintezei şi secreţiei hormonilor sexuali sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lutropina inhibă sinteza şi secreţia hormonilor sexuali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folitropina stimulează spermatogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Folitropina induce dezvoltarea foliculilor ovarieni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lutropina contribuie la dezvoltarea musculaturii scheletului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Progesterona stimulează secreţia lutropinei şi folitropinei şi inhibă secreţia prolactinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Androgenii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în celulele interstiţiale Leydig din testicule",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează receptori membranari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Principalul reprezentant este androstendionul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt de natură proteică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectaţi efectele metabolice ale androgenilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activează replicarea şi transcrierea, stimulând sinteza proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Determină bilanţ azotat negativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Induc sinteza proteinelor în ficat şi rinichi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează mineralizarea ţesutului osos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă hiperglicemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Selectaţi efectele fiziologice ale androgenilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează spermatogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Controlează dezvoltarea caracterelor sexuale secundare şi a comportamentului la bărbaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Au efect anabolizant asupra scheletului şi a muşchilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă sinteza anticorpilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Selectaţi efectele fiziologice ale estrogenilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Controlează dezvoltarea organelor genitale feminine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Controlează dezvoltarea caracterelor sexuale secundare feminine",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q64_option2.png"
+      },
+      {
+        "text": "Au efect anabolizant asupra scheletului şi a muşchilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Au efect hiperglicemiant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asigură desfăşurarea sarcinii, a procesului de naştere şi lactaţia",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

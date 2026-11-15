@@ -1,0 +1,1756 @@
+[
+  {
+    "id": 1,
+    "question": "Acțiunea sedativă și moderat antipsihotică se exprimă prin următoarele efecte, cu excepția. Stabiliți această ex- cepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scade temperatura corpului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Favorizează somnul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amplifică acțiunea halucinogenelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează respirația",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Potențează acțiunea analgezicelor opiacee",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Marcaţi hipnoticul ce manifestă acţiune minimă asupra fazei rapide a somnului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Barbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentobarbital",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Indicaţi remediul hipnotic din grupa derivaţilor alifatici:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Amobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brotizolam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cloralhidrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cloropiramină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zopiclon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Marcaţi care din următoarele medicamente aparţin grupei benzodiazepinelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Baclofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clonazepam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glutetimidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Meprobamat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Neuroleptice derivați ai fenotiazinei sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clorpromazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clozapină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Levopromazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Propazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triflurpromazină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectaţi receptorii interacţiunea cu care explică efectul anxiolitic al diazepamului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Adrenoreceptorii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii benzodiazepinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii dopaminici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colinoreceptorii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Receptorii opioizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Marcaţi hipnoticul precursor al serotoninei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Amobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bromizoval",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "L-triptofan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prometazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triazolam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Selectaţi hipnoticul cu cel mai marcat efect de postacţiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenibut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxibat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zolpidem",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zopiclonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Numiţi hipnoticul ce nu diminuează performanţa psihomotorie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Barbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cloralhidrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triazolam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Marcaţi contraindicaţia absolută la administrarea barbituricelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Anxietate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Agitaţie psihomotorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Porfirie hepatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eclampsie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tetanos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Acțiune inductoare posedă hipnoticele enumerate mai jos, cu o singură excepţie. Marcaţi care este această ex- cepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Barbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ciclobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secobarbital",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Marcaţi hipnoticul ce posedă acţiune coleretică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Amobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Barbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ciclobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentobarbital",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Menționați care este antagonistul administrat în intoxicația cu sulfat de magneziu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Iodură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sulfat de fier",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Neurolepticele-derivații butirofenonei sunt următoarele, cu o singură excepţie. Marcaţi care este această excep- ţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Benzperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clorpromazină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Haloperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metorină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Determinaţi prin ce se explică efectul antipsihotic al neurolepticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Deprimarea proceselor colinergice în SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimarea proceselor dopaminergice în SNC",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea proceselor dopaminergice în SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea proceselor adrenergice în SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea proceselor colinergice în SNC",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Determinaţi preparatul neuroleptic, derivat ai tioxantenei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clorprotixen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fluspirilen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levomepromazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sulpirid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Etaminalul sodic exercită efectele enumerate mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Anticonvulsiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipnotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Narcotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativ",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Efectele midazolamului sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Anticonvulsiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anxiolitic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipnotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Timostabilizator",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Particularităţile acţiunii benzodiazepinelor asupra somnului sunt cele ce urmează, cu o singură excepţie. Marca-ţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Esenţial nu influenţează somnul rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Măresc durata totală a somnului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micșorează numătul de treziri nocturne",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scad durata totală a somnului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scad latenţa somnului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Tranchilizantele minore (de zi) sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Diazepam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenibut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Medazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Meprobamat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tofizopam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Preparatele utilizate în crizele tonico-clonice generalizate sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clonazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenitoină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levodopă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidul valproic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Determinaţi preparatul tranchilizant cu acţiune antidepresivă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Alprazolam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Trihexifenidil posedă efectele enumerate de mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Xerostomie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea tensiunii intraoculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constipații",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea tensiunii intraoculare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Neurolepticele sunt utilizate în următoarele cazuri, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Crizele hipertensive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parkinsonism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Psihoze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Schizofrenie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vomă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Reacțiile adverse ale neurolepticelor sunt cele enumerate de mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Depresie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Parkinsonism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somnolenţă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Determinaţi antagonistul benzodiazepinelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nozepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clordiazepoxid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flunitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flumazenil",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicațiile pentru utilizarea anxioliticelor sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Nevroze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insomnii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sindrom convulsiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sindrom extrapiramidal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Premedicaţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Evidenţiaţi preparatul cu potenţă anxiolitică marcată și acţiune antidepresivă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clordiazepoxid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flunitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alprazolam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Neuorolepticele posedă următoarele efecte, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Antivomitiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertermic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antipsihotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Numiţi preparatul hipnotic din grupul H ₁-antihistaminicelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Glutetimidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Temazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bromisoval",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difenhidramină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenibut",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Precizați preparatul hipnotic din grupul nebenzodiazepinelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cloralhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zolpidem",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flurazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difenhidramină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Determinați prin ce se explică efectul antipsihotic al neurolepticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimularea proceselor adrenergice în sistemul nervos central",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimarea proceselor adrenergice în sistemul nervos central",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea proceselor dopaminergice în sistemul nervos central",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimarea proceselor dopaminergice în sistemul nervos central",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea receptorilor colinergici în sistemul nervos central",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Simptomele clinice în intoxicațiile cu barbiturice sunt următoarele, cu o singură excepţie. Marcaţi care este ace- astă excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Colaps",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertermie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotermie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Leziuni buloase ale pielei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sudoraţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Manifestările abstinenţei la utilizarea îndelungată a barbituricelor sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Agitaţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convulsii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Delir",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somnolenţă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tremor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Administrarea zilnică de barbiturice dezvoltă următoarele fenomene adverse, cu excepția. Marcaţi care este ace- astă excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimulare respiratorie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toleranţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dependenţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dereglarea modelului fiziologic de somn",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hepatotoxicitate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Evidențiați preparatul hipnotic cu durată lungă de acțiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Zopiclonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bromizoval",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nitrazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Precizaţi doză în care barbituricele manifestă efect hipnotic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "30-40 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "50-60 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "100-200 mg",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "300-350 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "350-400 mg",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Numiţi doză în care barbituricele exercită acţiune anticonvulsivantă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "10-20 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "30-40 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "50-60 mg",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "80-100 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "100-200 mg",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Marcați hipnoticul nonbarbituric:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cloralhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenibut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Meprobamat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Midazolam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zopiclonă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Anticonvulsivantele simptomatice care inhibă puternic centrul respirației sunt cele ce urmează, cu o singură ex- cepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Barbital sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenazepamul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cloralhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Anticonvulsivantele simptomatice sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excep- ţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cloralhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piracetam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Suxametoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Menționați preparatul antiparkinsonian:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fentanil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levomepromazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levodopă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenazepam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Preparatele antiparkinsoniene sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Levodopă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trihexifenidil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midantan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Selegilină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Marcaţi preparatul benzodiazepinic utilizat în convulsii de geneză necunoscută:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Temazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Midazolam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flunitrazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Efectele adverse ale levodopei sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dezvoltarea toleranței",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mioză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea tensiunei intraoculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenomene dispeptice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Din tonizantele generale fac parte următoarele preparate, cu o singură excepție. Marcați această excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rantarina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efedrina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Echinopanax",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pantocrina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng (panax)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Precizați concentrația etanolului la care efectul antiseptic este maxim:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "5-8%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "10-20%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "30-40%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "50-70%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "90%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Numiți în intoxicația cu ce substanță alcoolul etilic este folosit ca antidot:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Barbiturice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidepresive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Benzodiazepine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neuroleptice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Etilenglicol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Numiți preparatul utilizat în tratamentul alcoolismului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Difenhidramină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Disulfiram",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diflunisal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dextrametorfan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difenoxilat",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q49_option5.png"
+      }
+    ],
+    "source_page": 18,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Menționați cum influenţează disulfiramul asupra metabolismului alcoolului etilic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Intensifică oxidarea alcoolului etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă oxidarea alcoolului etilic în faza de acetaldehidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intensifică eliminarea alcoolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micşorează absorbţia alcoolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Măreşte absorbţia alcoolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  }
+]

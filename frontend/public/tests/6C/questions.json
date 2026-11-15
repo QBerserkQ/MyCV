@@ -1,0 +1,2140 @@
+[
+  {
+    "id": 1,
+    "question": "Hormonii hipotalamusului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt de natură steroidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivaţi ai aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează secreţia hormonilor adenohipofizari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prezintă peptide scurte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt liberinele şi statinele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Selectați liberinele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hormonul luteinizant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prolactina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul foliculostimulant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticoliberina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gonadoliberina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Liberinele sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tireoliberina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gonadoliberinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați statinele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Somatostatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prolactostatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tireostatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gonadostatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticostatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectați hormonii adenohipofizari de natură glicoproteică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hormonul tireotrop",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul foliculostimulant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul de creștere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prolactina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați hormonii adenohipofizari de natură glicoproteică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Melanotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul luteinizant",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Hormonii hipofizari glicoproteici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tireotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Corticotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul luteinizant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul foliculostimulant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prolactina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Hormonii adenohipofizari sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Corticoliberina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gonadoliberinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prolactostatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Hormonii adenohipofizari:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reglează secreția hormonilor hipotalamici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivaţi ai aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează sinteza și secreția hormonilor periferici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt de natură proteică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Hormonii adenohipofizari:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt de natură proteică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivaţi ai aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt steroizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează funcţiile altor glande endocrine periferice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Hormonii neurohipofizari:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt hormonii tropi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se produc în lobul anterior al hipofizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt vasopresină şi oxitocină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prezintă nonapeptide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Hormonii-derivaţi ai proopiomelanocortinei (POMC) sunt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Corticotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prolactina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gonadotropinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Selectați hormonii derivați ai proopiomelanocortinei (POMC):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lipotropinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melanoliberina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul foliculostimulant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somatotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul adrenocorticotrop",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectați peptidele derivate de la proopiomelanocortină (POMC):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Endorfinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melanotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Somatostatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul luteinizant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasopresina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Adrenocorticotropina (ACTH, corticotropina):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează secreţia gluco-, mineralocorticoizilor şi a hormonilor androgeni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Amplifică sinteza glucagonului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează transformarea colesterolului în pregnenolonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un hormon de natură steroidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Selectați hormonii somatomamotropi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prolactina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxitocina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonul de creștere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Corticotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Hormonii somatomamotropi sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Somatotropina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Corticotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prolactina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lactogenul placentar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Corticotropina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un hormon de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează sinteza și secreția catecolaminelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează transformarea colesterolului în pregnenolonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează secreţia gluco- și mineralocorticoizilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Hormonul foliculostimulant (FSH):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în foliculii ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează dezvoltarea foliculilor ovarieni şi pregătirea lor pentru ovulaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Controlează funcţiile glandelor sexuale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă spermatogeneza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Hormonul luteinizant (LH):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează sinteza estrogenilor şi a progesteronei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în corpul galben",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează dezvoltarea foliculilor ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este de natură glicoproteică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Hormonul luteinizant (LH):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează sinteza estrogenilor şi a progesteronei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Promovează dezvoltarea foliculilor ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează dezvoltarea glandelor mamare şi lactaţia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în corpul galben",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o glicoproteină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Oxitocina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se mai numește hormon antidiuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în foliculii ovarieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exercită acțiune contractilă asupra uterului în travaliu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Contribuie la contracția celulelor mioepiteliale în glanda mamară și la ejecția laptelui",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Prolactina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în hipotalamus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează dezvoltarea glandelor mamare şi lactaţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Controlează iniţierea şi întreţinerea lactaţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează numai în glandele mamare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un hormon de natură steroidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Prolactina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reglează funcţia glandelor sexuale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează dezvoltarea glandelor mamare şi lactaţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Controlează iniţierea şi întreţinerea lactaţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează numai în glandele mamare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un hormon de natură steroidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Referitor la vasopresină sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Țesutul-ţintă – epiteliul tubilor contorţi distali şi colectori ai rinichiului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Țesutul-ţintă – epiteliul intestinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În insuficienţa de vasopresină se dezvoltă diabetul steroid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se mai numeşte hormon antidiuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Menţine osmolaritatea şi volumul lichidului extracelular",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Referitor la vasopresină sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se mai numeşte hormon antidiuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Menţine osmolaritatea şi volumul lichidului extracelular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În insuficienţa de vasopresină se dezvoltă diabetul steroid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Țesutul-ţintă pentru vasopresină este rinichiul – epiteliul tubilor contorţi distali şi colectori",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în suprarenale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Somatotropina (hormonul de creştere):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acţionează prin intermediul somatomedinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează sinteza și secreția de somatoliberină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Controlează creşterea postnatală, dezvoltarea scheletului şi a ţesuturilor moi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă procesele anabolice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectaţi efectele metabolice ale somatotropinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Determină bilanţ azotat pozitiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă transcrierea şi translaţia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă gluconeogeneza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează sinteza proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă lipoliza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Tireotropina (TSH):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este sintetizată în glanda tiroidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este precursorul hormonilor tiroidieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este derivat al tirozinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin intermediul AMP ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activează sinteza şi secreţia iodtironinelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectați hormonii care reglează homeostazia calciului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calcitriolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Parathormonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Iodtironinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Calcitonina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este hormon de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează concentraţia calciului şi a fosfaţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este sintetizată de celulele C ale glandei tiroide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează asupra intestinului și a rinichilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Calcitonina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este sintetizată de celulele C adiacente celulelor foliculare ale glandei tiroide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează concentraţia calciului şi a fosfaţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul citozolic-nuclear",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormon de natură steroidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează asupra intestinului, rinichilor şi a oaselor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectații efectele biologice ale calcitoninei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează absorbția calciului și a fosfaților din intestin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin intermediul calcitriolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micșorează concentrația calciului și a fosfaților în plasmă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă reabsorbția calciului și a fosfaților în rinichi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează depozitarea de Ca²⁺ și fosfat în oase",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Referitor la 1,25 dihidroxi-colecalciferol (calcitriol) sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinteza calcitriolului este controlată de parathormon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se produce în intestin din vitamina D alimentară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este forma activă a vitaminei D₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se obţine prin 2 hidroxilări ale vitaminei D₃ în ficat şi în rinichi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la reglarea concentraţiei plasmatice de sodiu şi potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Referitor la 1,25 dihidroxi-colecalciferol (calcitriol) sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acționează prin calmodulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin inozitol-trifosfați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin AMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Promovează absorbția intestinală de calciu prin inducția CBP din epiteliul intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la reglarea concentrației de calciu și fosfați",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Calmodulina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este generată sub acțiunea guanilatciclazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o enzimă membranară ce generează inozitolfosfați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de AMP ciclic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă o proteină fixatoare de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În complex cu calciu reglează activitatea unor enzime, proteine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Calmodulină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Poate fixa Fe²⁺ şi Mg²⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conţine 4 domenii de fixare pentru Ca²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o nucleotidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conţine multe resturi de Arg şi Lys",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În complex cu Ca²⁺ este mesager secund pentru unii hormoni",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Complexul Ca⁺⁺ -calmodulină reglează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Contracţiile muşchilor netezi şi a microfilamentelor din celulele nemusculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea unor proteinkinaze",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Expresia genelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza ADN",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Biosinteza proteinelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Tireoglobulina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este hormon reglator al hipotalamusului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este hormon tiroidian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este proteina de transport a hormonilor tiroidieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este hormon trop al hipofizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o glicoproteină-precursor al hormonilor tiroidieni",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Tireoglobulina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este hormon trop al hipofizei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este proteina de transport a hormonilor tiroidieni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este precursor al hormonilor tiroidieni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conţine peste 100 de resturi de tirozină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este hormon reglator al hipotalamusului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Selectați proteinele transportatoare de iodtrionine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Albuminele plasmatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemoglobină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transferină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prealbumina fixatoare de tiroxină (TBPA)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Globulina fixatoare de tiroxină (TBG)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Iodtironinele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt sintetizate în glandele paratiroide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt derivate ai tirozinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt sintetizate în glanda tiroidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează metabolismul calciului și al fosfaților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin mecanismul membranaro-intracelular",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Iodtironinele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt derivaţi ai tirozinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt sintetizaţi în glandele paratiroide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt triiodtironina (T ₃) şi tiroxina (T ₄)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează prin mecanismul membranaro-intracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează metabolismul calciului şi al fosfaţilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Selectați efectele metabolice ale T₃ and T ₄:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Posedă efect anabolic asupra glucidelor şi lipidelor (glucide, lipide)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scad viteza metabolismului bazal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează echilibrul între producerea de căldură și sinteza de ATP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglează metabolismul calciului și al fosfaților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează fosforilarea oxidativă în mitocondrii și utilizarea oxigenului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Selectați efectele metabolice ale T₃ and T ₄:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulează producerea ATP-ului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu posedă acţiune calorigenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scad viteza metabolismului bazal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posedă efect anabolic asupra glucidelor şi lipidelor (glucide, lipide)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intensifică catabolismul proteinelor (bilanţ azotat negativ)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Selectați efectele metabolice ale T₃ and T ₄:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reglează metabolismul oxidativ prin inducţia Na ⁺/K ⁺-ATP-azei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează fosforilarea oxidativă în mitocondrii şi utilizarea de O₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă ATP-sintaza și complexele lanțului respirator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În concentraţii fiziologice posedă efect decuplant puternic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglează diviziunea şi diferenţierea celulară, îndeosebi a sistemului nervos şi scheletic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Referitor la biosinteza iodtironinelor sunt corecte afirmaţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc prin iodurarea tirozinei libere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc prin iodurarea resturilor de tirozină din componenţa tironinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc prin iodurarea resturilor de tirozină din componenţa tireoglobulinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea iodului şi iodurarea tirozinei sunt catalizate de tireoperoxidaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru iodurarea tirozinei se utilizează iodul oxidat (I ⁺)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Referitor la reglarea sintezei și secreției iodtironinelor sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glanda tiroidă posedă mecanisme de autoreglare independente de tireotropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acțiunea tireoliberinei și a tireotropinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În cazul unui conținut scăzut de iod se sintetizează preponderent T₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina inhibă secreția iodtironinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nivelul scăzut de T₃ plasmatic inhibă sinteza tireotropinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Hiperfuncţia glandei tiroide se manifestă prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Obezitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Somnolenţă, memorie scăzută",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea temperaturii corpului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bilanţ azotat negativ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bradicardie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Selectați manifestările clinice ale hipofuncţiei glandei tiroide la copii (cretinism):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tahicardie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea temperaturii corpului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exoftalmie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Statură joasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Retard mental",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Selectați manifestările clinice ale hipofuncţiei glandei tiroide la maturi (mixedem):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Micșorarea temperaturii corpului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Statură joasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bradicardie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Retard mental",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exoftalmie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Homeostazia extracelulară a calciului este asigurată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Parathormonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calcitonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitaminele K şi E",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1,25-dihidroxi-colecalciferolul (D ₃)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tireotropina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Care este rolul parathormonului în metabolismul vitaminei D ₃?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activează sinteza vitaminei D₃ din provitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează sinteza provitaminei D din colesterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează sinteza calcitriolului prin activarea 25-hidroxilazei din ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează sinteza calcitriolului prin activarea 1-hidroxilazei rinichiului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Favorizează absorbția intestinală a vitaminei D₃",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Parathormonul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează sub formă de preprohormon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acționează prin AMP ciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în formă activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este sintetizat în glanda tiroidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este derivat al tirozinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Parathormonul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creşte calcemia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşte fosfatemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă absorbţia calciului şi fosfaţilor din intestin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşte capacitatea osului de a fixa calciul şi fosfaţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează reabsorbţia calciului, dar inhibă reabsorbţia fosfaţilor în rinichi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Parathormonul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creşte fosfatemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă absorbţia calciului şi fosfaţilor din intestin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează reabsorbţia calciului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă reabsorbţia fosfaţilor în rinichi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşte calcemia",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Hiperparatiroidismul se manifestă prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipocalcemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperfosfatemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipercalcemie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipofosfatemie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipernatremie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Hiperparatiroidismul se manifestă prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipocalcemie şi hiperfosfatemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipercalcemie şi hiperfosfatemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipercalcemie şi hipofosfatemie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excreţia sporită a calciului cu urina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Osteoporoză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Hipoparatiroidismul se caracterizează prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Osteoporoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Depolarizarea membranelor şi hiperexcitabilitatea celulelor musculare şi nervoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mobilizarea calciului şi fosfatului din oase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipocalciemie şi hiperfosfatemie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipercalciemie şi hiperfosfatemie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Selectați proteinele sinteza cărora este indusă de următorii hormoni:",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul-inductor",
+      "right": "Proteina sintetizată"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Lipocortinele"
+      },
+      {
+        "left": "Calcitriolul",
+        "left_image": null,
+        "right": "CaBP intestinală (calcium-binding protein)"
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Selectați proteinele sinteza cărora este indusă de următorii hormoni:",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul-inductor",
+      "right": "Proteina sintetizată"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Fosfoenolpiruvatcarboxikinaza"
+      },
+      {
+        "left": "Triiodtironina",
+        "left_image": null,
+        "right": "Termogenina"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectați enzimele sinteza cărora este indusă de următorii hormoni:",
+    "type": "matching",
+    "columns": {
+      "left": "Hormonul-inductor",
+      "right": "Proteina sintetizată"
+    },
+    "pairs": [
+      {
+        "left": "Cortizolul",
+        "left_image": null,
+        "right": "Fructozo-1,6-difosfataza"
+      },
+      {
+        "left": "Triiodtironina",
+        "left_image": null,
+        "right": "Na+,K+-ATP-aza"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  }
+]

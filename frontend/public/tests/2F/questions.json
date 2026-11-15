@@ -1,0 +1,1683 @@
+[
+  {
+    "id": 1,
+    "question": "În aspect aplicativ, ca disciplină medicală, farmacologia descrie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Managementul farmaceutic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Principiile clasificării medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectele principale ale remediilor medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indicațiile și contraindicațiile pentru administrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Patogenie a dezvoltării maladiilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Farmacologia se divizează în următoarele compartimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Generală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farmacografia sau receptura",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farmaco- și fitoterapie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farmacotoxicologie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Specială",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Precizaţi ce include termenul de farmacocinetică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Absorbţia substanţelor medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tipurile acţiunii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Distribuţia substanţelor medicamentoase în organism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Biotransformarea medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectele farmacologice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Marcaţi ce include termenul de farmacodinamie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Locul acţiunii substanţelor medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectele farmacologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mecanismele de acţiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Depozitarea substanţelor medicamentoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excreţia substanţelor medicamentoase din organism",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Specificaţi ce include termenul farmacodinamia:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Căile de administrare a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inducția enzimelor de metabolizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modul de acțiune a medicamentelor asupra organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectele terapeutice ale medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectele secundare ale medicamentelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Enumeraţi factorii, care pot favoriza absorbţia medicamentelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Soluția hidrica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Suprafața mare de absorbție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Soluție uleioasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Circulație săracă la locul absorbției",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diluție mare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Marcaţi factorii, care pot îngreuna absorbţia:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Soluția sub formă de suspensie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Concentrație mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suprafața limitată de absorbție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Soluție apoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suprafață mare a intestinului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Penetrarea barierelor biologice de către substanţele medicamentoase se desfășoară prin următoarele tipuri de transfer:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Difuziunea pasivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Difuziune accelerată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difuziunea facilitată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pasajul prin intermediul unui sistem transportator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scădere a pH-ului mediului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Marcaţi factorii, care influenţează amplitudinea absorbţiei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Caracteristicile formei farmaceutice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Biodisponibilitate a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidare a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Starea funcțională a organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excreție renală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Marcaţi factorii, care influenţează amplitudinea absorbţiei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Proprietățile fizico-chimice ale substanței medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asocierea cu alte substanțe medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Permeabilitatea membranelor biologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hidroliză cu formare de compuși inactivi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eliminare digestivă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Valoarea disponibilităţii preparatelor farmacologice este determinată de următoarele caracteristici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Căile de administrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Starea funcțional-biochimică a organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Caracteristicile formei farmaceutice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Particularitățile fizico-chimice ale medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ereditate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Notaţi modalităţile de transportare a substanţelor medicamentoase în plasma:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Legate de proteinele plasmatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Libere, dizolvate în plasma",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu ajutorul elementelor figurate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu nutrimente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prin hidroliză enzimatică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Efectul primului pasaj hepatic constă în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Poate limita administrarea orală a unui medicament",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi compensat prin creșterea dozei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate afecta administrarea topică a unui medicament",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Înseamnă trecerea medicamentului din ficat în intestin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Poate afecta administrarea intravenoasă a unui medicament",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Marcaţi acţiunile toxice ale medicamentelor în funcţie de sistemul sau organul inclus:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acțiunea ototoxică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acțiunea selectivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acțiunea nefrotoxică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acțiunea reflectorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acțiunea ulcerogenă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Determinaţi tipurile reacţiilor adverse toxice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reacții adverse de tip idiosincrazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacții adverse de tip alergic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacții adverse teratogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacții adverse mutagene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacții adverse cancerigene",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Marcaţi care sunt variantele interacţiunii medicamentelor cu nutrimentele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Influența alimentelor asupra absorbției și biodisponibilității preparatelor farmacologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Influența substanțelor medicamentoase asupra absorbției nutrimentelor din tubul digestiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Influența alimentelor asupra metabolismului și efectelor farmacologice ale medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Influență asupra biotransformării medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influență asupra eliminării renale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Factorii, care contribuie la inhibiţia absorbţiei nutrimentelor în timpul administrării medicamentelor sunt urmă- toarele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Modificarea proprietăților fizico-chimice a nutrimentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modificarea gustului nutrimentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lezarea directă a mucoasei intestinului subțire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Precipitarea de către medicamente a componentelor alimentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea secreției enzimelor digestive",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Enumeraţi căile de administrare a medicamentelor, care sunt influenţate de primul pasaj hepatic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Orală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sublingvală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intramusculară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Marcaţi căile enterale de absorbţie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Orală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intratecală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Auriculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Indicaţi căile enterale de administrare ale substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Perorală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intramusculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subcutană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Indicaţi căile parenterale de administrare ale substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Duodenală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intraperitoneală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intrarahidiană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intranazală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Marcaţi care căi de administrare asigură pătrunderea substanţelor medicamentoase în sânge, ocolind ficatul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Perorală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Duodenală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subarahnoidală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Notaţi căile externe de absorbţie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nazală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhalatorie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uretrală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intramusculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Notaţi care sunt căile de absorbţie a pudrelor și unguentelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Auriculară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cutanată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Orală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intratecală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Specificaţi formele farmaceutice, care pot fi administrate pe calea inhalatorie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Suspensii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aerosolii inhalatori",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gazele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vaporii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coloranţi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Numiţi formele medicamentoase aplicate local pe piele şi muşchi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pulberi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Paste",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mixturi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Siropuri",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Determinaţi prin ce se caracterizează administrarea perorală a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Face posibilă administrarea diverselor forme medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efect rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efect relativ încet",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dependența absorbției substanțelor medicamentoase în sânge de pH-ul mediului, de caracterul conținutului și motilitatea tractului gastrointestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Necesită dozarea strictă a preparatelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Determinaţi ce este caracteristic pentru administrarea intramusculară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Posibilitatea injectării numai a soluţiilor apoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Introducerea soluţiilor uleioase şi a suspensiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitatea injectării soluţiilor hipertonice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiunea se dezvoltă mai repede decât la administrarea subcutană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitate de a injecta soluţii hipotonice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Stabiliţi ce este caracteristic pentru administrarea intravenoasă a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Efect rapid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Necesitatea sterilizării soluţiilor injectabile şi respectarea asepticii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitatea introducerii soluţiilor hipertonice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Necesită asistenţă medicală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efect lent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Marcaţi afirmaţiile adevărate pentru administrarea intravenoasă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Evită orice prim pasaj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se pot administra sânge și produse din sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu se pot administra substanțe iritante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se indică în situații de urgență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu permite administrarea volumelor mari de lichide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Calea intravenoasă este utilizată la bolnavii cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rinită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Infarct miocardic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Piodermite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială acută",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Precizaţi ce este caracteristic pentru administrarea rectală a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Evitarea ficatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efect retard",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitatea absorbţiei apei, sărurilor, glucozei şi a peptidelor micromoleculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Absorbţia se realizează prin difuziunea simplă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este posibilă absorbţia substanţelor medicamentoase proteice, lipidice şi a polizaharidelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Marcaţi ce este caracteristic pentru administrarea prin inhalaţie a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Instalarea rapidă a efectului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efectul e uşor dirijabil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E calea de administrare a aerosolilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inactivare la primul pasaj hepatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asigură efect topic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Determinaţi cum se numesc fenomenele adverse ce apar în urma administrării repetate a substanţei medicamen- toase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinergism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toleranţă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indiferenţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suspendare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţii alergice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Selectaţi ce fenomene pot apărea la administrarea repetată a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Toleranţa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Idiosincrazia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cumularea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dependenţa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antagonism",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Utilizarea îndelungată a medicamentelor (persoanele în vârstă, afecţiuni cronice) poate favoriza apariţia unor efecte adverse. Marcaţi aceste efecte adverse:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dereglarea digestiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sporirea efectului farmacologic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dereglarea poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sporirea rezistenței organismului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dereglarea asimilării medicamentelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Precizaţi prin ce se caracterizează dependenţa medicamentoasă fizică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Abstinenţă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toleranţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tahifilaxie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o stare fiziologică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Simptomele opuse acţiunilor substanţei respective",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Marcaţi tipurile farmacodependenţei în funcţie de particularităţile sale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Toleranţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenomen ”rebound”",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Psihică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fizică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Idiosincrazie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Stabiliţi cum se pot obţine efectele de tip retard:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Implantarea subcutanată de pelete",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Administrare rectală de supozitoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Injectarea intramusculară de soluţii uleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Injectarea intramusculară de suspensii microcristaline",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Administrare prin inhalaţie de aerosoli",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Efecte de tip retard se pot obţine prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Implantarea subcutanată de pelete",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Injectarea intramusculară de soluții uleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Injectarea intramusculară de suspensii microcristaline",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Administrarea inhalatorie a aerosolilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Administrarea rectală de supozitoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Determinaţi care factori pot favoriza apariţia reacţiilor adverse de tip toxic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Indicele terapeutic mic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ineficienţa funcţionării organelor de metabolizare şi eliminare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Interacţiunile medicamentoase cu efect sinergic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Contact prealabil cu substanţa activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Volum de distribuţie mare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Selectaţi ce fenomene se pot observa la utilizarea asociată a substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sumarea efectelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antagonismul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Potenţierea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Deprindere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cumulare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Stabiliţi tipurile de antagonism medicamentos:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fiziologic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chimic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Competitiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibitor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Supresor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Enumeraţi care din reacţiile de biotransformare se referă la reacţii de conjugare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Metilarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucuronconjugarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acetilarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hidroliza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Enumeraţi care grupe de preparate se utilizeză în tratamentul reacţiilor alergice medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antihistaminicele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Agoniștii adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucocorticoizii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiinflamatoare nesteroidiene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anticolinergice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Marcaţi grupele de preparate utilizate în tratamentul reacţiilor alergice medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antihistaminice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucocorticoizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiinflamatoare nesteroidiene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aceclidină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Menţionaţi care din următoarele substanţe acţionează indirect (lipsa acţiunii cu receptorii):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reserpină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dopamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efedrină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicaţi medicamentele contraindicate în sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cărbune activat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cloramfenicolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenoterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tetraciclină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  }
+]

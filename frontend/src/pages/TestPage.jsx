@@ -1,4 +1,3 @@
-
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { tests } from "../dataJson/tests";
@@ -16,8 +15,29 @@ function shuffleArray(items = []) {
     return result;
 }
 
+// Вопрос на сопоставление (type: "matching", pairs: [{ left, left_image, right }]).
+function isMatching(question) {
+    return question?.type === "matching" && Array.isArray(question.pairs);
+}
+
 // Создаёт перемешанную копию вопроса, сохраняя correct у каждого варианта.
 function shuffleQuestion(question) {
+    if (isMatching(question)) {
+        // id пары = её исходный индекс, по нему хранится выбранный ответ.
+        const pairs = question.pairs.map((pair, index) => ({
+            ...pair,
+            id: index,
+        }));
+
+        return {
+            ...question,
+            options: [],
+            pairs: shuffleArray(pairs),
+            // Варианты ответов для выпадающих списков (без повторов).
+            choices: shuffleArray([...new Set(pairs.map((pair) => pair.right))]),
+        };
+    }
+
     return {
         ...question,
         options: shuffleArray(question.options ?? []),
@@ -52,6 +72,40 @@ function isMultipleChoice(question) {
         question.type === "multi_select" ||
         question.type === "multiple_select" ||
         getCorrectIndexes(question).length > 1
+    );
+}
+
+// Нужна ли кнопка «Verifică răspunsul» (ответ проверяется не сразу).
+function requiresCheck(question) {
+    return isMatching(question) || isMultipleChoice(question);
+}
+
+// Дан ли хотя бы один ответ на вопрос.
+// Для сопоставления ответ - объект { [pair.id]: выбранный текст }.
+function isAnswered(question, answer) {
+    if (isMatching(question)) {
+        return Object.values(answer ?? {}).some(Boolean);
+    }
+
+    return (answer ?? []).length > 0;
+}
+
+function isPairCorrect(pair, answer) {
+    return (answer ?? {})[pair.id] === pair.right;
+}
+
+// Вопрос засчитывается, только если ответ полностью правильный.
+function isAnswerCorrect(question, answer) {
+    if (isMatching(question)) {
+        return question.pairs.every((pair) => isPairCorrect(pair, answer));
+    }
+
+    const selected = answer ?? [];
+    const correct = getCorrectIndexes(question);
+
+    return (
+        selected.length === correct.length &&
+        selected.every((index) => correct.includes(index))
     );
 }
 
@@ -142,22 +196,18 @@ function TestPage() {
 
     const currentQuestion = questions[currentIndex];
 
-    const answeredCount = Object.keys(answers).filter(
-        (id) => (answers[id] ?? []).length > 0
+    const answeredCount = questions.filter((question) =>
+        isAnswered(question, answers[question.id])
     ).length;
 
-    // Подсчёт баллов: правильны должны быть все выбранные ответы.
+    // Подсчёт баллов: правильны должны быть все выбранные ответы
+    // (для сопоставления - все пары).
     const score = useMemo(() => {
-        return questions.reduce((total, question) => {
-            const selected = answers[question.id] ?? [];
-            const correct = getCorrectIndexes(question);
-
-            const isCorrect =
-                selected.length === correct.length &&
-                selected.every((index) => correct.includes(index));
-
-            return total + (isCorrect ? 1 : 0);
-        }, 0);
+        return questions.reduce(
+            (total, question) =>
+                total + (isAnswerCorrect(question, answers[question.id]) ? 1 : 0),
+            0
+        );
     }, [answers, questions]);
 
     // Выбор или отмена выбора варианта ответа.
@@ -195,13 +245,33 @@ function TestPage() {
         }));
     }
 
+    // Выбор ответа для одной пары в вопросе на сопоставление.
+    function selectMatch(pairId, value) {
+        if (finished || !currentQuestion) return;
+
+        const questionId = currentQuestion.id;
+
+        // После проверки ответы заблокированы.
+        if (checkedQuestions[questionId]) return;
+
+        setAnswers((old) => {
+            const next = { ...(old[questionId] ?? {}) };
+
+            if (value) {
+                next[pairId] = value;
+            } else {
+                delete next[pairId];
+            }
+
+            return { ...old, [questionId]: next };
+        });
+    }
+
     // Проверка ответа по кнопке.
     function checkAnswer() {
         if (!currentQuestion) return;
 
-        const selected = answers[currentQuestion.id] ?? [];
-
-        if (selected.length === 0) return;
+        if (!isAnswered(currentQuestion, answers[currentQuestion.id])) return;
 
         setCheckedQuestions((old) => ({
             ...old,
@@ -253,13 +323,16 @@ function TestPage() {
         );
     }
 
-    const selectedOptions = answers[currentQuestion?.id] ?? [];
+    const matching = isMatching(currentQuestion);
+    const currentAnswer = answers[currentQuestion?.id];
+
+    const selectedOptions = matching ? [] : currentAnswer ?? [];
+    const selectedMatches = matching ? currentAnswer ?? {} : {};
 
     // Правильные ответы показываем только после проверки.
-    const feedbackShown =
-        isMultipleChoice(currentQuestion)
-            ? Boolean(checkedQuestions[currentQuestion?.id])
-            : selectedOptions.length > 0;
+    const feedbackShown = requiresCheck(currentQuestion)
+        ? Boolean(checkedQuestions[currentQuestion?.id])
+        : selectedOptions.length > 0;
 
     return (
         <main className="test-page">
@@ -335,7 +408,8 @@ function TestPage() {
                     <p className="result-description">
                         Un răspuns este considerat corect numai dacă toate
                         variantele corecte au fost selectate și nicio variantă
-                        greșită nu a fost selectată.
+                        greșită nu a fost selectată. La întrebările de
+                        asociere, toate perechile trebuie să fie corecte.
                     </p>
 
                     <div className="result-actions">
@@ -376,7 +450,7 @@ function TestPage() {
                                 key={question.id}
                                 type="button"
                                 className={`question-grid-item ${
-                                    answers[question.id]?.length
+                                    isAnswered(question, answers[question.id])
                                         ? "is-answered"
                                         : ""
                                 }`}
@@ -429,75 +503,172 @@ function TestPage() {
                     )}
 
                     <p className="answer-instruction">
-                        {isMultipleChoice(currentQuestion)
-                            ? "Selectează toate variantele corecte."
-                            : "Selectează o singură variantă."}
+                        {matching
+                            ? "Alege răspunsul corect pentru fiecare element."
+                            : isMultipleChoice(currentQuestion)
+                                ? "Selectează toate variantele corecte."
+                                : "Selectează o singură variantă."}
                     </p>
 
-                    <div className="answer-list">
-                        {currentQuestion.options.map((option, index) => {
-                            const selected = selectedOptions.includes(index);
+                    {matching ? (
+                        <div className="matching">
+                            {currentQuestion.columns && (
+                                <p className="matching-columns">
+                                    {currentQuestion.columns.left} ⇒{" "}
+                                    {currentQuestion.columns.right}
+                                </p>
+                            )}
 
-                            const multiple = isMultipleChoice(currentQuestion);
+                            <ul className="matching-list">
+                                {currentQuestion.pairs.map((pair, index) => {
+                                    const chosen =
+                                        selectedMatches[pair.id] ?? "";
+                                    const correct =
+                                        feedbackShown &&
+                                        isPairCorrect(pair, selectedMatches);
+                                    const wrong = feedbackShown && !correct;
 
-                            const optionClass = [
-                                "answer-option",
-                                selected ? "selected" : "",
-                                feedbackShown && option.correct ? "is-correct" : "",
-                                feedbackShown && selected && !option.correct
-                                    ? "is-incorrect"
-                                    : "",
-                            ]
-                                .filter(Boolean)
-                                .join(" ");
+                                    const itemClass = [
+                                        "matching-item",
+                                        correct ? "is-correct" : "",
+                                        wrong ? "is-incorrect" : "",
+                                    ]
+                                        .filter(Boolean)
+                                        .join(" ");
 
-                            return (
-                                <button
-                                    key={`${currentQuestion.id}-${index}`}
-                                    type="button"
-                                    className={optionClass}
-                                    onClick={() => selectOption(index)}
-                                    aria-pressed={selected}
-                                    disabled={multiple && feedbackShown}
-                                >
-                                    <span className="option-marker">
-                                        {selected
-                                            ? "✓"
-                                            : String.fromCharCode(65 + index)}
-                                    </span>
-
-                                    <span className="option-content">
-                                        {option.image && (
-                                            <img
-                                                src={getImageUrl(
-                                                    option.image,
-                                                    test.id
+                                    return (
+                                        <li
+                                            key={`${currentQuestion.id}-${pair.id}`}
+                                            className={itemClass}
+                                        >
+                                            <div className="matching-left">
+                                                {pair.left_image && (
+                                                    <img
+                                                        src={getImageUrl(
+                                                            pair.left_image,
+                                                            test.id
+                                                        )}
+                                                        alt={`Imagine pentru elementul ${index + 1}`}
+                                                        className="matching-image"
+                                                        loading="lazy"
+                                                    />
                                                 )}
-                                                alt={`Imagine pentru varianta ${index + 1}`}
-                                                className="option-image"
-                                                loading="lazy"
-                                            />
-                                        )}
 
-                                        {option.text && (
-                                            <span className="option-text">
-                                                {option.text}
-                                            </span>
-                                        )}
-                                    </span>
-                                </button>
-                            );
-                        })}
-                    </div>
+                                                {pair.left && (
+                                                    <span className="matching-left-text">
+                                                        {pair.left}
+                                                    </span>
+                                                )}
+                                            </div>
 
-                    {isMultipleChoice(currentQuestion) && (
+                                            <select
+                                                className="matching-select"
+                                                value={chosen}
+                                                onChange={(event) =>
+                                                    selectMatch(
+                                                        pair.id,
+                                                        event.target.value
+                                                    )
+                                                }
+                                                disabled={feedbackShown}
+                                                aria-label={`Răspuns pentru elementul ${index + 1}`}
+                                            >
+                                                <option value="">
+                                                    Alege răspunsul…
+                                                </option>
+
+                                                {currentQuestion.choices.map(
+                                                    (choice) => (
+                                                        <option
+                                                            key={choice}
+                                                            value={choice}
+                                                        >
+                                                            {choice}
+                                                        </option>
+                                                    )
+                                                )}
+                                            </select>
+
+                                            {wrong && (
+                                                <p className="matching-correct-answer">
+                                                    Răspuns corect:{" "}
+                                                    <strong>{pair.right}</strong>
+                                                </p>
+                                            )}
+                                        </li>
+                                    );
+                                })}
+                            </ul>
+                        </div>
+                    ) : (
+                        <div className="answer-list">
+                            {currentQuestion.options.map((option, index) => {
+                                const selected = selectedOptions.includes(index);
+
+                                const multiple = isMultipleChoice(currentQuestion);
+
+                                const optionClass = [
+                                    "answer-option",
+                                    selected ? "selected" : "",
+                                    feedbackShown && option.correct
+                                        ? "is-correct"
+                                        : "",
+                                    feedbackShown && selected && !option.correct
+                                        ? "is-incorrect"
+                                        : "",
+                                ]
+                                    .filter(Boolean)
+                                    .join(" ");
+
+                                return (
+                                    <button
+                                        key={`${currentQuestion.id}-${index}`}
+                                        type="button"
+                                        className={optionClass}
+                                        onClick={() => selectOption(index)}
+                                        aria-pressed={selected}
+                                        disabled={multiple && feedbackShown}
+                                    >
+                                        <span className="option-marker">
+                                            {selected
+                                                ? "✓"
+                                                : String.fromCharCode(65 + index)}
+                                        </span>
+
+                                        <span className="option-content">
+                                            {option.image && (
+                                                <img
+                                                    src={getImageUrl(
+                                                        option.image,
+                                                        test.id
+                                                    )}
+                                                    alt={`Imagine pentru varianta ${index + 1}`}
+                                                    className="option-image"
+                                                    loading="lazy"
+                                                />
+                                            )}
+
+                                            {option.text && (
+                                                <span className="option-text">
+                                                    {option.text}
+                                                </span>
+                                            )}
+                                        </span>
+                                    </button>
+                                );
+                            })}
+                        </div>
+                    )}
+
+                    {requiresCheck(currentQuestion) && (
                         <div className="answer-check">
                             <button
                                 type="button"
                                 className="test-button primary-button"
                                 onClick={checkAnswer}
                                 disabled={
-                                    selectedOptions.length === 0 || feedbackShown
+                                    !isAnswered(currentQuestion, currentAnswer) ||
+                                    feedbackShown
                                 }
                             >
                                 Verifică răspunsul
@@ -507,13 +678,13 @@ function TestPage() {
 
                     {feedbackShown && (
                         <p className="answer-feedback" aria-live="polite">
-                            {selectedOptions.length ===
-                            getCorrectIndexes(currentQuestion).length &&
-                            selectedOptions.every((index) =>
-                                getCorrectIndexes(currentQuestion).includes(index)
-                            )
-                                ? "Corect! Ai selectat toate variantele corecte."
-                                : "Răspuns incorect. Variantele corecte sunt evidențiate cu verde."}
+                            {isAnswerCorrect(currentQuestion, currentAnswer)
+                                ? matching
+                                    ? "Corect! Toate perechile sunt corecte."
+                                    : "Corect! Ai selectat toate variantele corecte."
+                                : matching
+                                    ? "Răspuns incorect. Pentru perechile greșite este afișat răspunsul corect."
+                                    : "Răspuns incorect. Variantele corecte sunt evidențiate cu verde."}
                         </p>
                     )}
 

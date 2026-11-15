@@ -1,0 +1,1196 @@
+[
+  {
+    "id": 1,
+    "question": "Numiţi antagonistul receptorilor opioizi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Metamizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Naloxonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Omnopon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentazocină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tramadol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Analgezicele opiacee sunt utilizate în cazurile ce urmează, cu o singură excepţie. Marcaţi care este această ex- cepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Traumatismele craniului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dureri postoperatorii pronunțate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neuroleptanalgezie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Premedicație înainte de narcoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Traume",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Morfina poate produce oricare dintre efectele de mai jos, cu o singură excepţie. Marcaţi care este această excep- ţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Deprimarea centrului tusei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimarea respiraţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Descongestionarea mucoasei traheobronşice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Favorizarea bronhospasmului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Paralizia cililor vibratili la nivelul mucoasei traheo-bronşice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Determinaţi care este mecanismul apariţiei vomei provocate de morfină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Activarea adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea directă a neuronilor centrului vomei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea hemoreceptorilor \"zonei declanşatoare\" a centrului vomei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea receptorilor mucoasei stomacului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea receptorilor opioizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Stabiliţi care este durata medie a efectului analgezic al morfinei la injectarea subcutanată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "20-30 min",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "4-5 ore",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "2-8 ore",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "24 ore",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "48 ore",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Menţionaţi prin ce se explică efectul analgezic al analgezicelor antipiretice (salicilaţilor şi derivaţilor pirazolo- nului):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dereglarea transmisiei impulsurilor prin fibrele nervoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea receptorilor opioizi din SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţa asupra componentului psihic al durerii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea receptorilor opioizi din SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea sintezei prostaglandinelor în ţesuturile periferice şi reducerea sensibilităţii nociceptorilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Indicaţi mecanismul acţiunii antipiretice a analgezicelor neopioide:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocarea centrului termoreglator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea termolizei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibarea receptorilor opioizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Îngustarea vaselor sanguine ale pielii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea termoproducţiei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicațiile analgezicelor antipiretice sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această exce- pţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dureri în tumori maligne",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dureri dentare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cefalee",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Migrenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Artralgii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Analgezicele antipiretice sunt utilizate în cazurile ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Boli inflamatorii acute de origine traumatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boli inflamatorii acute de origine infecţioasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Contuzii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Edemul angioneurotic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Întinderi ligamentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Marcaţi preparatul analgezic care se foloseşte pentru neuroleptanalgezie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clorpromazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clorprotixen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Haloperidol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Numiți preparatul analgezic opioid cu mecanism mixt de acțiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetaminofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Morfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentazocină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tramadol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Analgezicele antagoniști ai receptorilor opioizi sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Diprenorfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nalorfină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nalmefină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Naloxonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Naltrexonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Determinaţi analgezicul neopiaceic utilizat în durere dentară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aminofenazon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diflunisal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ketorolac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metamizol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salicilamidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Menţionaţi analgezicul opioid de provenenţă naturală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Codeină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heroină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidromorfonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peptidină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Reacțiile adverse ale analgezicelor opiacee din partea TGI sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Alterarea funcţiei hepatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anorexie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constipaţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polifagie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Xerostomie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Reacţiile adverse ale analgezicelor neopiacee, derivaţii paraaminofenolului, sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Agranulocitoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Methemoglobinemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trombocitopenie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tromboembolie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Efectele nedorite ale analgezicelor narcotice din partea sistemului renal sunt cele ce urmează, cu o singură exce- pţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dizurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Incotenenţă urinară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oligurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Poliurie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Retenţie urinară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Indicațiile analgezicelor opiacee sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Astm cardiac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diaree",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constipaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Edem pulmonar acut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Infarct miocardic acut",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Contrandicaţiile analgezicelor opiacee sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această ex- cepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Afecţiuni ale căilor biliare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coma alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tumori maligne",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pancreatita acută",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Travaliu în nașterea prematură",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Reacţiile adverse ale analgezicelor opiacee din partea sistemului cardiovascular sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bradicardie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Palpitaţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sincopă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tahicardia",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Simptomele clinice ale comei instalate în intoxicaţia cu analgezicele opiacee sunt cele enumerate de mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cianoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convulsii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Respiraţie aritmică (Cheine-Stokes)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Analgezicele opiacee sunt administrate în următoarele cazuri, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Abdomen acut",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anestezie intravenoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Perioada postoperatorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neuroleptanalgezie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sindrom algic puternic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Efectele analgezicelor opiacee sunt cele enumerate de mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Deprimarea respiraţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimarea tusei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diaree",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Retenţia urinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasmul sfincterului Oddi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Analgezicele opiacee sunt contraindicate în următoarele stări, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Abdomen acut până la stabilirea diagnosticului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni hepatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Edemul pulmonar acut",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertrofie a prostatei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotireoidism",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Precauțiile la administrarea analgezicelor opiacee sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aritmii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Astmul cardiac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipovolemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Psihoze toxice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vârstnici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectați preparatul analgezic opioid utilizat în calitate de antitusiv:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Codeină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dextromoramidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metadonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Morfină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Determinați preparatul analgezic opioid utilizat în calitate de remediu antidiareic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Difenoxilatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dihidrocodeină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Codeină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levorfanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Menționați preparatul analgezic care provoacă spasm al sfincterului Oddi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetaminofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Morfină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piroxicam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenilbutazon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Simptomele clinice în intoxicația cu opiacee la bătrâni sunt cele ce urmează, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Agitaţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bufeuri de căldură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diaree",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Greaţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vomă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Numiți antidotul administrat în intoxicația acută cu morfină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fentanil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Levorfanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Naltrexonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Talamonal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trimepiridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Analgezicele antipiretice, derivații de pirazolonă și pirozolidină sunt următoarele, cu o singură excepţie. Marca-ţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aminofenazonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Azapropazonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clofezonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metadonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metamizol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Menţionaţi analgezicul antipiretic derivat de pirazolonă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetaminofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenacetină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metamizol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diflunisal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salicilamidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicaţiile analgezicelor antipiretice sunt următoarele, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Artrită reumatoidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardialgii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lumbago",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nevralgii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Osteoartrite",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Alegeţi preparatul analgezic utilizat în ataralgezie în asociere cu diazepam:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Morfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q34_option2.png"
+      },
+      {
+        "text": "Codeină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Droperidol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

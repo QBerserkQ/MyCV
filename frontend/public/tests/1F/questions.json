@@ -1,0 +1,2561 @@
+[
+  {
+    "id": 1,
+    "question": "Toate căile de administrare enumerate sunt parenterale, cu o singură excepţie. Marcaţi care este această excep- ţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Intravenoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subcutană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Perorală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intramusculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subarahnoidiană",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Stabiliţi care din următoarele proprietăţi fizico-chimice ale medicamentelor este esenţială pentru filtrare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Solubilitate în lipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Solubilitate în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coeficient de partaj lipide/apă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pK mic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "a Afinitate pentru un sistem transportor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Toate căile de administrare enumerate sunt enterale, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Perorală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bucală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Numiţi timpul apariţiei efectului la administrarea enterală a medicamentelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "10-15 min",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Imediat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1-3 min",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peste 30-60 min",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "24 ore",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Numiţi care din următorii factori pot face dificilă absorbţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Substanţă medicamentoasă sub formă de soluţie apoasă, în cazul injectării intramusculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanță medicamentoasă sub formă de suspensie apoasă, injectată intramuscular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţie mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Circulaţie bogată la locul absorbţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suprafaţă mare de absorbţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Prin inhalaţie se pot administra majoritatea medicamentelor enumerate, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pulberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţe volatile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aerosoli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tincturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţe gazoase",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Marcaţi care din următoarele afirmaţii este incorectă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Locul principal al absorbţiei după administrarea orală este intestinul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele absorbite sublingual evită primul pasaj hepatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Particulele aerosolilor cu dimensiunile cuprinse între 1 şi 10 microni ajung şi acţionează la nivelul bronşiolelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Absorbția cea mai rapidă are loc după injectarea intravenoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Administrarea intrarectală (supozitoare, clistere) presupune efecte locale sau sistemice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Apariţia rapidă a efectului la administrarea medicamentelor prin inhalaţie este cauzată de următoarele afirmaţii, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Suprafaţă mare de contact a substanţei medicamentoase cu alveolele pulmonare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metabolismul intensiv (majorat) în celulele alveolare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhalare a lichidelor volatile şi a substanţelor gazoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vascularizare intensivă a plămânilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulare a beta 2-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Efectul farmacologic apare mai rapid la administrarea substanţei medicamentoase pe calea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Subcutană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intramusculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Perorală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intranazală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Numiţi care din următoarele afirmaţii defineşte acţiunea de tip agonist:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenomene metabolice declanşate prin activarea fosfatazelor specifice, dependente de calciu-calmodulină sau calciu-fosfolipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Medicamentele care se fixează de receptori și îi acționează, provocând efecte specifice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Interacţiune dintre medicament şi moleculele organismului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Interacţiune a medicamentului cu proteinele plasmatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intensitate a efectului, exprimată prin efectul maxim",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Numiţi mecanismul principal de absorbţie al substanţelor medicamentoase în tubul digestiv:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pinocitoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Filtrare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difuziune pasivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transport activ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difuziune facilitată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Particularităţile administrării parenterale a medicamentelor sunt următoarele cu excepția. Marcați excepția:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Efectul se dezvoltă rapid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitate de a folosi substanţe medicamentoase în stări de inconştiinţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitate de a folosi substanţe medicamentoase ce se distrug în tubul digestiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posibilitatea administrării substanţelor medicamentoase nesterile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sterilizare obligatorie a soluţiilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Acţionarea unor farmacoreceptori pot implica fenomenele de mai jos, cu o singură excepţie. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Modificări ale fluidităţii membranelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modificări conformaţionale ale unor macromolecule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Schimbări de permeabilitate membranară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modificări ale unor transportori activi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţare a unor enzime membranare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Marcaţi care din următoarele substanţe nu are funcţie de mesager al informaţiei biologice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Serotonină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Morfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dextran",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMPc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Precizaţi în ce limite de doză apar efectele adverse:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Doar în doze terapeutice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Doar în doze toxice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "In toate dozele enumerate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doar în doză nictimerală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doar în DL₅₀",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Stabiliţi prin ce termen se exprimă acţiunea medicamentelor care provoacă malformaţii congenitale în timpul sarcinii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acţiune mutagenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune embriotoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune cancerigenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune teratogenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune hepatotoxică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Factorii, care pot favoriza absorbţia medicamentelor sunt următorii, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Soluţie hidrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suprafaţă mare de absorbţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţie înaltă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Circulaţie bogată la locul absorbţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diluţie mare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Factorii, care pot împiedica absorbţia sunt următorii, cu excepţia. Identificaţi excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Soluţia sub formă de suspensie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentrația mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Suprafaţa limitată de absorbţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Formă solidă a medicamentului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diluţie mare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Penetrarea barierelor biologice de către substanţele medicamentoase se desfășoară prin următoarele tipuri de transfer, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Difuziune pasivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transport activ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difuziune facilitată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Difuziune accelerată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Endocitoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Căile enterale de absorbţie sunt următoarele, cu excepţia. Marcaţi excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Orală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjunctivală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bucală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Căile externe de administrare sunt următoarele, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Nazală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhalatorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colonică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uretrală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enterală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Notaţi care este calea de administrare a pulberilor pentru uz intern:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Orală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intraarterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vaginală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Marcaţi care este calea de administrare a pastelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Subcutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sublinguală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cutanată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rectală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhalatorie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Marcaţi care este calea de administrare a soluţiilor buvabile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Orală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intraosoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intrasternală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intratecală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intravenoasă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Pe calea inhalatorie sunt administrate următoarele substanţe, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aerosoli inhalatori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fumuri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gaze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vapori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Soluţii buvabile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicaţi calea de administrare, când biodisponibilitatea reprezintă 100%, adică este absolută:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Intravenoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhalatorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enterală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intrasternală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Variantele interacţiunii medicamentelor cu nutrimentele sunt următoarele cu excepţia. Marcaţi care este excep- ţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Influenţa alimentelor asupra absorbţiei preparatelor farmacologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţa substanţelor medicamentoase asupra absorbţiei nutrimentelor din tubul digestiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţa alimentelor asupra metabolismului și efectelor farmacologice ale medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influenţa alimentelor asupra biodisponibilităţii medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Influența alimentelor asupra eliminării renale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Motivele, care contribuie la inhibiţia absorbţiei nutrimentelor în timpul administrării medicamentelor sunt ur- mătoarele cu excepţia. Identificaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Modificare a proprietăților fizico-chimice a nutrimentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modificare a gustului nutrimentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lezarea directă a mucoasei intestinului subțire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Precipitarea de către medicamente a componentelor alimentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiția secreției enzimelor digestive",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Marcaţi cum se numesc substanţele, care inhibă metabolismul medicamentelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inductori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidanţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Supresori",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hidrolizatori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugatori",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Eliminarea medicamentelor din organism se face prin următoarele căi, cu excepţia. Identificaţi care este excep- ţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salivară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lapte matern",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lacrimală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lichid cefalorahidian",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Eliminarea medicamentelor din organism se face prin următoarele căi, cu o singură excepție. Marcați această excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salivară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lapte matern",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lacrimală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Venoasă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Parametrii farmacocinetici de bază ai biotransformării medicamentelor în organism sunt următorii, cu excepţia. Marcaţi, care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Biodisponibilitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Timp de înjumătăţire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clearence al medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posologie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Volum aparent de distributie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Avantajele căilor parenterale de administrare a medicamentelor sunt următoarele, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Respectare strictă a dozării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efect lent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Accesibilitate în cazul pacienţilor inconstienţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesită personal calificat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sterilitate obligatorie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Dezavantajele căilor injectabile de administrare sunt următoarele, cu excepţia. Marcaţi care este această excep- ţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Respectare obligatorie a apirogenităţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pericol al introducerii infecţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dureri la locul injectării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Respectare a sterilităţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Manifestare rapidă a efectului farmacologic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Notaţi care este dezavantajul căilor parenterale de administrare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Manifestarea rapidă a efectului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Respectarea strictă a dozei administrate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Administrarea medicamentelor degradate pe cale orală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesitatea unui personal calificat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Accesibilitate pentru bolnavii inconștienți",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Marcaţi, care formă farmaceutică specifică se injectează subcutanat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Soluţii apoase în volume mari (1000 ml și mai mult)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pastă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cremă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micropompe osmotice reîncărcabile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Următoarele forme farmaceutice se injectează subcutanat, cu excepţia. Marcaţi, care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Soluţii apoase izotone în volum de 0,5-2 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suspenzii foarte fine, ce se dizolvă lent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Implante sferice sau plate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micropompe osmotice reîncărcabile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creme și paste",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Alegeți, care este calea de administrare a soluțiilor buvabile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Internă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Externă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Auriculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intraarterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vaginală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicaţi care este calea de administrare a supozitoarelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Subcutanată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subarahnoidiană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vaginală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nazală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhalatorie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "În funcţie de efectul terapeutic se cunosc următoarele tipuri de doze, cu excepţia. Identificaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Doză terapeutică minimă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doză toxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doză letală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doză terapeutică maximă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doză intermediară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Factorii care influenţează absorbţia și biodisponibilitatea pe cale orală sunt următorii, cu excepţia. Notaţi excep- ţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Motilitate gastrică și intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Primul pasaj hepatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secreţia glandelor gastrice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sarcina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mediul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Indicaţi medicamentul cu acţiune indirectă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fentolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efedrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Azametoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Mecanismele de acţiune ale preparatelor farmacologice se petrec la următoarele nivele, cu excepţia. Stabiliţi ca- re este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Receptorii membranari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Canale ionice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aparat genetic al celulei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportori autocoizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Absorbția și distribuția medicamentelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Reproducerea acţiunii ligandului natural reprezintă următorul efect:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Litic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mimetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Selectiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inductor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Specific",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Blocarea competitivă a acţiunii ligandului natural reprezintă unul din efectele. Stabiliţi care este el:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Mimetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neselectiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Litic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Potenţator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Supresor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "În funcţie de efectul advers al medicamentului asupra organului, se disting următoarele forme de acţiune toxică a medicamentelor, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acţiunea neurotoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiunea hepatotoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiunea nefrotoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiunea ulcerogenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acțiunea terapeutică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Pentru prepararea pastelor se utilizează următoarele pulberi indiferente, cu excepția. Alegeți excepția:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Talc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Argilă albă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pudră de zahăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxid de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amidon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Marcați medicamentul cu acțiune topică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Morfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enalapril",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Benzocaină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Formele medicamentoase solide sunt următoarele, cu excepţia. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Drajeuri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pulberi pentru uz intern",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Granule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Emulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Capsule",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Formele farmaceutice solide sunt următoarele, cu excepţia. Selectaţi excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Trochisti",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brichete",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Unguentele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pelicule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Drajeuri",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Alegeţi forma farmaceutică semisolidă din cele enumerate mai jos:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pastă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sirop",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Capsule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pudră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suspensie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Formele medicamentoase gazoase includ:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aerosoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Caramele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sirop",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mixtură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pelicule oftalmice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Indicaţi preparatul, care provoacă dependenţă medicamentoasă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Diclofenac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Indometazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fentanil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Meloxicam",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Medicamente cu acţiune selectivă pentru un anumit subtip de receptori sunt următoarele, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metoprolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Terbutalină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Pentru prepararea supozitoarelor în calitate de excipient se utilizează următoarea substanţă. Stabiliţi care este această substanţă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Unt de cacao",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vaselină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Talc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apă injectabilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zahăr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Sistemele terapeutice transdermale sunt o varietate a unei forme farmaceutice de mai jos. Marcaţi care este ea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Emplastre",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pudre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cataplasme",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pelicule oftalmice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Supozitoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Stabiliţi preparatul care provoacă toleranţă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Drotaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diazepam",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diclofenac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Doxiciclină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Marcaţi substanţa, care se utilizează în calitate de excipient la prepararea unguentului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Glicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulei de piersici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Unt de cacao",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vaselină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcool etilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Indicaţi doza corectă egală cu 15 centigrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "15,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,15",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,015",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0015",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,00015",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Alegeţi doza egală cu 3 miligrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "3,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,3",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,03",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,003",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,00003",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Stabiliţi doza corectă egală cu 2 decimiligrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "200,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "20,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0002",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,000002",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Alegeţi doza egală cu 15 decimiligrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "0,0015",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "15,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,15",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,015",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,000015",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Stabiliţi doza corectă egală cu 5 centimiligrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "5,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,005",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,05",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,00005",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,000005",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Stabiliţi doza corectă egală cu 15 centimiligrame:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "15,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,15",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,015",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0015",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,00015",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Alegeţi doza corectă egală cu 10 micrograme din dozele enumerate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "10,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,001",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0001",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,00001",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 66,
+    "question": "Stabiliţi doza corectă egală cu 45 micrograme:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "45,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,45",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,045",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,000045",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,00045",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 67,
+    "question": "Indicați doza corectă egală cu 75 micrograme:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "75,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "7,5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,75",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,075",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,000075",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 68,
+    "question": "Determinaţi cantitatea substanţei active care se conţine în 5 ml soluţie otică alcoolică de 2% de resorcină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "1,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "5,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0001",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 69,
+    "question": "Determinaţi câtă substanţă activă se va găsi în 20 grame pudră de acid salicilic de 2%:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "0,2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,4",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "4,0",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 70,
+    "question": "Stabiliţi cantitatea substanţei active ce se va conţine în 10 grame pudră acid boric de 5%:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "0,01",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,5",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,005",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "5,0",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 71,
+    "question": "Determinaţi cantitatea substanţei active ce se va conţine în 30 g pudră de etacridină lactat de 2,5%:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "0,15",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,45",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,75",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "2,5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "2,25",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Determinaţi cantitatea substanţei active care se va conţine în 10 ml soluţie otică uleioasă de 10% camfor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "0,5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1,0",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,002",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,0005",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "2,0",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Determinaţi cantitatea substanţei active care se va conţine în 15 grame pastă cu dermatol de 10%?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "150,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "15,0",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q73_option2.png"
+      },
+      {
+        "text": "1,5",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "0,15",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "0,015",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

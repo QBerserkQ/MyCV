@@ -1,0 +1,2771 @@
+[
+  {
+    "id": 1,
+    "question": "Notaţi efectul care apare la activarea sistemului nervos parasimpatic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Crește frecvenţa contracţiilor cardiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasoconstricţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronhospasm",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Crește secreţia de renină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Relaxarea tractului gastrointestinal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Selectaţi mecanismul de acţiune al M-colinomimeticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Excitarea M-colinoreceptorilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea M-N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocarea M-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocarea N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Stabiliţi care este indicaţia M-colinomimeticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Glaucom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperkinezii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni organice grave ale cordului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronhospasm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Procese inflamatorii în cavitatea abdominală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Contraindicaţiile M-colinomimeticelor sunt următoarele, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sarcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Epilepsie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni organice grave ale cordului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "La stimularea M ₁- și M ₃-colinoreceptorilor din tubul digestiv survin următoarele efecte, cu excepţia. Notați ace- astă excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimulare a motilităţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulare a secreţiei digestive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Relaxare a sfincterelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Grăbire a tranzitului intestinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scădere a vitezei evacuării chimului alimentar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Numiți efectul asupra glandelor exocrine produs la stimularea receptorilor M ₃-colinergici:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inhibiție a secrețiilor salivare și digestive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiție a secrețiilor lacrimale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiție a secrețiilor bronșice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiție a secrețiilor sudorale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulare a secrețiilor exocrine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Determinaţi preparatul care blochează selectiv (la doze terapeutice) receptorii muscarinici M₁ de la nivelul ple- xurilor intramurale gastrice și M₃ de la nivelul celulelor parietale:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Butilscopolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trihexifenidil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tropicamid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pirenzepină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Selectaţi remediul utilizat pentru înlăturarea simptomelor intoxicaţiei cu M-colinomimetice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fizostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aceclidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carbacolină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați remediul utilizat pentru înlăturarea simptomelor intoxicației cu bureți pestriți (conțin muscarină):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Atropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ipratropiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hexametoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lobelină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salagen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicaţi preparatul care provoacă cea mai lungă midriază:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tropicamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efedrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Platifilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Marcaţi acţiunea farmacologică produsă de atropină asupra ochiului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimulare directă a mușchiului radial al irisului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deprimare a nodului sinusal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulare a musculaturii netede bronșice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Paralizia mușchilor ciliari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea presiunii oculare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Acţiunile farmacodinamice ale atropinei sunt următoarele, cu excepţia. Marcaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Mărește vâscozitatea secretului bronșic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reduce activitatea digestivă a sucului gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește termoliza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reduce tonusul vezicii urinare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reduce influenţa vagală asupra miocardului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicaţiile atropinei sunt următoarele, cu excepţia. Stabiliţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Afecţiuni oculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni respiratorii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enurezis nocturn la copii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nevritele nervului facial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Profilaxia răului de mare și avion (cinetoze)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Stabiliţi care este mecanismul de acţiune al muscarinoliticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocarea interacțiunii acetilcolinei cu receptorii muscarinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează interacțiunea acetilcolinei cu receptorii adrenergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează interacțiunea acetilcolinei cu receptorii opiacei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blochează interacțiunea acetilcolinei cu receptorii serotoninergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocarea interacțiunii acetilcolinei cu receptorii histaminici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Selectaţi preparatul M-colinoblocant, care este recomandat în bronșita obstructivă cronică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Telenzepină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ipratropiul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ambenoniul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tolterodin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Promverină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Precizați parasimpatoliticul utilizat în bronșita obstructivă cronică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tropicamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Troventol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metociniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pirenzepină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Emeproniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Marcați remediul muscarinolitic, utilizat pentru reducerea secreției salivare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Propantelină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fizostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Armină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salagen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lobelină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Determinați preparatul parasimpatolitic, utilizat în hipersalivare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Galantamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hexametoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicopirolatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pirenzepină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Contraindicațiile N-colinomimeticelor sunt următoarele, cu excepția. Marcați care este excepția:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Ateroscleroză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boală hipertensivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insuficienţă cardiacă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stopul reflector al respiraţiei în operaţii",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Acetatul activ, necesar biosintezei acetilcolinei, provine din:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetilcoenzimă A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colinesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adenilatciclază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetilcolinesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pseudocolinesterază",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Selectaţi mecanismul de acţiune al anticolinesterazicelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocarea colinesterazei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea M-N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocarea M-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocarea N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Marcaţi indicaţia anticolinesterazicelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Nevritele nervului facial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipersalivare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasm intestinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperhidroză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronhospasm",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicaţiile remediilor anticolinesterazice sunt următoarele, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sechele ale poliomielitei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Miastenie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom cu unghi închis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atonie intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boala Parkinson",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicaţiile remediilor anticolinesterazice sunt următoarele, cu excepţia. Notaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Angor pectoral",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sechele ale poliomielitei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atonie a vezicii urinare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xerostomie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polinevrite",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Contraindicațiile administrării anticolinesterazicelor sunt următoarele, cu excepția. Notați această excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Angor pectoral",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Miastenie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epilepsie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boala Parkinson",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Notaţi preparatul care blochează acetilcolinesteraza ireversibil:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Neostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fizostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfacolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galantamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piridostigmină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Marcaţi ganglioblocantul cu durată lungă de acţiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pempidină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pahicarpină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hexametoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Azametoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectaţi grupul de remedii hipotensive în utilizarea cărora este posibilă hipotensiunea ortostatică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Beta-adrenoblocante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antagoniști de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diuretice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alfa ₂-adrenomimetice centrale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ganglioplegice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Selectaţi indicaţia pilocarpinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Glaucom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colică biliară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipersalivaţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectaţi indicaţia pentru utilizarea betanecolului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atonie digestivă sau vezicală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epilepsie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperkinezie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Selectați remediul utilizat pentru farmacoterapia xerostomiei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tubocurarină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salagen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hexametoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Loratadină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Marcaţi preparatul utilizat pentru farmacoterapia atoniei postoperatorii a tubului digestiv:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aceclidină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lobelină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pirenzepină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trihexifenidil",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Specificaţi indicaţia corectă pentru neostigmină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Ulcerul gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Miastenia gravis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Parkinsonismul medicamentos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apnee toxică la suxametoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Notaţi care este contraindicaţia neostigminei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Atonia vezicii urinare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotonii gastrointestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intoxicaţie cu substanţe curarizante antidepolarizante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Notaţi care din următoarele substanţe poate antagoniza specific, prin mecanism colinergic, blocul antidepolari- zant realizat de pancuroniu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Metacolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neostigmină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ionii de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Stabiliţi preparatul, care se utilizează în calitate de antagonist al curarizantelor antidepolarizante:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carbacol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neostigmină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aceclidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ipratropiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hexametoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Acţiune antispastică digestivă posedă următoarele preparate, cu excepţia. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Platifilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metociniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Propantelină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Butilscopolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tropicamidă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Preparatele, utilizate ca antispastice și antisecretorii în patologia digestivă sunt următoarele, cu excepția. Notați excepția:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Eucatropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxifenoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Butilscopolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Propantelină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxifenciclimină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Antispastice urinare sunt considerate următoarele colinoblocante, cu excepţia. Determinaţi care este excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Emeproniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tolterodină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clorură de tospiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Homatropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propivarină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Efect brohhodilatator posedă următoarele preparate, cu excepția. Stabiliți care este această excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Telenzepină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxitropiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ipratropiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiotropiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Troventol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicaţi cum se numesc sinapsele și fibrele nervoase, mediatorul cărora este noradrenalina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Colinergice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Serotoninergice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dopaminergice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histaminergice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Determinaţi acţiunea, care survine la stimularea alfa ₂-adrenoreceptorilor presinaptici:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimularea eliberării epinefrinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiţia eliberării acetilcolinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea eliberării norepinefrinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiţia eliberării norepinefrinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fără efect de eliberare a neurotransmiţătorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Marcaţi care este indicaţia principală pentru folosirea alfa ₂-adrenomimeticelor centrale:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aritmii cardiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gastrită hipoacidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atonia intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune ortostatică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Indicaţi remediul hipotensiv din grupa alfa₁ -adrenoblocantelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clonidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metildopă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prazosină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidralazină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Menţionaţi care unul dintre antagonişti adrenergici enumerați blochează selectiv receptorii alfa ₁-adrenergici:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tolazolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Guanetidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prazosină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atenolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clonidină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Determinaţi care adrenoblocant nu producе bronhoconstricţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Oxprenolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prazosină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Neostigmină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Numiţi care simpatomimetic acţionează indirect:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Reserpină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoprenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efedrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicaţi mecanismul acţiunii terazosinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocaj al N-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al alfa-beta-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al alfa ₁, alfa ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al alfa ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al alfa ₁-adrenoreceptorilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Indicaţi care este mecanismul acţiunii fentolaminei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocajul α ₁-α₂ -adrenoreceptorilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul dopaminoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul α-β-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al α ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al β ₁-adenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicaţi mecanismul principal de acţiune al efedrinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inhibiţie a monoaminoxidazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitare directă a adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitare directă a M-colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocare a alfa-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intensificarea eliminării noradrenalinei din terminaţiile fibrelor adrenergice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Marcaţi care preparat este de elecţie în şocul anafilactic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clonidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoprenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenilefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Terbutalină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Marcaţi efectul epinefrinei la nivelul ochiului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scăderea presiunii intraoculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mioză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasm al acomodării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Iridociclită",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Substanțele, care stimulează receptorii alfa-adrenergici sunt următoarele, cu excepția. Marcați această excepție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenilefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Clonidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xilometazolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Yohimbină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "La nivelul cordului, prin stimularea beta ₁-adrenoreceptorilor, se înregistrează următoarele efecte cardiovascula- re, cu excepţia. Marcaţi care este această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cronotrop pozitiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inotrop pozitiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Batmotrop pozitiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea debitului cardiac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dromotrop pozitiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Marcaţi antagonistul selectiv al beta ₂-adrenoreceptorilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Metoprolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Butoxamină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Talinolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvedilol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Marcaţi efectul survenit prin acţionarea receptorilor beta ₃-adrenergici din ţesutul adipos:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Intensificarea lipolizei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Spasmul acomodaţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilataţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește secreţia de insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește eliberarea de mediatori",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Marcaţi prin ce se explică mecanismul acţiunii antianginoase al beta-adrenoblocantelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acţiune coronarodilatatoare musculotropă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune coronarodilatatoare reflexă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea necesităţii miocardului în oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dilatarea vaselor periferice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune inhibitoare centrală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Indicaţi remediul hipotensiv din grupa beta ₁-adrenoblocantelor selective:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Propranololul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metildopă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoproterenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Timololul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metoprololul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Remediile, care stimulează beta-adrenoreceptorii sunt următoarele, cu excepţia. Marcaţi excepţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoprenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bisoprolol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Terbutalină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Indicaţi mecanismul acţiunii bisoprololului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Excitare predominantă a beta ₁-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitare predominantă a beta ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul predominant al beta ₁-adrenoreceptorilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al alfa, beta-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al beta ₁, beta ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Precizați particularitatea acțiunii salbutamolului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Beta-adrenomimetic neselectiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiunea selectivă excitantă a receptorilor beta ₂-adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Efecte cardiace şi vasculare marcate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efecte inotrop, cronotrop, dromotrop şi batmotrop pozitive marcate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creşte tonusul bronhiilor şi uterului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Indicaţi mecanismul acţiunii salbutamolului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Excitarea α,β-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul α,β-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea predominantă a β ₂-adrenoreceptorilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Excitarea β ₁,β₂ -adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul β ₁,β₂ -adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Marcaţi care este mecanismul acţiunii propranololului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stimularea beta ₁-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al beta ₂-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj predominant al beta ₁-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al alfa, beta-adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul beta ₁, beta ₂-adrenoreceptorilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Selectaţi care dintre următoarele afirmaţii este corectă pentru betaxolol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "β-blocant cardio-selectiv cu acţiune simpatomimetică directă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "β-blocant cardio-neselectiv fără acţiune simpatomimetică directă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "β-blocant cardio-selectiv fără acţiune simpatomimetică directă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posedă efect de scurtă durată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micșorează efectul bronhodilatator al beta-adrenomimeticelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Stabiliţi în ce constă prioritatea metoprololului faţă de propranolol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scade tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nu provoacă bronhospasm",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scade conductibilitatea atrio-ventriculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scade contractilitatea miocardului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reduce frecvenţa contracţiilor cardiace",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 66,
+    "question": "Determinaţi care substanţă se administrează în astmul bronşic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Metoprolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nafazolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Norepinefrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 67,
+    "question": "Indicaţi ce remediu acţionează selectiv asupra bronhiilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Epinefrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efedrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoproterenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dobutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 68,
+    "question": "Numiţi de ce este determinată acţiunea bronholitică a izoprenalinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "De blocare a M-colinoreceptorilor muşchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De influenţă directă asupra muşchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De excitarea beta-adrenoreceptorilor muşchilor netezi ai bronhiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De deprimarea activităţii fosfodiesterazei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De stimularea N-colinoreceptorilor zonei sinocarotidiene",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 69,
+    "question": "Stabiliţi care este mecanismul acţiunii bronholitice a izoprenalinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Excită alfa-adrenoreceptorii muşchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blochează alfa-adrenoreceptorii muşchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Excită beta-adrenoreceptorii muşchilor netezi ai bronhiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Blocheaza M-colinoreceptorii mușchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acţiune directă asupra muşchilor netezi ai bronhiilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 70,
+    "question": "Selectaţi care este indicaţia izoprenalinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bloc atrio-ventricular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cardiopatie ischemică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Infarct miocardic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tahicardie paroxistică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 71,
+    "question": "Marcaţi care este indicaţia timololului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hipotensiune arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertireoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemoragie uterină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Marcaţi preparatul la administrarea căruia se observă cea mai prelungită acţiune hipotensivă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Guanetidină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fentolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metoprolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidralazină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Numiţi care unul dintre următoarele remedii are acţiune neurosimpatolitică prin împiedicarea directă a eliberării de norepinefrină din terminaţiile simpatice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dihidroergotoxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Guanetidină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tolazolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metoprolol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 74,
+    "question": "Stabiliţi care substanţă se administrează pentru creșterea tensiunii arteriale:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Guanetidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenilefrină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metildopă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 75,
+    "question": "Indicaţi în ce caz este utilă administrarea fenilefrinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Atonie intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boală hipertonică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensiune arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Endarterită obliterantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colaps ortostatic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 76,
+    "question": "Selectaţi remediul, care se utilizează în rinita acută:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Clonidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nafazolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoprenalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenilefrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 77,
+    "question": "Selectaţi principiul de acţiune al simpatoliticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Blocaj al adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocajul transmisiei excitației la nivelul terminațiilor fibrelor adrenergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimularea adrenoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al colinoreceptorilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Blocaj al acetilcolinesterazei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 78,
+    "question": "La excitarea dopaminoreceptorilor survin următoarele efecte centrale, cu excepţia. Marcaţi această excepţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Crește secreţia de prolactină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilataţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stare timică de plăcere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotermie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește activitatea motorie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 79,
+    "question": "Selectaţi remediul, care blochează dopaminoreceptorii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fenoldopam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bromocriptină",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q79_option2.png"
+      },
+      {
+        "text": "Dopamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apomorfină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Domperidon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 28,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

@@ -1,0 +1,2246 @@
+[
+  {
+    "id": 1,
+    "question": "Studiul metabolismului medicamentelor este important pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Studierea toxicitaţii medicale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Medicina legală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Elaborarea medicamentelor noi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Standartizarea medicamentelor noi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza noilor pesticide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Absorbţia xenobioticelor are loc prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diverse membrane ale organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epiteliul tractului gastro-intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Membranele pielei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epiteliul tuburilor renali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Măduva osoasă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Absorbţia xenobioticelor are loc:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prin cavitatea bucală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin plămâni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin piele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin tractul gastro-intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin inimă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Mecanismele transportoare membranare includ:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Difuzia simplă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Filtrarea moleculelor mici hidrofile prin porele pentru apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Centrifugarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pinocitoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transportul activ",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Metoda de difuzie simplă este folosită:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pentru xenobioticele liposolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru moleculele ionizate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru ionii de metal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru peptide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru proteine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Viteza difuziei simple depinde:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "De gradientul concentraţiei transmembranare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De grosimea membranei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De coeficientul difuziei (K) a substanţei transportate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De concentraţia hormonilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De concentraţia enzimelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Repartizarea xenobioticelor depinde:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "De pH-ul organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De gradul de disociere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De presiune",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De temperatură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "De concentraţia protonilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Avantajele absorbţiei prin cavitatea bucală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Medicamentele sunt absorbite direct în sistemul circulator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Medicamentele se supun acţiunii enzimelor gastro-intestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se reţine începutul metabolismului medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se poate prelungi activitatea medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se poate scurta timpul acţiunii medicamentelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Medicamentele care au avantaje la absorbţia prin cavitatea bucală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Insulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antibioticele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hormonii steroizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aspirina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sulfanilamidele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Medicamentele care au avantaje la absorbţia prin stomac:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Moleculele neionizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Moleculele ionizate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele acidice (acidul salicilic, aspirina, barbituraţii)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele bazice (hinina, amidoperina)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ionii de Ca²⁺",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Care din medicamentele enumărate au avantaje la absorbţia prin stomac:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Neionizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ionizate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acide (acidul salicilic, aspirina, barbituraţii)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bazice (chinina, amidopirina)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipofile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Medicamentele, care posedă avantaj la absorbţia intestinală (din intestin):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Uşor sunt absorbiți acizii şi bazele slabe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Greu sunt absorbite substanțele neionizate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uşor sunt absorbite substanţele cu grad înalt de ionizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uşor sunt absorbiți sulfoacizii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uşor sunt absorbite sărurile de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Factorii care influinţează absorbţia gastro-intestinală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Peristaltica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Iriegarea sangvină a organelor interne",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Secreţia gastro-intestinală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prezenţa ionilor de metal micşorează absorbţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prezenţa ionilor de metal măresc absorbţia",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Prin piele sunt absorbite:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Xenobioticele dizolvate în lipide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Xenobioticele care nu se dizolvă în lipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ditofal – preparatul contra leprei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gazele sunt absorbite prin piele uşor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gazele sunt absorbite uşor prin plămâni",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Elimenarea xenobioticelor poate avea loc:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prin urina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin bilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin aerul expirat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu salivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin plasmă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Elimenarea xenobioticelor prin urină trece prin următoare etape:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Filtrarea glomerulară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reabsorbţia pasivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reabsorbţia activă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În ultrafiltrat se conţin mai multe xenobiotice comparativ cu sângele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţia xenobioticelor în ultrafiltrat şi sânge este egală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Transportul pasiv prin tuburile renale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Epiteliul tuburilor distali filtrează substanţele lipidosolubile neionizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele slab solubile în lipide sunt reabsorbite parţial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dacă urina este alcalină în ea pătrund bazele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dacă urina este alcalină în ea pătrund acizii din sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dacă urina este acidă în ea să filtrează acizii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Transportul activ prin tuburile renale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt filtrate substanţele puternic ionizabile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele să filtrează în concordanţă cu gradientul concentraţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele să filtrează contra gradientului concentraţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele filtrate după acelaşi mecanism concurează între ele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele filtrate după acelaşi mecanism nu concurează între ele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Eliminarea substanţelor sub formă conjugată cu bila:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Xenobioticele sunt absorbite din sânge în celulele parenchimatoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Xenobioticele nu pot fi absorbite din sânge în celulele parenchimatoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În ficat xenobioticele pot fi conjugate şi transportate cu bila",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În ficat xenobioticele nu pot fi modificate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sulfobromftaleina se folosește pentru proba funcțională a ficatului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Căile de metabolizare a xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Oxidarea microzomală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea microzomală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea şi reducerea nemicrozomală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin reacţiile de decarboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prin reacţiile de transaminare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Metodele biochimice utilizate la standartizarea medicamentelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pentru bioreglatori (hormoni şi vitamine) se folosesc metodele chimice şi biologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Standartizarea hormonilor proteici are loc prin determinarea concentraţiei acestor hormoni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Standartizarea hormonilor proteici are loc prin centrifugare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Standartizarea insulinei are loc prin micşorarea concentraţiei de Ca²⁺ în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Standartizarea calcitoninei are loc prin micşorarea concentraţiei de glucoză în sânge",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Sistemul de stat al controlului calităţii medicamentelor prevede:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Supravegherea în toate etapele de examinare şi întroducere a medicamentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Etapa preclinică, experimentală să desfăşoare pe animale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Etapa clinică să desfăşoară pe animale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metodele biochimice nu se utilizează pentru aprecierea eficacităţii activităţii specifice a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru aprecierea eficacităţii specifice şi clinice a medicamentelor sunt efectuate diferite investigaţii biochimice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Aplicarea enzimelor în calitate de reagenţi chimici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Enzimele imobilizate se găsesc în formă liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele imobilizate sunt \"fixate\" pe suporturi şi se folosesc în analiza automată a substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substratul acestor enzime este tot \"fixat\" pe suprafaţa unor suporturi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substratul este transportat prin coloana cu enzima imobilizată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Optic active sunt NAD, NADP, FAD-coenzimele oxidoreductazelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Enzimele utilizate în scopuri analitice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Enzimele nu pot fi folosite în formă de electrozi enzimatici speciali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Electrozii enzimatici nu permit de a efectua continuă concentraţia substanţelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Electrozii enzimatici permit de a efectua continuă concentraţia a substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu ajutorul analizei imunoenzimatice determinăm natura substanţelor medicamentoasă şi xenobioticelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu ajutorul analizei imunoenzimatice nu putem determina natura medicamentelor şi xenobioticelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Biotehnologia preparatelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Enzimele nu permit de a efectua sinteza substanţelor rapid, specific şi fără produse secundare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele permit de a efectua sinteza substanţelor rapid, specific şi fără produse secundare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Penicilidaza imobilizată este utilizată la obţinerea industrială a acidului 6-aminopenicilinic, care serveşte ca precursor a cefalosporinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza preparatelor proteice nu poate fi efectuată prin metodele ingineriei genetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza cortizolului şi prednizalonului se efectuează prin metodele inginiriei genetice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Biotehnologia ingineriei genetice pentru prepararea substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cu metodele ingineriei genetice putem obţine steroizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metodele ingineriei genetice pot fi folosite numai pentru obţinerea medicamentelor de natură proteică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Obţinerea insulinei prin metoda ingineriei genetice a deschis perspective largi pentru a obţine acest medicament în cantităţi destule",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hibrizii celulari pot fi folosiţi pentru obţinerea imunopreparatelor corespunzătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anticorpii şi inteferonul nu pot fi obţinute cu ajutorul hibrizilor celulari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Tehnologia formelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este important de a cunoaşte mediul biologic cu care contactează medicamentul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu este important de a cunoaşte mediul biologic cu care contactează medicamentul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipozomii n-au fost utilizaţi ca forma de transport a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipozomii transportă antibioticele, citostaticele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipozomii transportă lipoproteinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Tehnologia formelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lipozomii sunt captaţi mai întâi de plămâni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipozomii sunt captaţi de celulele sistemului reticuloendotelial al splinei şi al ficatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru a ridica selectivitatea în lipozomi să întroduc anticorpi faţă de antigenul anumitor organe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru a micşora selectivitatea în lipozomi să întroduc anticorpi faţă de antigenul anumitor organe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Au fost utilzaţi anticorpi faţă de colagen pentru tratarea leziunilor vaselor sangvine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Hemobiocinetica:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Include 2 grupe de noţiuni: biotehnologia şi toxicologia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Include 3 grupe de noţiuni: farmacocinetica, toxicocinetica şi biocinetica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farmacocinetica studiază substanţele nutritive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farmacocinetica studiază substanţele toxice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farmacocinetica studiază metabolismul substanţelor medicamentoasă, toxicocinetica substanţelor toxice, biocinetica substanţelor naturale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Metabolismul medicamentelor şi toxinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În organism medicamentele nu trec prin etapele comune: absorbţia, repartizarea şi eliminarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viteză răspândirii medicamentelor depinde de temperatura şi presiunea organismului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viteză răspândirii medicamentelor depinde de proprietăţile lor fizico-chimice, de afinitatea lor faţă de diferite molecule biologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Termodinamică este ştiinţa, care studiază răspândirea medicamentelor în organism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemobiocinetica studiază viteza de desfăşurare a diverselor etape prin care trece substanţa medicamentoasă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Metabolismul medicamentelor şi toxinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nu depinde de prezenţa enzimelor corespunzătoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele biogene nu sunt asigurate cu enzime",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele biogene sunt substrate ale enzimelor organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele care catalizează transformările xenobioticelor au specificitate scăzută",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele care catalizează transformările xenobioticelor au specificitate înaltă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Metabolismul medicamentelor şi toxinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Enzimele cu specificitatea înaltă au devenit baza metabolismului propriu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În lipsa enzimelor xenobioticul este elimenat în formă de metaboliţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În lipsa enzimelor xenobioticele sunt metabolic inerţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este studiat prin determinarea substanţelor medicamentoase şi a metaboliţilor în lichidele biologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trec prin faza de digestie şi faza de eliminare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Metabolismul substanțelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanțele pot fi împărțite în 3 grupe: substanţe medicamentoase, toxice, naturale este strictă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanțele pot fi împărțite în 3 grupe: substanţe medicamentoase, toxice, naturale este relativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hotarul dintre medicamente şi toxine este șters",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hotarul dintre medicamente şi toxine este strict",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele autobiogene nu pot fi toxice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Fazele metabolismului xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Xenobioticele trec prin 2 faze: modificare şi conjugare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Faza de modificare face xenobioticul mai greu solubil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Faza de modificare reprezintă procesul modificarii structurii inițiale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Faza de modificare face xenobioticul mai solubil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Faza de conjugare este nesintetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Fazele metabolismului xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În urmă fazei de modificare se pot rupe legăturile în molecula xenobioticului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În urmă fazei de modificare nu pot fi eliberate grupele funcționale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În urmă fazei de conjugare \"se întroduc\" grupări funcţionale suplimentare în molecula xenobioticului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Faza de conjugare induce transformări chimice cu ajutorul legăturilor covalente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La conjugare se formează o substanţe nouă, care nu conţine substanţa de conjugare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Conjugarea xenobioticelor — mecanismul şi importanţa ei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Faza de conjugare sau sintetică nu este necesară pentru detoxifierea xenobioticelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Faza de conjugare sau sintetică este necesară pentru detoxifierea xenobioticelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de conjugare după mecanism se împart în 3 tipuri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de conjugare după mecanism se împart în 2 tipuri: I – la început se activează substanţele de conjugare; II – la început se activează xenobioticul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Din I tip de reacţii de conjugare pot fi numite reacţiile glucoronidică, sulfatică, acetilică, metilică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "La conjugarea glucuronidică participă 3'-fosfoadenozin-5'-fosfosulfatul (PAPS)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La conjugarea sulfatică participă acidul UDP-glucuronic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La conjugarea glucuronidică participă enzima UDP-glucuroniltransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La conjugarea sulfatică participă enzima arilsulfotransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La conjugarea acetilică nu participă enzima acetiltransferaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "La conjugarea metilică participă enzima acetiltransferaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea metilică se referă la tipul II de conjugare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xenobioticele care conţin grupa –COOH liberă se supun acetilării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xenobioticele care conţin grupe –NH₂ , –OH, –SH libere se supun acetilării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La conjugarea metilică participă acidul tetrahidrofolic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Conjugarea sulfatică se referă la tip I",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea sulfatică nu necesită sursa de grupări mobile sulfatice PAPS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea sulfatică nu necesită sursa de grupări mobile sulfatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele naturale obţinute în rezultatul putrefacţiei nu se supun conjugării sulfatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru a se supune conjugării sulfatice xenobioticii nu trebuie de regulă să prezinte structuri ciclice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Conjugării glucuronidice se supun numai substanțele naturale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugării glucuronidice se supun numai xenobioticele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugării glucuronidice se supun atât substanţele naturale, cât şi xenobioticele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenolii, steroizii fenolici, polifenolii nu se supun conjugării glucuronidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugării glucuronidice nu se supune bilirubina indirectă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Conjugării de tip I – glucuronidice se supun numai substanţile naturale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugării glucuronidice se supun numai xenobioticele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugării glucuronice se supun cum substanţele naturale, atât şi xenobioticele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Printre xenobiotici se supun conjugării glucuronidice fenolii, steroizii fenolici, aminele aromatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenolii, steroizii fenolici, polifenolii nu se supun conjugării glucuronice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Conjugarea tiosulfatică se referă la tipul II de conjugare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea tiosulfatică se referă la tipul I de conjugare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea tiosulfatică nu se foloseşte la detoxifierea cianurilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea tiosulfatică se foloseşte la detoxifierea fenolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cianurile sunt mai puţin toxice decât tiocianatele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Conjugarea xenobioticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în rinichi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea glicinică poate fi examinată pe exempul formării acidului hipuric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea glicinică necesită energie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidul benzoic nu este xenobiotic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Conjugarea glutamică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o varietate de conjugare frecvent întâlnită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o varietate de conjugare rar întâlnită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Deseori xenobioticul activat este fenilacetatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu urina se excretă fenilacetilglutamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu urina se excretă fenilacetilasparagina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Oxidarea microzomală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în lipozomi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în microzomi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este prezentată numai de un singur lanţ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este prezentată de două lanţuri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transferul electronilor şi protonilor participă citocromoxidaza aa₃",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Oxidarea microzomală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în nucleu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc pe ribozomi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în microzomi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Duce la modificarea structurii substratului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nu măreşte solubilitatea substratului transformat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Lanţul monooxigenazic al oxidării microzomale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sursa de electroni şi protoni este NAD·H₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursa de electroni şi protoni este NADP·H₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este compus din flavoproteina, conţine citocromul P₄₅₀",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este compus din flavoproteina, conţine citocromul b₅",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima flavoproteinei este FAD",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Lanţul monooxigenazic al oxidării microzomale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Citocromul P₄₅₀ conține o catenă polipeptidica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ conține 4 catene polipeptidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ catalizează numai formarea apei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ utilizează oxigenul activat numai pentru oxidarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ utilizează oxigenul activat la oxidarea substratului şi formarea apei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Lanţul monooxigenazic al oxidării microzomale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Electronii de la flavoproteină sunt transportaţi la citocromul P₄₅₀",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Electronii de la citocromul P₄₅₀ sunt transportaţi la flavoproteină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ conţine 450 de electroni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ absoarbe lumina cu lungimea de undă 450 nm",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citocromul P₄₅₀ este o nucleoproteină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Lanţul reductazic a oxidării microzomale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este NADH-dependent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se conţine numai în membranele microzomilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se conţine în membranele microzomale şi în membranele externe a mitocondriilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanţul reductazic se referă la cele mai lente reacţii ale oxidării biologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lanţul reductazic se referă la cele mai rapide reacţii ale oxidării biologice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Oxidarea microzomală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lanţurile monooxigenazic şi reductazic sunt izolate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lanţurile monooxigenazic şi reductazic pot face schimb de protoni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanţul monooxigenazic microsomal este predestinat numai oxidării xenobioticelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lanţul monooxigenazic microsomal este folosit de organism pentru oxidarea tuturor substanţelor hidrofobe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substratul care se oxidează de citocromul P₄₅₀ trebuie să fie nepolar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Cele mai răspândite reacţii de oxido-reducere, realizate de lanţul monooxigenazic, sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lanţul monooxigenazic este NADPH-dependent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "N-, S-, O-dealchilarea oxidativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Formarea acizilor graşi nesaturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea acidului semihidroascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidroxilarea combinaţiilor carbociclice şi heterociclice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Cele mai răspăndite reacţii de oxido-reducere realizate de lanţul NADPH-dependent:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hidroxilarea substanțelor alifatice: hexan + NADP·H₂ + O₂ → hexanol + NADP⁺ + H ₂O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dezaminarea oxidativă: amfetamina + NADP·H₂ + O₂ → fenilacetona + NADP⁺ + H ₂O + NH₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Decarboxilarea piruvatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Formarea glutaminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza ureei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Cele mai răspândite reacţii de oxido-reducere realizate de lanţul NADH-dependent:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Formarea acizilor graşi nesaturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de hidroxilare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de carboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de transaminare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile de esterificare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Formele de elimenare a xenobioticelor din organism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În formă de soluţii coloidale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În formă nemodificată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În formă de conjugare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În formă de gaze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În formă de metaboliţi (după modificare de către enzime)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Xenobioticele introduse în organism pot manifesta:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Numai proprietăţi curative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Numai proprietăţi toxice secundare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Proprietăţi curative şi toxice secundare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu cât mai activă este substanţa, cu atât mai rapid manifestă proprietăţi toxice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu cât mai activă este substanţa, cu atât mai lent manifestă proprietăţi toxice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Metabolismul xenobioticelor în organism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pe parcursul metabolismului nu are loc schimbarea toxicităţii şi activităţii lor speţifice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pe parcursul metabolismului are loc schimbarea toxicităţii şi activităţii lor specifice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dezactivarea – majorarea activităţii biologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dezactivarea – pierderea activităţii biologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Modificarea – substanţa după metabolism manifestă alte proprietăţi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Modificările toxicităţii se manifestă sub forma de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dezintoxicarea, diminuarea toxicităţii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toxificarea, intensificarea toxicităţii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sulfanilamida după conjugarea cu acetilul se transformă în acetilsulfanilamida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acetilsulfanilamida este mai activă decât sulfanilamida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetilsulfanilamida este mai puţin activă decât sulfanilamida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Eliberarea unelor grupări poate aduce la activarea xenobioticului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ftalazol este produs neactiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Norsulfazol este produs activ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La hidroliza norsulfazolului se obţine ftalazolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La hidroliza ftalazolului se obţine norsulfazolul şi acidul ftalic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Din acidul carbonic se formează ureea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Modificarea efectului principal a medicamentului se observă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Modificarea efectului principal nu se manifestă ca varianta a activării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modificarea efectului principal se manifestă ca o variantă a activării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Codeina (metilmorfina) este activă contra tusei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La demetilare codeina se transformă în morfină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Morfina posedă un efect analgezic pronunţat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Modificarea efectului principal a medicamentului se observă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Modificarea efectului principal nu se manifestă ca varianta a activării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Modificarea efectului principal se manifestă ca o variantă a activării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Codeina (metilmorfina) nu posedă efect antitusiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La demetilare codeina se transformă în morfină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Morfina posedă un efect analgezic pronunţat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Dezintoxicarea prezintă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "O reacţie de protecţie contra activităţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "O reacţie de protecţie contra acţiunii toxice a substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenolul este o substanţa dezactivată, netoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenolul este o substanţa toxică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenolsulfatul este o substanţă netoxică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Dezintoxicarea prezintă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "O reacţie de protecţie contra activităţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "O reacţie de protecţie contra acţiunii toxice a substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indolul este o substanţă netoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenolul este o substanţă netoxică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenolsulfatul este o substanţă puțin toxică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Toxificarea se manifestă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prin creşterea acţiunii secundare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se aseamănă dupa mecanism cu activarea",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q64_option2.png"
+      },
+      {
+        "text": "Toxificarea poate aparea în urma sintezei din substanţele întroduse a aşa numitor molecule \"letale\"",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza letală poate aduce la moartea organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fluoracetatul nu întrerupe ciclul Krebs",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

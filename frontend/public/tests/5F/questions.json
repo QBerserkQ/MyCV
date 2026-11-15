@@ -1,0 +1,1966 @@
+[
+  {
+    "id": 1,
+    "question": "Enumeraţi grupele de preparate, care acţionează la nivelul sistemului colinergic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adrenoblocante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adrenomimetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anticolinesterazice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colinoblocante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colinomimetice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Parasimpatomimeticele se impart în următoarele grupe de preparate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Directe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Generale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Indirecte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reflectorii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secundare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Inhibitorii de acetilcolinesterază se împart în următoarele grupe de preparate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Elective",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ireversibele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reversibele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nespecifice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Selective",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Anticolinesterazicele se clasifică în urmatoarele grupe:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reversibile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ireversibile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mixte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Selective",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neselective",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Marcaţi grupele de preparate parasimpatocolitice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Blocante ale receptorilor muscarinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Blocante ale receptorilor nicotinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Blocante ale receptorilor histaminici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulante ale receptorilor adrenergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulante ale receptorilor muscarinici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Stabiliţi etapele transmiterii chimice a impulsului nervos în fibrele colinergice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinteza acetilcolinei și depozitarea ei în terminațiunea presinaptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza noradrenalinei și depozitarea ei în terminaţiunea presinaptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eliberarea acetilcolinei și interacțiunea cu receptorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inactivarea acetilcolinei și restabilirea stării iniţiale a celulei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inactivarea noradrenalinei și restabilirea stării iniţiale a celulei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Notaţi grupele de preparate parasimpatomimetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Anticolinesterazice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colinoblocante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colinomimetice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Simpatomimetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Simpatolitice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicaţi grupele de preparate cu acţiune asupra sistemului nervos simpatic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Colinoblocante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colinomimetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inhibitori de acetilcolinesterază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Simpatolitice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Simpatomimetice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicaţi care sunt grupele de preparate simpatomimetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Agoniștii alfa-adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Agoniștii beta-adrenergici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antagoniști alfa-adrenergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antagoniști beta-adrenergici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Agoniștii alfa- și beta-adrenergici",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Notaţi care sunt grupele de preparate simpatolitice cu acţiune directă și indirectă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Alfa-blocante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa- și beta-blocante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Beta-blocante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Neurosimpatolitice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţe ce acţionează prin eliberarea de catecolamine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Stabiliţi care este localizarea receptorilor colinergici muscarinici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celulele organelor efectoare din regiunea terminaţiilor fibrelor colinergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Neuroni ai ganglionilor simpatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neuroni ai ganglionilor parasimpatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Celule ale mușchilor scheletici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neuronii sistemului nervos central",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Marcaţi care sunt contraindicaţiile M-colinomimeticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Astm bronșic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sarcină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperkinezii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atonie a tubului digestiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Determinați manifestările clinice ale intoxicației cu M-colinomimetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bradicardie pronunțată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bronhospasm",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bronhoree",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiune arterială",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectaţi simptomele intoxicaţiei cu M-colinomimetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipersalivaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mioză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasmul acomodării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constipaţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Stimularea receptorilor M ₃-colinergici include următoarele efecte asupra ochiului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Contracția sfincterului irisului și îngustarea pupilei (mioza)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Contracția mușchiului ciliar, spasmul acomodației și fixarea vederii de aproape",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea tensiunii intraoculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Relaxarea mușchiului ciliar, paralizia acomodației și fixarea cristalinului pentru vederea la distanță",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea tensiunii intraoculare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Stabiliţi efectele farmacologice care survin la stimularea receptorilor M ₃-colinergici, localizaţi în aparatul res- pirator:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bronhoconstricţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipersecreţia glandelor bronșice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiposecreţia glandelor bronșice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insuficienţă respiratorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Edem pulmonar",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Specificaţi cum se clasifică M-colinoblocantele în funcţie de origine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Naturale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De sinteză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Specifice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Selective",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Midriatice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Determinaţi cum se clasifică M-colinoblocantele în funcţie de acţiunea terapeutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Midriatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antispastice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiulceroase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antipsihotice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiparkinsoniene",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Stabiliţi cum se clasifică M-colinoliticele în funcţie de acţiunea terapeutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antiastmatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antispastice urinare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiepileptice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihipertensive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Midriatice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Notaţi cum se clasifică M-colinoblocantele în funcţie de structura chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Derivaţii de amoniu cuaternar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aminele terţiare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu structură izochinolinică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cu structură fenantrenică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cu structură oligodizaharidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Selectaţi remediile M-colinolitice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Trepiriu iodură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ciclopentolatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Platifilină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tropicamidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Stabiliţi care sunt utilizările muscarinocolinoliticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pentru scăderea fluxului salivar în intervenţiile chirurgicale în cavitatea bucală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru scăderea secreţiei glandelor bronșice în laringospasm",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pirozis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer gastric",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Notaţi care sunt indicaţiile M-colinoliticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Parkinsonismul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Supradozarea colinomimeticelor și anticolinesterazicelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiunile respiratorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tahiaritmii supraventriculare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Precizaţi care sunt indicaţiile M-colinoblocantelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Examinarea fundului ochiului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Premedicaţie în anesteziologie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stenoză pilorică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adenom de prostată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Terapia colicelor hepatice, renale, intestinale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Determinaţi care este localizarea receptorilor colinergici nicotinici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinapsele cerebrale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ganglionii vegetativi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Placa terminală motorie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Structuri nervoase efectoare inervate de parasimpatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Structuri neuro-efectoare inervate de sistemul simpatic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Marcați care sunt indicațiile pentru administrarea N-colinomimeticelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Inhibarea respirației în intoxicațiile cu barbiturice, analgezice opiacee etc.",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intoxicaţie cu bureți pestriți",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ușurarea dezobișnuirii la fumat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer gastric și duodenal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ateroscleroză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Marcaţi N-colinomimeticele, utilizate în asfixie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lobelină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cititon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Neostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Galantamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Stabiliţi maladiile sistemului cardiovascular, care survin după fumatul îndelungat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Boala hipertonică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atonie intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ateroscleroză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Angorul pectoral",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipofuncţia glandelor salivare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Fumatul îndelungat contribuie la apariţia următoarelor maladii ale sistemului respirator:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bronșita cronica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cancerul pulmonar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Neuroze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boala ischemică a cordului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colică renală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Farmacoterapia nicotinismului include următoarele preparate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Platifilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carbacol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tabex",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anabazină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lobesil",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Numiţi efectele adverse, determinate de administrarea N-colinoblocantelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tahicardia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Paralizia acomodaţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mioza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colapsul ortostatic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipertensiunea arterială",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Numiţi preparatele M-N-colinomimetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acetilcolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fizostigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carbacol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Notaţi cum influenţează remediile anticolinesterazice acţiunea acetilcolinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Scurtează",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intensifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Slăbesc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prelungesc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ameliorează",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Stabiliţi efectele care predomină la administrarea preparatelor anticolinesterazice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tahicardie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bradicardie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea tonusului musculaturii bronșice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intensificarea secreţiei glandelor exocrine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Marcaţi efectele, care se dezvoltă la utilizarea anticolinesterazicelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mioza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sporirea tonusului și peristaltismului intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Spasmul acomodării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibiţia secreţiei glandelor sudoripare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea cantităţii de suc gastric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Determinaţi efectele ce apar la folosirea remediilor anticolinesterazice în doze terapeutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mioza și scăderea tensiunii intraoculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea tonusului mușchilor netezi ai organelor interne",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intensificarea secreţiei glandelor bronșice și a celor digestive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tahicardie, crește tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Suprimare a transmisiei neuromusculare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Notaţi indicaţiile preparatelor anticolinesterazice în practica medicală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Intoxicaţii cu compuși organofosforici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipersalivare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xerostomie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nevrita nervului facial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gingivită",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Selectaţi indicaţiile preparatelor anticolinesterazice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gastrită hiperacidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom cu unghi deschis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasm intestinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom cu unghi închis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sechelele poliomielitei și polineuritele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Marcaţi contraindicaţiile preparatelor anticolinesterazice în practica medicală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Epilepsie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Paraliziile musculaturii striate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Angor pectoral",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Astm bronșic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gingivită",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectaţi anticolinesterazicele cu acţiune ireversibilă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Paraoxon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Armină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pilocarpină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ecotiopat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Marcaţi anticolinesterazicele cu acţiune reversibilă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Salicilat de ezerină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bromhidrat de piridostigmină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rivastigmină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aceclidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Platifilină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Selectaţi preparatele anticolinesterazice administrate în miastenie pentru restabilirea activităţii musculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Distigmină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ambenoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aceclidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salagen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piridostigmină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Notaţi cum se clasifică blocantele ganglionare după structura chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Compușii bis-cuaternari de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aminele terţiare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu structură arilpropionică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţii sulfonici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu structură arilacetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Determinaţi cum se clasifică ganglioblocantele după durata de acţiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Preparate cu durată lungă de acţiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Preparate cu durată ultralungă de acţiune",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Preparate cu durată medie de acţiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Preparate cu durată scurtă de acţiune",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Preparate cu durată ultrascurtă de acţiune",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Stabiliţi efectele, care apar la administrarea ganglioplegicelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creşterea tensiunii arteriale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Micşorarea secreției glandelor digestive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intensificare a motilității tractului gastrointestinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Îngustare a pupilelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Precizați indicațiile pentru administrarea blocantelor neuromusculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fracturile de mandibulă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trismusul (cu scop diagnostic și terapeutic)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intubaţia traheală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Combustii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boala Parkinson",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Numiți preparatele utilizate pentru tratamentul xerostomiei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Propranolol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salagen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Betanecol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metacolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salbutamol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Marcaţi preparatele sialogoge, utilizate în tratamentul xerostomiei din sindromul Sjögren:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Salagenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ipratropiu bromură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atropină sulfat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Betanecolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scopolamină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "La nivelul ochiului, pilocarpina determină următoarele efecte:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mioză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Midriază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasmul acomodării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Paralizia acomodării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scade presiunea intraoculară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Selectaţi formele farmaceutice ale pilocarpinei, utilizate în oftalmologie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Colir",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Unguent oftalmic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pastă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pelicule oftalmice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pudră",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Determinaţi care sunt acţiunile farmacodinamice ale atropinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reducerea secreţiei glandelor salivare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea tulburărilor vestibulare în răul de mișcare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provoacă bronhospasm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crește peristaltismul tractului digestiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Potenţează acţiunea colinomimeticelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Determinaţi simptomele intoxicaţiei cu alcaloizii atropinei și cu plantele ce le conţin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tahicardie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hiperpirexie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insuficienţa respiratorie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diaree",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Contraindicaţiile betanecolului sunt urmatoarele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Astm bronșic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sarcina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Epilepsie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiunile organice grave ale cordului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Notați care sunt indicațiile galantaminei bromhidrat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Miastenia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Atonia căilor urinare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ileusul paralitic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulcerul gastric și duodenal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endarteriita obliterantă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Marcaţi care sunt indicaţiile trihexifenidilului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glaucom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atonie intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xerostomie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasm al vaselor coronariene și cerebrale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colite spastice",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q55_option5.png"
+      }
+    ],
+    "source_page": 20,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Precizați efectele ce survin la administrarea bromurei de piridostigmină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bradicardia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tahicardia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tonusul vezicii urinare crește",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Motilitatea tubului digestiv crește",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Xerostomia",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  }
+]
