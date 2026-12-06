@@ -1,0 +1,1262 @@
+[
+  {
+    "id": 1,
+    "question": "Selectați denumirea latină pentru specia castan:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aesculus castaneus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippocastanum officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aesculus hippocastanum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polygonum hippocastanum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Selectați ce produse vegetale se recoltează de la castan:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Indicați saponozida principală din produsul vegetal de castan cu acțiune vasoconstrictoare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Saporubina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicirizina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Escina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sapofonina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Menționați în ce cazuri se utilizează preparatele medicamentoase, obţinute din Hippocastani semen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Varice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flebite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemoroizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colecistită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Surmenaj",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectați preparate medicamentoase, obţinute din castan:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gel antivaricos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reparil gel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Escuvit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fitolizin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saparal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Indicați, ce proprietăţi au produsele vegetale din familia Araliaceae:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ocitocice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Imunostimulatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tonifiante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adaptogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eupeptice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Indicați, ce proprietăţi au saponozidele, care se conţin în reprezentanţii familiei Araliaceae:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ocitocice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tonifiante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adaptogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eupeptice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Selectați denumirea latină pentru specia aralie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aralia officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralia japonica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralia melanocarpa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralia mandschurica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Arallia sinensis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Selectați ce produs vegetal se recoltează de la aralie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Herba",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați saponozidele principale din produsul vegetal de aralie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Aralozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida G",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida F",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Indicați, în ce cazuri se utilizează tinctura din rădăcini de aralie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stări astenice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nevrostenie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Supraoboseli fizice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insomnie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Supraoboseli mintale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați preparate medicamentoase, obţinute din aralie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Depuraflux",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tinctură de aralie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Arfasetinum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polijen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardiovalen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Selectați denumirea latină pentru specia jen-șen:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Panax officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng vulgaris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Panax ginseng",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Panax vulgaris",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicați, ce tip de saponozide se conțin în produsul vegetal de jen-șen:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Saponozide triterpenice tetraciclice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide triterpenice pentaciclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide steroidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide neutre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sapotoxine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați în ce grupuri se împart saponozidele din rădăcinile de jen-șen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Derivații panaxadiolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivații panaxatriolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivații alfa-amirenolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivații beta-amirenolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivații panaxozidei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Selectați, ce acțiuni posedă preparatele medicamentoase obţinute din Ginseng radix:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stimulatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tonifiante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gonadotropice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fotosensibilizatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidiabetice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectați preparate medicamentoase, obţinute din rădăcini de jen-șen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamax",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng forte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polijen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cardiovalen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glauvent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați preparate medicamentoase, obţinute din rădăcini de jen-șen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Livian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tusomag",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng tonic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "ZenSenGinseng",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saparal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați organul utilizat ca produs vegetal de la dioscoree:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rhizoma et radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructus et semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium et herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Selectați speciile de dioscoree cu valoare farmaceutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dioscorea nipponica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea caucasica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea sinensis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea europaeum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea sibirica",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Numiți ce tip de saponozide se conțin în produsul vegetal de dioscoree:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Saponozide triterpenice tetraciclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide triterpenice pentaciclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide steroidice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saponizide condensate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide oxidate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați saponozida principală din produsul vegetal de dioscoree:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Damarandiolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicirizina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul glicirizinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dioscina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diosaponina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați ce proprietăți farmacologice posedă saponozidele din dioscoree:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Micşorează cantitatea colesterolului în sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Măresc tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Administrate în ateroscleroză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Micşorează tensiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intensifică eliminarea acidului uric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectaţi produse vegetale cu conținut de saponozide cu acţiune tonifiantă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hippocastani cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ginseng radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Equiseti arvensis herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Araliae mandshuricae radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Primulae veris rhizoma et radix",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Selectați plantele medicinale la care în calitate de produs vegetal servesc părțile aeriene:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Equisetum arvense",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eryngium planum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Herniaria glabra",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glycyrrhiza glabra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea nipponica",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectați plantele medicinale la care în calitate de produs vegetal servesc rădăcinile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glycyrrhiza glabra",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saponaria officinalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aralia mandshurica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Panax ginseng",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Orthosiphon stamineus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Selectați plantele medicinale la care în calitate de produs vegetal servesc rizomii cu rădăcini:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Herniaria glabra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Primula veris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea nipponica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dioscorea caucasica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polemonium coeruleum",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați perioada de recoltare a florilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Toamna târziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Începutul înfloririi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Numai la sfârşitul înfloririi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În faza de boboci florali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toată perioada de înflorire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați perioada de recoltare a rizomilor și rădăcinilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În perioada de butonizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La începutul înfloririi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Înainte de pornire în vegetaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La sfârşitul înfloririi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În perioada de repaos",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați perioada de recoltare a mugurilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În perioada de repaos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Primăvara devreme",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În timpul înfloririi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Când planta îşi intensifică vegetaţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Când solzişorii care acoperă mugurii s-au desfăcut complet",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați ce operaţii include condiționarea produsului vegetal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Colectarea şi prelucrarea primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uscarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aducerea produsului în stare finită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ambalarea şi marcarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semănatul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Selectați care sunt compartimentele principale ale monografiilor farmacopeice pentru produsul vegetal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Caractere macroscopice şi microscopice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţii de identificare, indici numerici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colectare, uscare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dozаre, ambalare, conservare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Termen de valabilitate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectați care sunt compartimentele principale ale monografiilor farmacopeice (Ph. Eur.) pentru produsul vege- tal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Caractere macroscopice şi microscopice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţii de identificare, indici numerici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Obținerea produselor extractive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dozаre, ambalare, conservare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acțiune farmacologică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Indicați ce metode se folosesc pentru analiza produsului vegetal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Macroscopică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Microscopică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chimică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Biologică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Radiologică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați reacțiile folosite pentru identificarea mucilagiilor în materialul vegetal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cu albastru de metilen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu tuș",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu sulfat de cupru și bază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cu alăuni de fier și amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cu sudan III",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Indicați colorantul folosit pentru identificarea uleiurilor volatile în materialul vegetal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Soluția Lugol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Soluția de tuș",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Albastru de metilen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alăuni de fier și amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sudan III",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  }
+]

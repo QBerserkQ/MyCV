@@ -1,0 +1,1656 @@
+[
+  {
+    "id": 1,
+    "question": "Tipul de reacție chimică care stă la baza interacţiunii aldehidelor cu fenolii este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Substituţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Schimb",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Condensare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Adiţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Metodele de obținere a aldehidelor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Deshidratarea alcoolilor primari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidarea alcoolilor primari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidarea alcoolilor secundari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroliza dihalodenderivaţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxidarea acizilor carboxilici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Impuritatea determinată în formaldehidă cu ajutorul soluţiei de hidroxid de sodiu 0,1 mol/l este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Aldehidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid acetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Paraform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloruri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid formic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Produsul chimic rezultat la oxidarea aldehidei formice este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid acetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid formic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cetonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehidă acetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool izopropilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Obţinerea paraformului (precipitat alb) la păstrarea soluţiei de formaldehidă se datoreşte condiţiilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Umiditate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La temperatura mai mare de 9℃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În vase de culoare deschisă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În vase închise ermetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. La temperatura mai mică de 9℃",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Tipurile de reacții chimice caracteristice formaldehidei sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Substituţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Schimb",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Adiţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Reactivii care oxidează aldehida formică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fehling",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Marquis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de argint în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nessler în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxilamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Reactivii utilizați în reacțiile de oxidare ale aldehidei formice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidrazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fehling",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nessler",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilhidrazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Semicarbazidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Grupa ceto (carbonilică) a aldehidei formice se identifică prin reacțiile chimice de formare a:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ozazonilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oximei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilhidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Semicarbazonei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați substanța medicamentoasă cu următoarea formula de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehidă formică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hexametilentetramină (metenamină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q10_prompt_1.png"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Substanța medicamentoasă cu efect uro-antiseptic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Formaldehidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metenamină (hexametilentetramină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Produșii inițiali de obținere a metenaminei (hexametilentetraminei) sunt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Soluţii apoase de acid acetic şi amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluţii apoase de formaldehidă şi amoniac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţii alcoolice de formaldehidă şi amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluţii apoase de formaldehidă şi hidroxilamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţii apoase de acid formic şi amoniac",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicați substanțele inițiale de sinteză a hexametilentetraminei (metenaminei):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aldehidă acetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehidă formică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amoniac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicați produșii chimici obținuți la hidroliza hexametilentetraaminei (metenaminei) cu acid sulfuric concentrat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidă acetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aldehidă formică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați metodele care pot fi aplicate la determinarea cantitativă a metenaminei (hexametilentetraaminei):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică după hidroliza acidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați metodele posibile de determinare cantitativă a hexametilentetraaminei (metenaminei):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acidimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Wolhard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Fajans",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Metodele de obținere ale acizilor carboxilici monobazici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxidarea aldehidelor saturate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidarea alcoolilor saturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidarea aldehidelor nesaturate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reducerea aldehidelor nesaturate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea alcoolilor nesaturați",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Derivați de acizi carboxilici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hexametilentetraamina (metenamina)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Substanța medicamentoasă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": [
+      "images/q19_prompt_1.png"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Impuritatea determinată în lactat de calciu şi gluconat de calciu prin reacţia cu nitrat de argint în prezența acidu- lui azotic diluat este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metale grele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Arseniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloruri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Impuritățile specifice care se determină în gluconatul de calciu conform FR ed. X sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxalați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid acetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Ionul gluconat poate fi identificat cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganat de potasiu în mediu acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganat de potasiu în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iod în mediu bazic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați reacțiile chimice care pot fi utilizate la identificarea gluconatului de calciu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu permanganat de potasiu în mediu acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu permanganat de potasiu în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu clorură de fer (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu sulfură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicați metoda titrimetrică de dozare a gluconatului de calciu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Substanța medicamentoasă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bomizoval",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q25_prompt_1.png"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Substanța inițială de sinteză a lactatului de calciu este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid butiric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid lactic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Anionul care se identifică la oxidarea cu permanganat de potasiu în mediu acid este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acetat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Reactivii cu ajutorul cărora se poate diferenția lactatul de calciu de clorura de sodiu sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Permanganat de potasiu în mediu acid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Zinc-uranilacetat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Lactatul de calciu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reactiv Fehling",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Permanganat de potasiu în mediu acid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganat de potasiu în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați metoda titrimetrică de dozare a lactatului de calciu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Glucoza, din punct de vedere structural, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Polizaharid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Polizaharid complex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dizaharid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Trizaharid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Monozaharid",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Produsul chimic rezultat la oxidarea glucozei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Aldehidă gluconică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Eter gluconic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ester gluconic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid gluconic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fructoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Produsul chimic colorat în roșu, obținut la oxidarea glucozei cu reactivul Fehling, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfat de cupru (I)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de cupru (II)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cupru metalic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxid de cupru (I)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxid de cupru (II)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Reactivii care oxidează glucoza sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fehling",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mayer",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de argint în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxilamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Glucoza se identifică prin reacțiile chimice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea ozazonilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu acidul cromotropic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea furfurolei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu antrona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea oglinzii de argint",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Metodele care pot fi aplicate la determinarea cantitativă a glucozei în soluţie injectabilă sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Polarimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Refractometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Spectrofotometrică în UV-VIS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodometrică în mediu acid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Substanța medicamentoasă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": [
+      "images/q37_prompt_1.png"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Lactoza, din punct de vedere structural, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Polizaharid complex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Polizaharid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dizaharid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Monozaharid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Trizaharid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Selectați monozele din care este alcătuită lactoza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. D-glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. D-manoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. D-galactoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. D-fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. D-cimaroză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Alegeți substanţele medicamentoase care vor da reacţia pozitivă a oglinzii de argint:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metenamină (hexametilentetramină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formaldehidă (aldehidă formică)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Reacţie pozitivă cu soluţie amoniacală de nitrat de argint dau preparatele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid glutamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Metenamină (hexametilentetraamină)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Substanțele medicamentoase care se determină cantitativ prin metoda complexonometrică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Metenamină (hexametilentetramină)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Substanțele medicamentoase care formează cu oxalatul de amoniu un precipitat alb, insolubil în acid acetic di- luat şi soluţie de amoniac sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Substanțele medicamentoase cu acțiune antialergică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Metenamină (hexametilentetramină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Indicați substanțele medicamentoase cu acțiune antialergică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluorotan (Halotan)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Substanțele medicamentoase care se prezintă sub formă de pulberi albe, cristaline sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de difenhidramina (dimedrol)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gluconat de calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Substanțele medicamentoase, care își shimbă aspectul exterior ca rezultat al pierderii apei de cristalizare la păst- rarea incorectă sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactatul de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Tetraboratul de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gluconatul de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitroglicerina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  }
+]

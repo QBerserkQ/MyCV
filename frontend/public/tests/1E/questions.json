@@ -1,0 +1,2608 @@
+[
+  {
+    "id": 1,
+    "question": "Pentru organismul uman sunt esențiali următorii acizi grași:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lignoсericeric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oleic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Palmitoleic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linolenic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Linoleic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Acizii biliari:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt derivaţi ai colesterolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constau din 28 atomi de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se conjugă în ficat cu bilirubina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt compuşi polari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la emulsionarea grăsimilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Lipidele sunt componente indispensabile ale raţiei alimentare, deoarece:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Asigură aprovizionarea cu acizi graşi nesaturaţi esenţiali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asigură absorbţia vitaminelor liposolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Servesc ca sursă de substanţe proteice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă la sinteza nucleotidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt sursă de intermediari pentru sinteza bilirubinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Acţiunea enzimelor lipolitice din tractul gastro-intestinal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fosfolipazele (A ₁, A ₂, C, D) scindează fosfogliceridele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colesterolesteraza scindează colesterolul esterificat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ceramidaza scindează sfingozina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipaza gastrică este activă la adulţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipaza pancreatică scindează restul acil din poziţia beta a trigliceridelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Digestia lipidelor alimentare la adulţi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în duoden",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele lipolitice sunt de origine biliară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bila şi sucul pancreatic conţin fosfaţi ce neutralizează HCl al sucului gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se digeră doar lipidele emulsionate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectaţi produsele de hidroliză ale TAG alimentare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "2-monoacilglicerol și 2 acil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diacilglicerol și 3 acizi grași",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "2-monoacilglicerol și 2 acizi grași",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glicerol și 3 acil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diacilglicerol și un acil-CoA",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Scindarea completă a triacilgliceridelor în tractul gastro-intestinal necesită:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lipaza pancreatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipoproteinlipaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfolipazele A ₂, B, C, D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipaza gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colesterolesteraza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Soarta produselor digestiei lipidelor absorbite în intestin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt eliminate în sânge în sistemul venei porta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt eliminate în sânge la nivelul venelor hemoroidale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se includ în resinteza lipidelor complexe în enterocite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se includ în resinteza lipidelor complexe în intestinul gros",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipidele resintetizate interacţionează cu apoproteinele şi formează chilomicronii",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Mecanismele de absorbție ale lipidelor în tractul gastro-intestinal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acizii graşi cu catenă scurtă şi glicerolul – prin difuzie simplă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acizii graşi cu catenă lungă şi 2-monogliceridele – prin transport activ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acizii graşi cu catenă lungă, 2-monogliceride, colesterolul – prin difuzie micelară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acizii graşi cu catenă lungă, 2-monogliceride, colesterolul – prin difuzie facilitată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fosfatidic – prin transport pasiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Catabolismul VLDL:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt degradate de lipoproteinlipază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin pierderea de colesterol se transformă în LDL",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insulina inhibă catabolismul VLDL",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se transformă în plasmă în LDL prin acumulare de colesterol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt degradate de lecitincolesterolacil transferază",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "LDL:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Conțin apoB100",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Procentul colesterolului este foarte mic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se formează în plasmă din chilomicroni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în enterocite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportă colesterolul spre țesuturi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "LDL:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cuprind cca 70% din colesterolul total plasmatic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conțin apoproteina B100",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transportă trigliceridele exogene spre ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt catabolizate doar în ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nu se conțin în plasma recoltată după un post de 10-12 ore de la un subiect sănătos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "LDL:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Transportă colesterolul spre țesuturile extrahepatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt scindate sub acțiunea lipoproteinlipazei (LPL)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt lipoproteine aterogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conțin cantități mari de apoliporoteine A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conțin multe trigliceride exogene",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Chilomicronii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se sintetizează în ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se secretă din intestin direct în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apoproteina de bază este apo B48",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipidul predominant este colesterolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportă trigliceridele exogene",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Chilomicronii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Transportă lipidele exogene de la intestin spre țesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Au un conținut mic de proteine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constau preponderent din colesterol și esteri de colesterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conțin doar apoproteina B48",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conțin multe trigliceride endogene",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Chilomicronii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nu sunt prezenți în plasma recoltată după un post de 10-12 ore de la un subiect sănătos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt catabolizați sub acţiunea lecitin-colesterol-acil-transferazei (LCAT)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportă lipidele endogene de la ficat spre țesuturile extrahepatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt lipoproteine cu un potenţial aterogen înalt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în epiteliul intestinal",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Catabolismul chilomicronilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Resturile chilomicronice se supun hidrolizei în hepatocite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipoproteinlipaza este activată de apoB",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt hidrolizaţi de lipoproteinlipaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipoproteinlipaza este activată de insulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt hidrolizaţi de trigliceridlipaza hormon sensibilă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Beta-oxidarea acizilor graşi (AG):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se desfășoară în matricea mitocondriilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se oxidează AG liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se desfășoară în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constă în scindarea completă a acil-CoA până la acetil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Malonil-CoA este produsul final de oxidare a acizilor graşi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Beta-oxidarea implică 4 reacţii. Ordinea lor corectă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hidratare, oxidare, dehidratare, clivare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidare, dehidratare, reducere, clivare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adiție, oxidare, reducere, hidratare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dehidrogenare, hidratare, dehidrogenare, clivare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Dehidrogenare, hidratare, reducere, clivare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "În rezultatul unei spire de beta-oxidare, acizii graşi suferă urmatoarele modificări:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se oxidează",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se reduc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se scurtează cu 4 atomi de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se scurtează cu 2 atomi de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se formează o moleculă de acetil-CoA",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Activarea acizilor graşi (AG) (beta-oxidarea acizilor graşi):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este prima etapă a oxidării AG în ţesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se petrece în mitocondrii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de acetil-CoA carboxilază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de acil-CoA sintetaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea este o reacţie reversibila",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Activarea acizilor graşi (AG) (beta-oxidarea acizilor graşi):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carnitina + ATP + AG → acilcarnitina + ADP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AG + ATP + HS-CoA + H ₂O → acil-AMP + 2P + HSCoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "i AG + ATP + biotina → acil-AMP + biotin-P",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AG + ATP + HS-CoA → acil-CoA + AMP + PP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "i Coenzima Q + ATP + AG → acil-CoQ + AMP + 2P",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "i Transportul acizilor graşi (AG) din citoplasmă în mitocondrii în procesul beta-oxidării:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Necesită energie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În proces participă carnitin-acil-transferazele I şi II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sistemul-navetă transportă numai AG activaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "AG pot fi transportaţi numai în stare liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AG sunt transportaţi de enzima malică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Transportul acizilor graşi (AG) din citoplasmă în mitocondrii în procesul beta-oxidării:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Necesită energie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În proces participă carnitin-acil-transferazele I şi II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sistemul-navetă transportă numai AG activaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "AG pot fi transportaţi numai în stare liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AG sunt transportaţi în formă de acil-carnitină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Transformarea acil-CoA (prima reacţie a beta-oxidării acizilor graşi):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Are loc defosforilarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc dehidrogenarea substratului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc decarboxilarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc hidratarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc dehidratarea substratului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Transformarea acil-CoA (prima reacţie a beta-oxidării acizilor graşi):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Are loc decarboxilarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc dehidratarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc defosforilarea substratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima acil-CoA dehidrogenaza FAD-dependentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima acil-CoA dehidrogenaza NAD ⁺-dependentă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Produşii dehidrogenării acil-CoA (primei reacții a beta-oxidării acizilor graşi) sunt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Trans-enoil-CoA + FADH₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hidroxiacil-CoA + NADPH + H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acil-CoA + NADH + H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Trans-enoil-CoA + NADH + H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cetoacil-CoA + FADH₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "A doua reacţie a beta-oxidării acizilor graşi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o dehidratare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o dehidrogenare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima enoil-CoA hidrataza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima acil-CoA hidrataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este beta-hidroxiacil-CoA",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "A treia reacţie a beta-oxidării acizilor graşi este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hidratarea beta-cetoacil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Decarboxilarea acil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dehidratarea beta-hidroxiacil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dehidrogenarea beta-hidroxiacil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea beta-cetoacil-CoA",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectaţi a 4-a reacţie a beta-oxidării şi enzima ce catalizează această reacţie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hidroliza beta-cetoacil-CoA                              cetoacil-CoA hidrolaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidratarea beta-cetoacil-CoA                             cetoacil-CoA hidrataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dehidratarea beta-cetoacil-CoA                         cetoacil-CoA dehidrataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindarea beta-cetoacil-CoA                              tiolaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea beta-cetoacil-CoA                               cetoacil-CoA oxidaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Câte spire parcurge (1), câte molecule de acetil-CoA (2) şi câte molecule de ATP (3) se formează la oxidarea completă a acidului palmitic (C ₁₆):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "6..........8..........131",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "6..........7..........114",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "7..........8..........130",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "5..........6..........121",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "8..........9..........143",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Oxidarea acizilor graşi cu număr impar de atomi de carbon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În ultimul ciclu de beta-oxidare se obţin două molecule de acetil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În ultimul ciclu de beta-oxidare se obţin două molecule de propionil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită vitaminele H şi B₁₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propionil-CoA se include direct în ciclul Krebs",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită CO ₂, ATP, Mg²⁺",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Oxidarea acizilor graşi cu număr impar de atomi de carbon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În ultimul ciclu de beta-oxidare se obţine o moleculă de butiril-CoA şi una de acetil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită vitaminele H şi B₁₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propionil-CoA se include direct în ciclul Krebs",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită CO ₂, ATP, Mg²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propionil-CoA se include în ciclul Krebs în formă de succinil-CoA",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Oxidarea acizilor graşi cu număr impar de atomi de carbon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În ultimul ciclu de beta-oxidare se obţine o moleculă de propionil-CoA şi una de acetil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită vitaminele H şi B₁₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propionil-CoA se include direct în ciclul Krebs",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea completă a propionil-CoA necesită CO ₂, ATP, Mg²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Propionil-CoA se include în ciclul Krebs în formă de succinil-CoA",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Deosebirile dintre oxidarea și biosinteza acizilor grași:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinteza acizilor graşi are loc în mitocondrii, iar oxidarea – în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La sinteză, intermediarii acizilor graşi sunt legaţi cu ACP, iar la oxidare – cu HSCoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La oxidare se utilizează NAD⁺ şi FAD, la sinteză – NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzimele beta-oxidării sunt asociate în complex polienzimatic, iar enzimele sintezei – nu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La sinteză participă malonil-CoA, iar la beta-oxidare – nu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Glicerol-3-fosfatul se formează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prin fosforilarea glicerolului sub acţiunea enzimei glicerol fosforilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prin fosforilarea glicerolului sub acţiunea enzimei glicerol kinaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin reducerea dihidroxiaceton-fosfatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prin reducerea gliceraldehid-3-fosfatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În ţesutul adipos – se obţine exclusiv prin fosforilarea glicerolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Intermediarul comun în sinteza trigliceridelor și a fosfatidelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Monoglicerid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "UDP-diglicerid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fosfatidic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "CDP-diglicerid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fosforic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Biosinteza triacilglicerolilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc exclusiv în ţesutul adipos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se intensifică în inaniţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se amplifică în diabetul zaharat de tip I",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este activată de insulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Depozitarea trigliceridelor în ţesutul adipos este nelimitată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Biosinteza triacilglicerolilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se produce din glicerol şi acizi graşi liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substraturile necesită să fie activate la glicerol-3-fosfat şi acil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În sinteză se utilizează acizii graşi liberi şi glicerol-3-fosfat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constă în ataşarea concomitentă a resturilor acil la grupările –OH ale glicerolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fosfatidic este intermediar în sinteza trigliceridelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Donator de echivalenți reducători în sinteza acizilor grași servește NADPH, generat în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ciclul acizilor tricarboxilici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicoliză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia catalizată de enzima malică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea acidului glucuronic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calea pentozo-fosfat de oxidare a glucozei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Prima spiră de sinteză a acizilor grași saturați cu număr par de atomi de carbon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Foloseşte 2 molecule de malonil-ACP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Utilizează 2 molecule de NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Finalizează cu formarea butiril-ACP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Finalizează cu formarea unui compus alcătuit din 5 atomi de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Forţa motrice a procesului este eliminarea CO₂",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Reacția de reducere a beta-cetoacil-ACP (biosinteza propriu-zisă a acizilor grași):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ca donator de hidrogeni se utilizează NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Beta-cetoacil-ACP este transformat în enoil-ACP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Beta-cetoacil-ACP este redus la beta-hidroxiacil-ACP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Beta-cetoacil-ACP este transformat în acil-ACP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca donator de hidrogeni se utilizează NADH",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Reacția de sinteză a beta-cetoacil-ACP (biosinteza propriu-zisă a acizilor grași):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de condesare a acetilului cu malonilul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia-cheie reglatoare a biosintezei acizilor graşi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este însoţită de consumul unei molecule de CO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima beta-cetoacil-ACP sintaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima tiolaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "În procesul de biosinteză a triacilglicerolilor acidul fosfatidic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Se acilează sub acţiunea transacilazei şi se transformă în triglicerid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se fosforilează sub acţiunea kinazei şi se transformă în lecitină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se hidrolizează sub acţiunea fosfatazei şi se transformă în diglicerid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se esterifică sub acţiunea esterazei şi se transformă in diacilglicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pierde acidul gras din poziţia II şi se transformă în lizolecitina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Biosinteza malonil-CoA (sinteza acizilor grași):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o reacţie de carboxilare a CH ₃-CO-SCoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca coenzimă acetil-CoA carboxilaza utilizează vitamina B₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carboxilarea necesită ATP şi biotină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca coenzimă acetil-CoA carboxilaza utilizează vitamina B₁",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza necesită 2 molecule de ATP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Biosinteza malonil-CoA (sinteza acizilor grași):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o reacţie de carboxilare a CH ₃-CO-SCoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca coenzimă acetil-CoA carboxilaza utilizează vitamina B₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carboxilarea necesită ATP şi biotină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În coenzimă vitamina H se fixează de gruparea NH₂ a lizinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza necesită 2 molecule de ATP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Utilizarea acetil-CoA:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se oxidează în ciclul Krebs",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează pentru sinteza aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează pentru sinteza acizilor graşi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se include în gluconeogeneză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează în cetogeneză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați compusul inițial în sinteza acizilor grași (1) și forma sa de transport din mitocondrie în citozol (2):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetil-CoA\u0000\u0000\u0000      aspartat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Butiril-CoA\u0000\u0000\u0000      citrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidroxibutirat\u0000\u0000      carnitină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul fumaric\u0000         oxaloacetat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetil-CoA\u0000\u0000\u0000      citrat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Enzimele implicate în transportul acetil-CoA din mitocondrie în citozol (biosinteza acizilor graşi):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Piruvat dehidrogenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citratliaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima malică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Succinat dehidrogenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fumaraza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Transportul acetil-CoA din mitocondrie în citozol (biosinteza acizilor graşi):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Transportul este activ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este realizat de sistemul-navetă al citratului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru transport se utilizează GTP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este însoţit de generarea NADPH necesar pentru biosinteza acizilor graşi (malic enzima)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transport participă enzima acetil-CoA carboxilaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Activatorul (1) şi inhibitorul (2) acetil-CoA carboxilazei (enzima reglatoare a sintezei acizilor graşi):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "ATP                                      ADP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetoacetat                          citrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citrat                                    palmitoil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Malonat                                AMP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMP                                     ATP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Sintaza acizilor graşi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un complex multienzimatic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţiile sintezei acizilor graşi, cu excepţia formării malonil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conţine proteina purtătoare de acil (ACP)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă un tetramer enzimatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conţine două grupări –OH la care se leagă intermediarii biosintezei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Sinteza unei molecule de acid palmitic necesită:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "7 acetil-CoA + 7ATP + 7CO₂ + 7H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "8 acetil-CoA + 7NADPH + 7H⁺ + 7CO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "8 acetil-CoA + malonil-CoA + 7ATP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetil-CoA + 14NADPH + 14H⁺ + 7 malonil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "8 acetil-CoA + 14NADPH + 7H⁺",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Sursa de grupare metil pentru sinteza fosfatidilcolinei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tetrahidrofolatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "S-adenozilmetionina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cisteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "S-adenozilhomocisteina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Sinteza fosfatidiletanolaminei din fosfatidilserină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fosfatidiletanolamina se obţine prin transmetilarea fosfatidilserinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfatidiletanolamina se obţine prin carboxilarea fosfatidilserinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfatidiletanolamina se obţine prin decarboxilarea fosfatidilserinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este o decarboxilază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este o carboxilază",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Sinteza fosfatidiletanolaminei din fosfatidilserină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fosfatidiletanolamina se obţine prin transmetilarea fosfatidilserinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfatidiletanolamina se obţine prin carboxilarea fosfatidilserinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fosfatidiletanolamina se obţine prin decarboxilarea fosfatidilserinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca cofactor serveşte vitamina B₆",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca cofactor serveşte biotina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Sinteza fosfogliceridelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se poate realiza de novo din acid fosfatidic şi serină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se poate realiza din produse gata (calea de rezervă)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca activator al intermediarilor sintezei de novo serveşte ATP-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca activator al intermediarilor căii de rezervă serveşte GTP-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca activator al intermediarilor ambelor căi serveşte CTP-ul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Beta-hidroxi-beta-metilglutaril-CoA poate fi utilizat pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinteza corpilor cetonici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Beta-oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza colesterolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza glucozei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Reacția reglatoare în sinteza colesterolului este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Generarea acetoacetil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Formarea 5-pirofosfomevalonatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza acidului mevalonic din HMG-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ciclizarea scualenului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Formarea beta-hidroxi-beta-metilglutaril-CoA (HMG-CoA)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Biosinteza colesterolului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc numai în ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesită NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substrat serveşte acetil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substraturi servesc succinil-CoA şi glicina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viteza sintezei nu depinde de aportul alimentar de colesterol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un precursor al vitaminelor liposolubile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o lipidă de rezervă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este acidul colic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează din colesterol în ficat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q61_prompt_1.png"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un acid biliar conjugat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Participă la emulsionarea lipidelor alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un ester al colesterolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o componentă a membranelor celulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un produs al hidrolizei colesterolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q62_prompt_1.png"
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Afirmaţii corecte referitor la corpii cetonici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În inaniţie prelungită creierul utilizează corpi cetonici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nivelul corpilor cetonici se măreşte în fenilcetonurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţia corpilor cetonici este scazută în diabetul zaharat insulino-dependent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În inaniţie corpii cetonici sunt combustibil excelent pentru miocard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţia corpilor cetonici este scazută în boala Hartnup",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Corpii cetonici sunt următorii compuşi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acetona, acidul acetic, acidul beta-hidroxibutiric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul acetoacetic, acidul valerianic, acidul lactic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul beta-hidroxibutiric, acidul piruvic, acidul malic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetona, acidul acetoacetic, acidul beta-hidroxibutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidul beta-aminobutiric, acidul fumaric, acidul acetic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se excretă din corp cu aerul expirat și prin urină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi folosit pentru sinteza acizilor grași",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este folosit ca sursă de energie de către toate țesuturile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se formează în timpul reacției de decarboxilare a acetoacetatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Concentrația acestui compus este redusă în diabetul zaharat insulino-dependent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": [
+      "images/q65_prompt_1.png"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se formează în ficat în timpul reacției de reducere a acetoacetatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi folosit pentru sinteza glucozei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este folosit ca sursă de energie de către miocard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este folosit ca sursă de energie numai în ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentrația acestui compus scade în timpul unui post prelungit",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q66_prompt_1.png"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este beta-hidroxibutiratul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţia sangvină a compusului este micşorată în diabetul zaharat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în ţesuturile extrahepatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este acetoacetatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează în ficat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q67_prompt_1.png"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Concentrația acestui compus crește în diabetul zaharat insulino-dependent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este acetona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este un intermediar în sinteza colesterolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi folosit pentru sinteza glucozei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q68_prompt_1.png"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Spontan prin decarboxilare generează acetona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi redus la beta-hidroxibutirat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează din malonil-CoA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza lui are loc în citozol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează ca substrat energetic în ficat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": [
+      "images/q69_prompt_1.png"
+    ]
+  },
+  {
+    "id": 70,
+    "question": "Referitor la compusul chimic prezentat sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se referă la \"corpi cetonici\"",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Formula prezintă acidul acetoacetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se utilizează in ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se sintetizează în ţesuturile extrahepatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Concentraţia sangvină a compusului este micşorată în diabetul zaharat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": [
+      "images/q70_prompt_1.png"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Cetonemia:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Poate apărea în inaniţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Poate fi generată de o dietă săracă in lipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este determinată de o raţie bogată în glucide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este cauzată de sinteza sporită a corpilor cetonici în ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este determinată de utilizarea intensă a corpilor cetonici în ţesuturi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Utilizarea corpilor cetonici în ţesuturi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt utilizaţi doar de ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt utilizaţi eficient de miocard, creier, muşchii scheletici ca sursă de energie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Necesită prezenţa oxaloacetatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pot fi convertiţi în piruvat, apoi în glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acumularea lor conduce la cetoacidoză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Ateroscleroza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este cauzată de creştera concentraţiei HDL-colesterolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc acumulare de colesterol în macrofage",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chilomicronii sunt lipoproteine proaterogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "LDL sunt lipoproteine antiaterogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "LDL oxidate favorizează ateroscleroza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 74,
+    "question": "Obezitatea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se caracterizează prin acumulare excesivă de fosfolipide în ţesutul adipos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este cauzată de hiperinsulinism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea enzimei trigliceridlipaza este scăzută",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Predispune la boli cardiovasculare, diabet zaharat tipul II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este prezentă în hipertiroidism",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  }
+]

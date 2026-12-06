@@ -1,0 +1,2599 @@
+[
+  {
+    "id": 1,
+    "question": "Funcţiile biologice ale proteinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Coenzimatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Plastică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De transport",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Imunologică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Funcţiile biologice ale proteinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antigenică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Genetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Contractilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Energetică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglatoare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Valoarea biologică a proteinelor este determinată de aminoacizii indispensabili:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Alanină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triptofan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid glutamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fenilalanină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Serină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Valoarea biologică a proteinelor este determinată de aminoacizii indispensabili:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Asparagină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cisteină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metionină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Treonină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prolină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectaţi aminoacizii semidispensabili:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Asparagina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Histidina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glicina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arginina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fenilalanina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Rolul HCl în digestia proteinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activează tripsinogenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activează chimotripsinogenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creează рН optimal pentru acţiunea pepsinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creează рН optimal pentru acţiunea carboxipeptidazelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Denaturează parţial proteinele alimentare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Rolul HCl în digestia proteinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Posedă acţiune antimicrobiană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este emulgator puternic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Accelerează absorbţia fierului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibă secreţia secretinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stimulează formarea lactatului în stomac",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Proprietăţile pepsinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pepsina este secretată sub formă de pepsinogen de celulele principale ale mucoasei stomacale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pepsina este secretată de celulele parietale ale mucoasei stomacului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinei are loc prin fosforilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinogenului constă în scindarea de la capătul N-terminal a unei peptide (41 de aminoacizi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinei are loc în celulele mucoasei stomacale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Proprietăţile pepsinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Activarea pepsinogenului are loc sub acţiunea bicarbonaţilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinogenului constă în proteoliza limitată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a pepsinei este 3,0-4,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a pepsinei este 1,5-2,5",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o enzimă lipolitică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Proprietăţile pepsinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pepsina este secretată sub formă de pepsinogen de celulele principale ale mucoasei stomacale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a pepsinei este 3,0-4,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a pepsinei este 1,5-2,5",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinei are loc prin fosforilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinogenului constă în scindarea de la capătul N-terminal a unei peptide (42 de aminoacizi)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Pepsina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scindează legăturile peptidice din keratine, histone, protamine și mucopolizaharide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o endopeptidază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scindează proteinele până la aminoacizi liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează asupra tuturor legăturilor peptidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă grupările –NH₂ ale Phe, Arg și Lys",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Pepsina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scindează legăturile din toți polimeri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o exopeptidază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează proteinele până la aminoacizi liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acționează asupra tuturor legăturilor peptidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă grupările –NH₂ ale Phe, Tyr, Trp",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Pepsina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pepsina este secretată sub formă de pepsinogen de celulele principale ale mucoasei pancreatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinogenului constă în scindarea de la capătul C-terminal a unei peptide (42 de aminoacizi)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acțiune a pepsinei este 7,0-8,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acțiune a pepsinei este 1,5-2,5",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pepsina este activată alosteric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Pepsina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Pepsina este secretată sub formă de pepsinogen de celulele principale ale mucoasei pancreatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinogenului constă în scindarea de la capătul N-terminal a unei peptide (42 de aminoacizi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acțiune a pepsinei este 7,0-8,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acțiune a pepsinei este 3,0-4,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea pepsinei are loc prin fosforilare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Pepsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă grupările –NH₂ ale Phe, Tyr, Trp",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acţionează asupra tuturor legăturilor peptidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează legăturile peptidice din keratine, histone, protamine şi mucopolizaharide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează proteinele până la aminoacizi liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o endopeptidază",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Tripsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este secretată sub formă de tripsinogen inactiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o aminopeptidază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o carboxipeptidază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea tripsinogenului are loc sub acţiunea enterokinazei şi a tripsinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea tripsinogenului are loc sub acţiunea HCl",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Tripsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este secretată sub formă de tripsinogen inactiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o aminopeptidază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o carboxipeptidază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea tripsinogenului are loc sub acţiunea enterokinazei şi a tripsinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a tripsinei este 7,2-7,8",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Tripsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ca⁺⁺ exercită efect activator asupra tripsinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este secretată de celulele principale ale mucoasei stomacale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este secretată de celulele mucoasei intestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transformarea tripsinogenului în tripsină constă în proteoliza limitată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea tripsinei are loc în pancreas",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Tripsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă Lys şi Arg prin gruparea –NH₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă Lys şi Arg prin gruparea –COOH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a tripsinei este 7,2-7,8",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune a tripsinei este 1,5-2,5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează proteinele până la aminoacizi liberi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Chimotripsina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Scindează legăturile peptidice la formarea cărora participă Phe, Tyr, Trp prin gruparea –NH₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este sintetizată de celulele principale ale stomacului în formă activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează proteinele până la aminoacizi liberi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Centrul activ al chimotripsinei conţine –OH al Ser şi inelul imidazolic al His",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "pH-ul optimal de acţiune este 1,5-2,5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Chimotripsina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este secretată de mucoasa intestinală în formă de chimotripsinogen inactiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este secretată de pancreasul exocrin în formă activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o endopeptidază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activarea chimotripsinogenului are loc în pancreas",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Activarea chimotripsinogenului are loc sub acţiunea tripsinei şi a chimotripsinei prin proteoliza limitată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Carboxipeptidazele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt secretate sub formă de zimogeni de pancreasul exocrin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt secretate de celulele mucoasei intestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează aminoacizii de la capătul N-terminal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt exopeptidaze",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt endopeptidaze",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Carboxipeptidazele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt secretate sub formă de zimogeni de pancreasul exocrin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt secretate de celulele mucoasei intestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carboxipeptidaza A conţine Zn⁺⁺ şi scindează de la capătul C-terminal aminoacizii aromatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carboxipeptidaza A posedă şi acţiune esterazică ce se amplifică la substituirea Zn⁺⁺ cu Ca⁺⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carboxipeptidaza B scindează Phe, Tyr şi Trp de la capătul C-terminal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Aminopeptidazele:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sunt endopeptidaze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posedă specificitate absolută de substrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt secretate de pancreasul exocrin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scindează aminoacizii de la capătul C-terminal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt exopeptidaze",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Aminopeptidazele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt endopeptidaze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Posedă specificitate absolută de substrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sunt secretate de pancreasul exocrin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Funcţionează preponderent intracelular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sunt activate de Mg⁺⁺ şi Mn⁺⁺",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Absorbţia aminoacizilor (AA):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "AA sunt absorbiţi prin difuzie simplă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportul AA este activ primar şi necesită ATP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportul AA este activ secundar şi necesită ATP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA participă Na⁺ ,K⁺ -АТP-aza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA participă ATP-sintaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Absorbţia aminoacizilor (AA):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ouabaina stimulează transportul AA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA are loc simportul AA şi a Na⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA are loc antiportul AA şi a Na⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peptidele si proteinele nehidrolizate se pot absorbi prin endocitoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În celule peptidele şi proteinele nehidrolizate pot fi scindate de proteazele lizozomale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Absorbţia aminoacizilor (AA):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "AA sunt absorbiţi prin difuzie simplă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA are loc simportul AA şi a Na⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA are loc antiportul AA şi a Na⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA participă Na⁺ ,K⁺ -АТP-aza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La transportul AA participă GTP-sintaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Absorbţia aminoacizilor (AA):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în stomac și în intestinul gros",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc in intestinul subţire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este dependentă de concentraţia Na⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este dependentă de concentraţia Ca⁺⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Există sisteme specifice de transport pentru AA înrudiţi structural",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Ciclul gama-glutamilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un mecanism de transport al glucozei prin membranele celulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Decurge fără utilizare de energie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzima-cheie a ciclului este gama-glutamiltransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul enzimei este acidul glutamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul enzimei este tripeptida glutation (GSH)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Ciclul gama-glutamilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reprezintă un mecanism de transport al aminoacizilor prin membranele celulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "ATP-ul este utilizat direct la transportul aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nemijlocit la transportul aminoacizilor e utilizată energia de hidroliză a legăturilor –CO–NH– din glutation",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Funcţionarea ciclului necesită resinteza glutationului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constă din 6 reacţii în care se utilizează 6 molecule de ATP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Putrefacţia aminoacizilor în intestin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este scindarea aminoacizilor sub acţiunea enzimelor microflorei intestinale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acţiunea enzimelor proteolitice gastrice şi pancreatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conduce la formarea atât a substanţelor toxice, cât şi a celor netoxice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcoolii, aminele, acizi graşi si cetoacizii sunt produse toxice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crezolul, fenolul, scatolul, indolul sunt produse netoxice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Neutralizarea produselor de putrefacţie a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în intestinul gros prin conjugarea cu acidul sulfuric şi acidul glucuronic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Forma activă a acidului sulfuric este fosfoadenozinfosfosulfatul (PAPS)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Forma activă a acidului glucuronic este CDP-glucuronatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La conjugare participă enzimele hepatice UDP-glucuroniltransferaza şi arilsulfotransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea este precedată de oxidarea substanţelor toxice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Neutralizarea produselor de putrefacţie a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în intestinul gros prin conjugarea cu acidul sulfuric şi acidul glucuronic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Forma activă a acidului sulfuric este fosfoadenozinfosfosulfatul (PAPS)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Forma activă a acidului glucuronic este CDP-glucuronatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La conjugare participă enzimele hepatice UDP-glucuroniltransferaza şi arilsulfotransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în ficat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Compusul chimic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reprezintă acidul benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reprezintă acidul hipuric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se formează în intestin în procesul de putrefacţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se formează în ficat în rezultatul conjugării benzoil-CoA cu glicina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o probă de examinare a funcţiei de dezintoxicare a ficatului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": [
+      "images/q35_prompt_1.png"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Utilizarea aminoacizilor (AA) în ţesuturi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sinteza proteinelor, inclusiv şi a enzimelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toţi AA pot fi utilizaţi în gluconeogeneză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Surplusul de AA nu poate fi transformat în lipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toţi AA pot fi oxidaţi până la CO₂ şi H ₂O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scindarea AA nu generează energie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Căile generale de degradare a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dezaminarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transsulfurarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transaminarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Decarboxilarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transamidinarea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Tipurile de dezaminare a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reductivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Intramoleculară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hidrolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Oxidativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Omega-dezaminare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Dezaminarea aminoacizilor (DA):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "DA intramoleculară este caracteristică pentru toţi aminoacizii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DA oxidativă conduce la formarea alfa-cetoacizilor şi a amoniacului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toţi aminoacizii se supun DA oxidative directe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul DA intramoleculare se obţin alfa-cetoacizi şi amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DA reprezintă calea principală de sinteză a aminoacizilor dispensabili",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Dezaminarea oxidativă a aminoacizilor (AA):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Are loc sub acţiunea oxidazelor L- şi D-aminoacizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima oxidazelor L-AA este FAD",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima oxidazelor L-AA este NAD⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidazele L-AA posedă o activitate înaltă la pH-ul fiziologic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dezaminarea oxidativă directă este principala cale de dezaminare a tuturor L-AA",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Dezaminarea directă a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este caracteristică tuturor aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ser + H ₂O → piruvat + NH₃ (enzima – serindehidrataza)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Thr + H ₂O → piruvat + NH₃ + H ₂O (enzima – treonindehidrataza)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thr + H ₂O → α-cetobutirat + NH₃ (enzima – treonindehidrataza)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glu + NAD⁺ + H ₂O → alfa-cetoglutarat + NADH + H⁺ + NH₃ (enzima – glutamatdehidrogenaza)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Referitor la reacția prezentată sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc sub acţiunea enzimei glutamat oxidaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc sub acţiunea enzimei glutamat dehidrogenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces ireversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coenzimele sunt NAD⁺ şi NADP⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coenzimele sunt FAD şi FMN",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": [
+      "images/q42_prompt_1.png"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Referitor la reacția prezentată sunt corecte afirmațiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un proces reversibil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În dezaminare se utilizează NAD ⁺, iar în reaminare – NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În dezaminare se utilizează NADP ⁺, iar în reaminare – NADH",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reaminarea este o etapă a catabolismului aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dezaminarea glutamatului este o etapă în sinteza aminoacizilor dispensabili",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q43_prompt_1.png"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Glutamat dehidrogenaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o enzimă din clasa hidrolazelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este enzimă alosterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În calitate de coenzime utilizează FAD şi FMN",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "ATP şi GTP sunt inhibitori alosterici ai enzimei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea glutamat dehidrogenazei nu se reglează",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Glutamat dehidrogenaza:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o enzimă din clasa hidrolazelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o enzimă din clasa oxidoreductazelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În calitate de coenzime utilizează FAD şi FMN",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "ATP şi GTP sunt inhibitori alosterici ai enzimei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea glutamat dehidrogenazei nu se reglează",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Transaminarea aminoacizilor (TA):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Reprezintă transferul grupării –NH₂ de la un alfa-aminoacid la un alfa-cetoacid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este o etapă a dezaminării indirecte a aminoacizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces ireversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glu, Asp şi Ala nu se supun TA",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Numai Glu, Asp şi Ala se supun TA",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Mecanismul reacţiei de transaminare (TA) a aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "TA are loc prin formarea unor compuşi intermediari (baze Schiff)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În procesul de TA are loc transformarea ireversibilă a piridoxalfosfatului (PALP) în piridoxaminfosfat (PAMP)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În procesul de TA are loc transformarea ireversibilă a piridoxaminfosfatului în piridoxalfosfat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-aminoacid + PALP ↔ alfa-cetoacid + PAMP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-aminoacid + PAMP ↔ alfa-cetoacid + PALP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Reacția chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de transaminare a alaninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o etapă a dezaminării indirecte a aspartatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de alaninaminotransferaza (ALT)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de aspartataminotransferaza (AST)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul reacţiei se formează piruvat şi glutamat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q48_prompt_1.png"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Reacția chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de transaminare a alaninei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de dezaminare directă a aspartatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de alaninaminotransferaza (ALT)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de aspartataminotransferaza (AST)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul reacţiei se formează oxaloacetat şi glutamat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": [
+      "images/q49_prompt_1.png"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Dezaminarea indirectă a aminoacizilor (transdezaminarea):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este un proces ireversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este principala cale de sinteză a aminoacizilor dispensabili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În prima etapă are loc transaminarea aminoacidului cu alfa-cetoglutaratul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În etapa a doua are loc dezaminarea oxidativă a acidului glutamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La dezaminare glutamatdehidrogenaza utilizează NADPH + H⁺",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Transdezaminarea aspartatului. Selectaţi reacţiile procesului (1) şi enzimele (2) ce catalizează aceste reacţii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Asp + H ₂O → oxaloacetat + NH₃ + H ₂O aspartatdehidrataza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asp + alfa-cetoglutarat → oxaloacetat + Glu aspartataminotransferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asn + H ₂O → Asp + NH₃ asparaginaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glu + NADP⁺ + H ₂O → alfa-cetoglutarat + NADPH + H⁺ + NH₃ glutamatdehidrogenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glu + NAD⁺ + H ₂O → alfa-cetoglutarat + NADH + H⁺ + NH₃ glutamatdehidrogenaza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Alaninaminotransferaza (ALT):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Catalizează reacţia de transaminare dintre glutamină şi piruvat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţia de transaminare dintre alanină şi alfa-cetoglutarat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea serică a ALT creşte în hepatitele acute şi cronice, hepatopatiile toxice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Are valoare diagnostică înaltă în infarctul miocardic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În afecţiunile hepatice activitatea serică a ALT scade",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Aspartataminotransferaza (AST):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Catalizează reacţia de transaminare dintre glutamină şi oxaloacetat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Catalizează reacţia de transaminare dintre aspartat şi alfa-cetoglutarat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea serică a AST creşte semnificativ în formele grave ale afecţiunilor hepatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În infarctul miocardic activitatea serică a AST atinge valori maximale în 24-48 ore",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În infarctul miocardic şi afecţiunile hepatice activitatea serică a AST scade",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Selectați afirmațiile corecte referitor la reacția chimică prezentată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Coenzima acestei reacții este PALP (vit. B ₆)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de aspartataminotransferaza (AST)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacția de dezaminare directă a aspartatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacția de transaminare a aspartatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul reacției se formează oxaloacetat și glutamat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q54_prompt_1.png"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Referitor la procesul chimic prezentat sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este biosinteza alaninei din piruvat și NH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este biosinteza alaninei din oxaloacetat și NH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este dezaminarea directă a alaninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este dezaminarea indirectă a alaninei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este transreaminarea Asp",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q55_prompt_1.png"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Referitor la procesul chimic prezentat sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este dezaminarea directă a alaninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este biosinteza alaninei din piruvat și NH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Include dezaminarea oxidativă directă a acidului glutamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În transdezaminare glutamatdehidrogenaza utilizează NADPH + H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă enzimele aspartat aminotransferaza (AST) şi glutamat dehidrogenaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q56_prompt_1.png"
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Selectați afirmațiile corecte referitor la reacția chimică prezentată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Produsele finale sunt piruvatul și glutamatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de alaninaminotransferaza (ALT)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima acestei reacții este NADP⁺ (vit. PP)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacția de transaminare a aspartatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este reacția de dezaminare directă a acidului aspartic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q57_prompt_1.png"
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Selectați afirmațiile corecte referitor la procesul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este biosinteza Asp din piruvat și NH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este transreaminarea asparaginei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă enzimele aspartat aminotransferaza (AST) și glutamat dehidrogenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Include aminarea directă a oxaloacetatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În transdezaminare glutamat dehidrogenaza utilizează NADPH + H⁺",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q58_prompt_1.png"
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Referitor la procesul chimic prezentat sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Include aminarea directă a oxaloacetatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă enzima alaninaminotransferaza (ALT)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este transreaminarea asparaginei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Participă enzima glutamatdehidrogenaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este biosinteza Asp din piruvat și NH₃",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q59_prompt_1.png"
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Referitor la procesul chimic prezentat sunt corecte afirmațiile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Este biosinteza Asn din oxaloacetat și NH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este dezaminarea directă a acidului aspartic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este transreaminarea Asn",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este dezaminarea indirectă a aspartatului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este biosinteza Asp din piruvat și NH₃",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q60_prompt_1.png"
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Selectați afirmațiile corecte referitor la reacția chimică prezentată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "În rezultatul reacției se formează piruvat și glutamat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de alaninaminotransferaza (ALT)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacția de transaminare a alaninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E catalizată de aspartataminotransferaza (AST)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este dezaminarea directă a aspartatului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": [
+      "images/q61_prompt_1.png"
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Decarboxilarea aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de înlăturare a grupării –COOH din aminoacizi în formă de CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces reversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima decarboxilazelor AA este piridoxalfosfatul (derivatul vitaminei B ₆)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toţi aminoacizii se supun tuturor tipurilor de decarboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul alfa-decarboxilării se obţin aminele biogene",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Decarboxilarea aminoacizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de înlăturare a grupării –COOH din aminoacizi în formă de CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este un proces reversibil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În organismele vii au fost descoperite 4 tipuri de decarboxilare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toţi aminoacizii se supun tuturor tipurilor de decarboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul alfa-decarboxilării se obţin aminele biogene",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "E alfa-decarboxilare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E omega-decarboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de formare a histaminei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de formare a serotoninei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei posedă acţiune vasoconstrictoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q64_prompt_1.png"
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de sinteză a triptaminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este o reacţie de decarboxilare a alfa-cetoacizilior",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei inhibă secreţia de HCl în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei posedă acţiune vasodilatatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este mediator în reacţiile alergice şi inflamatorii",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q65_prompt_1.png"
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de formare a histaminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de formare a serotoninei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E reacţia de decarboxilare a triptofanului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E reacţia de decarboxilare a tirozinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei posedă acţiune vasoconstrictoare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": [
+      "images/q66_prompt_1.png"
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de formare a histaminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei poseda acţiune vasodilatatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei contribuie la secreţia de HCl în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei participă la reglarea temperaturii, tensiunii arteriale, respiraţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este mediator în SNC",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": [
+      "images/q67_prompt_1.png"
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "E reacţia de decarboxilare a tirozinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E reacţia de decarboxilare a triptofanului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de formare a dopaminei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de formare a tiraminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este precursorul noradrenalinei şi al adrenalinei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": [
+      "images/q68_prompt_1.png"
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o reacție de carboxilare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "DOPA este precursorul melaninelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de decarboxilaza aminoacizilor aromatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibitorul decarboxilazei aminoacizilor aromatici (alfa-metildopa) contribuie la scăderea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-metildopa măreşte tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": [
+      "images/q69_prompt_1.png"
+    ]
+  },
+  {
+    "id": 70,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de decarboxilare a 3,4-dioxifenilalaninei (DOPA)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "DOPA este precursorul melaninelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de decarboxilaza aminoacizilor aromatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inhibitorul decarboxilazei aminoacizilor aromatici (alfa-metildopa) contribuie la scăderea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-metildopa măreşte tensiunea arterială",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": [
+      "images/q70_prompt_1.png"
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Reacţia chimică: R-CH ₂-NH₂ + H ₂O + O₂ → R-COH + NH₃ + H ₂O₂",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de formare a aminelor biogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de neutralizare a aminelor biogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima monoaminoxidaza (MAO)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul MAO este piridoxalfosfatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul MAO este NAD-ul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Reacţia chimică: R-CH ₂-NH₂ + H ₂O + O₂ → R-COH + NH₃ + H ₂O₂",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este reacţia de formare a aminelor biogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este reacţia de neutralizare a aminelor biogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima monoaminoxidaza (MAO)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul MAO este piridoxalfosfatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cofactorul MAO este FAD-ul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Reacţia chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este catalizată de enzima glutamatcarboxilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este catalizată de enzima glutamatdehidrogenaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este acidul gama-aminobutiric (GABA)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este mediator activator în SNC",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Produsul reacţiei este utilizat în tratamentul epilepsiei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 28,
+    "warnings": [],
+    "question_images": [
+      "images/q73_prompt_1.png"
+    ]
+  }
+]

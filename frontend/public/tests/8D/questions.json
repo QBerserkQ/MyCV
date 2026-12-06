@@ -1,0 +1,1724 @@
+[
+  {
+    "id": 1,
+    "question": "Metodele fizico-chimice bazate pe determinarea absorbţiei radiației electromagnetice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Refractometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Spectrofotometria UV",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Polarimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetria",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "La baza metodei spectrofotometrice de analiză stă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Determinarea unghiului de rotaţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Separarea între două faze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea spectrelor de emisie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbţia selectivă a radiaţiei electromagnetice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Măsurarea indicelui de refracţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Spectrul de absorbţie UV-Vis este dependența:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Lungimii de undă de concentraţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Absorbanţei de concentraţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbanţei de lungimea de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbanţei de grosimea stratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbanței specifice de concentraţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Factorii care determină condiţiile optime de dozare a substanţelor medicamentoase prin metoda spectrofotomet- rică UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solventul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Valoarea pH-ului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimea de undă, corespunzătoare maximului de absorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Structura chimică a substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Formula de calcul a absorbanţei (densității optice) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. A= k·b",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. A= lg I/I₀",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. A = 10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "-kb D. A = sin α/sin β",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. A = lg I ₀/I",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Formulele de calcul aplicate la determinarea concentraţiei substanței medicamentoase prin metoda spectrofoto- metrică UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. C = 1/A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. C = A/ε · l",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. C = A · A / l",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1%1cm D. C = A · l",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1%1cm E. C = A/A · l",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "1%1cm Formulele de calcul ale legii Buguer-Lambert-Beer sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. A = A · c · l",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1%1cm B. A = A · c · l",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "1%1cm C. lg I ₀/I = ε · c · l",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. A = A · l/c",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "1%1cm E. I/I₀ = 10",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "-kb Caracteristicile spectrului de absorbţie UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Banda aleasă să nu fie suprapusă de o altă bandă a altor componenţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrul de absorbţie trebuie să fie în limita 300-350 nm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbanța să fie indirect proporţională cu concentraţia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbanţa să fie direct proporţională cu concentraţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentraţia soluţiei analizate să fie 1%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Aparatele utilizate în determinările fotometrice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Polarimetre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometre",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Refractometre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Colorimetre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetre",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Metoda fotocolorimetrică de analiză are la bază determinarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Absorbanţei luminii nemonocromatice de către substanţa analizată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Absorbanţei unei soluţii, obţinute în urma unei reacţii de culoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimii de undă a unei soluţii în dependenţă de concentraţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentraţiei soluţiei în dependenţă de absorbanţa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbanţei soluţiilor colorate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Deosebirile dintre spectrofotometria UV-VIS şi fotocolorimetria sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dependenţa absorbţiei de grosimea stratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metodele de calcul a concentraţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Regiunea spectrului electromagnetic folosit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dependenţa absorbţiei de concentraţia soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Dependenţa de culoarea soluţiilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Mărimile direct proporţionale cu absorbanţa conform legii Buguer-Lambert-Beer sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lungimea de undă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Concentraţia soluţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Masa molară a substanţei dizolvate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Grosimea stratului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Transmitanţa în %",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Metoda bazată pe refracția razei de lumină este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrafotometria UV-VIS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Refractometria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Polarimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicați formula de calcul a conținutului de substanță analizată prin metoda refractometrică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. C = (n₁ – n ₂) · c / n – n₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. C = (n – n ₀) / F",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. C = F / n – n₀",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. C = F · (n – n ₀)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. C = F · (n – n ₀) / F₀",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați metoda bazată pe rotirea optică a planului de polarizare este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Spectrofotometria UV",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Refractometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Polarimetria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați formula de calcul a puterii rotatorii specifice a substanțelor soluției de cercetat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. [α] = α · 100 / l · c",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. [α] = α · / l · ρ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. [α] = α · 100 / l · ρ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. [α] = α · ρ / l · 100",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. [α] = α · 100",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Metoda optică nespectrală este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Refractometria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Potențiometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Spectrofotometria UV-VIS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Specrofotometria IR",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați metodele optice nespectrale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Refractometria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Polarimetria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Spectrofotometria UV-VIS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Spectrofotometria IR",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Puterea rotatorie specifică depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Absorbanţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lungime de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei (1g în 100 ml)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentraţia soluţiei (g/mol în 1 l)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grosimea stratului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Indicele de refracție al soluției depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Natura solventului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Temperatură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimea undei de lumina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentrația substanței",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Grosimea stratului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Metoda iodclorimetrică se bazează pe următoarele tipuri de reacție:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Substituție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Precizaţi modalitatea de determinare a excesului de brom în metoda bromatometrică indirectă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodclorimetric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Potenţiometric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodometric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu indicator extern",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicaţi tipurile de reacţii chimice caracteristice metodei bromatometrice de dozare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Substituţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formare de compuşi complecşi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Polimerizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutralizare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Metoda bromatometrică se bazează pe următoarele tipuri de reacție:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Substituție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicatorul utilizat în bromatometria directă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenolftaleina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. o-fenantrolina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Metiloranj",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Difenilamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicaţi grupele funcţionale ce condiţionează folosirea metodei nitritometrice pentru analiza cantitativă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică aromatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică aromatică secundară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică fenolică după oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitro în ciclul aromatic după reducere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicaţi modalităţile de stabilire a punctului de echivalenţă în metoda nitritometrică la dozarea substanţelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu indicator extern",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu indicator intern",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fără indicator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Spectrofotometric UV-VIS",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Potenţiometric",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Alcalimetria directă se bazează pe următorul tip de reacție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxidoreducere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Substituție",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Metoda complexonometrică se bazează pe următorul tip de reacție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxidoreducere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Substituție",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Esterii se obţin la interacţiunea alcoolilor cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acizi carboxilici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anhidridele acizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcooli poliatomici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidele acizilor carboxilici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acizi anorganici",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați pentru care grupare funcțională este caracteristică reacția de formare a hidroxamaților de fier sau cupru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică aromatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Reacţiile chimice ale titrării în mediu anhidru în solvenți protogeni sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. R≡N + CH ₃COOH → [R≡NH]⁺ + CH ₃COO⁻",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. CH₃ COOH + HClO ₄ → ClO₄⁻ + CH ₃COOH₂⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. CH₃ COOH + NaOH → CH ₃COONa + H ₂O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. CH₃ COO⁻ + CH ₃COOH₂⁺ → 2CH ₃COOH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. [R≡NH]⁺ + ClO₄⁻ → [R≡NH] ⁺·ClO₄",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Solvenţii protogeni care pot fi utilizați în neutralizarea în mediu anhidru sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Benzen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid formic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid acetic glacial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Dimetilformamidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Marcaţi indicatorul care se utilizează la titrarea substanţelor medicamentoase în mediu anhidru cu solvenţi pro- togeni:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Albastru de timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cristalin violet",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenolftaleină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Timolftaleină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicaţi solvenţii protofili care se folosesc la titrarea în mediu anhidru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid acetic glacial",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dimetilformamidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Piridină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Reacție pozitivă (colorație violetă) cu ninhidrina prezintă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Esterii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizii alifatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucidele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcoolii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Substanțele medicamentoase care pot fi dozate prin metoda Kjeldahl sunt derivați de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcooli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acizi carboxilici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Heterocicluri cu conţinut de azot",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Acidul sulfuric concentrat cu soluția de formaldehidă reprezintă reactivul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Marquis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lugol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Draghendorf",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mayer",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Erdman",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Dehalogenarea din molecula substanței medicamentoase organice e posibilă la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Încălzirea cu soluție alcoolică de hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Încălzirea cu soluție de azotat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Descompunerea termică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Încălzirea cu aluminiu în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Încălzirea cu zinc în mediu bazic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectaţi metodele de mineralizare a halogenului legat covalent:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fierberea cu soluţie de hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Încălzirea cu soluţie de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Descompunerea termică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroliza acidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea cu zinc în mediu bazic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicaţi metodele titrimetrice utilizate la analiza cantitativă a clorhidraţilor de substanţe medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Argentometrică Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cerimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Pentru identificarea compuşilor carbonici pot fi folosite următoarele reacţii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q42_prompt_1.png"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Proprietăţi bazice atribuie substanţelor medicamentoase următoarele grupe funcţionale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q43_prompt_1.png"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Pentru identificarea grupei aldehide se utilizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reactivul Nessler",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluția de clorură de fier (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţia de nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluţia amoniacală de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reactivul Fehling",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Pentru identificarea grupei carboxilice în structura substanţelor medicamentoase, se utilizează reactivii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcooli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluția de clorură de fer (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluția de sulfat de cupru (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluția de ninhidrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Substituienţii de gradul I sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. –NH₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. –OH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. –C=O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. –CH₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. –NO₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Indicați poziţiile din inelul aromatic, în care substituienţii de gradul I orientează radicalul nou venit:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. meta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. orto",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. para",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. meta şi para",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. orto şi para",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Substituienţii de gradul II sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. –OH",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. –C=NН",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. –COOH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. –НC=O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. –NH₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Proprietăţile acido-bazice a compuşilor pot fi reprezentate schematic prin următoarele reacţii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q49_prompt_1.png"
+    ]
+  }
+]

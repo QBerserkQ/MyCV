@@ -1,0 +1,2179 @@
+[
+  {
+    "id": 1,
+    "question": "Terpenoide sunt compuşi la baza cărora stă molecula:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Terpenului (C ₆H ₁₂)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoprenului (C ₅H ₈)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Monoterpenului (C ₁₀H ₁₆)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sesquiterpenului (C ₁₅H ₂₀)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triterpenului (C ₃H ₆)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Indicați, ce grupe de terpenoide întră în componența uleiurilor volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Monoterpenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diterpenoide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triterpenoide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sesquiterpenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Politerpenoide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Сhimic uleiurile volatile au în componența lor monoterpenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tetraciclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aciclice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Biciclice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Monociclice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Triciclice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați familii cu specii bogate în uleiuri volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rutaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rubiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Araliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Uleiurile volatile se localizează în formaţiuni:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Schizolizigene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aromatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Schizogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Exogene",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați formaţiuni endogene în care se localizează uleiurile volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celule secretoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pungi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Canale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glande secretoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Indicați formaţiuni exogene în care se localizează uleiurile volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glande",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Celule secretoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pete glandulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pungi secretoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Glande formate din 8 celule aşezate în rozetă radial sunt caracteristice pentru familia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Myrtaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Glande formate din 6-8 celule, situate câte 2 în 3-4 straturi sunt caracteristice pentru familia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Myrtaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Glande cu ulei volatil se întâlnesc la familiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Myrtaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Celule secretoare cu ulei volatil se întâlnesc la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rădăcini de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rizomi de obligeană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalypt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de coriandru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de roiniţă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Petele glandulare cu ulei volatil se întâlnesc la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Petale de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalypt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de anason",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Petale de trandafir",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Glande cu ulei volatil se întâlnesc la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze de mentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Petale de lăcrămioară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalypt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de anason",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de salvie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Uleiurile volatile se obţin prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Distilarea cu vapori de apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Extragerea cu solvenţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enfleurage",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Macerare cu apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Presare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Partea solidă a uleiurilor volatile se numeşte:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stereopten",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eleopten",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Solidopten",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stearopten",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eteropten",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Selectați ce indici numerici se determină pentru stabilirea calităţii uleiurilor volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Densitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Unghiul de rotaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indicele de aciditate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indicele eteric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Indicele de amăreală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Determinarea cantitativă a uleiurilor volatile se efectuează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Volumetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Titrimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Titrimetrică indirectă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gravimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fotocolorimetrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Uleiurile volatile nu se dizolvă în:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Uleiuri grase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri minerale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alcool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eter",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Ce impurităţi se determină în uleiurule volatile?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Alcoolul etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uleiurile grase şi minerale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sărurile minerale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţele amare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apa",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Uleiurile volatile sunt solubile în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Uleiuri grase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri minerale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eter",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Autenticitatea uleiului volatil se stabileşte prin determinarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Culorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Temperaturii de solidificare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mirosului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gustului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Unghiului de rotaţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați produse vegetale care conţin monoterpenoide aciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Părţi aeriene de sovârv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flori de trandafir",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de coriandru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de fenicul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flori de levănţică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați produse vegetale care conţin monoterpenoide monociclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze de salvie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flori de vetrice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de ienupăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de chimen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalipt",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicați produse vegetale care conţin monoterpenoide aciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Menthae herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lavandulae flos recens",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coriandri fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melissae herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Basilici herba",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Selectați produse vegetale care conţin monoterpenoide monociclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Menthae herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salviae folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosmarini herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anisi fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypti folium",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectați monoterpenoide aciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mircenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mentonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citral",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați denumirea formulei de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mentan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Limonen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linalool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citral",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q27_prompt_1.png"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Selectaţi varianta corectă pentru trandafir:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rozae flos, Roza damascena, Rozaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rossae flos, Rossa damasscena, Rossaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosae herba, Rosa damascena, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosae flos, Rosa damascena, Rosaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rossae folium, Rossa damasscena, Rossaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați componenţii principali a uleiului volatil, obţinut din flori de trandafir:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mentonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citronelol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectaţi varianta corectă pentru coriandru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Coriandri herba, Coriandrum sativum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coriandrum semen, Coriandrus vulgare, Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coriandri folium, Coriandrum officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coriandri fructus, Coriandrum sativum, Apiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coriandri fructus, Coriandri sativi, Fabaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Produsul vegetal de coriandru conţine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ulei volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Valepotriaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri minerale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulei gras",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cumarine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Mirosul neplăcut de ”ploșniță” a coriandrului în perioada de înflorire se datorează prezenței:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Aldehidei acetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldehidei decilenice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidului formic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toxalbuminei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linaloolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați componentul principal al uleiului volatil de coriandru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linalool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metilhavicol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Componentul uleiului volatil de coriandru (linaloolul) servește ca substanță inițială pentru obținerea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lanolinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citralului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Camforei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bazei pentru supozitoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gudronului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Produsul vegetal de coriandru posedă acţiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Spasmolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carminativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bactericidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemostatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stomahică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Selectaţi varianta corectă pentru levănțică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lavandula herba, Lavandula officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lavandulae flos, Lavandula officinalis, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lavandulae flos, Lavandula officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lavandula folium, Lavandulae officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lavandulae herba, Lavandula officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Indicați componentul principal al uleiului volatil de levănțică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linalool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metilhavicol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Selectaţi varianta corectă pentru roiniță:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Melissae herba, Melissa officinalis, Malvaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Melissa folium, Melissa officinalis, Malvaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Melisae herba, Melisa officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Melissae herba, Melissa officinalis, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melissae flos, Melissa officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Selectați componentul uleiului volatil de roiniţă, ce îi conferă aromă plăcută:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Borneol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linalool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citronelal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Acțiuni farmacologice a produsului vegetal de roiniţă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colagogă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Spasmolitică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Produsul vegetal de roiniță se administrează în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Afecțiuni hepato-biliare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecțiuni ale centrului respirator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Profilaxia decubitului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecțiuni nervoase ale tractului gastro-intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nevroze cardiace",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Monoterpenoidele monociclice au formula generală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "C ₆H₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₈H₁₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₀H₁₆",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₂H₁₈",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₆H₂₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Selectaţi monoterpenoide monociclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Limonen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carvonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ledol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Indicați denumirea formulei de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acorona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tuiona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sabinena",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mentona",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q44_prompt_1.png"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Selectaţi varianta corectă pentru izmă-bună:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Mentae gemmae, Mentae piperitae, Fabaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mentha piperitae folium, Menthae piperitae, Menthaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Menthae piperitae folium seu herba, Mentha piperita, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Menthae piperitae folium seu flos, Mentha piperita, Menthaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Menta herba, Mentae piperitae, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Selectați componenții principali a uleiului volatil de mentă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Metilen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mentonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Metilol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mentan",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Frunzele de mentă se prescriu sub formă de infuzie ca:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Spasmolitic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antitumoral",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colagog",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiemetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxativ",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Numiți elementele microscopice caracteristice pentru frunza de mentă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stomate cu 2 celule anexe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glande cu ulei volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri verucoși",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri tectori 2-5-celulari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Selectaţi varianta corectă pentu jaleș:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Salviae folium seu herba, Salvia oficinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salviae folium, Salvia officinalis, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salviae folium seu flos, Salvia oficinalis, Astetaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salvia folium, Salvia vulgaris, Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salvia folium seu flos, Salviae officinalis, Salicaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicați componentul principal al uleiului volatil de salvie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Citral",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citronelal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mircenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sabinen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "PV de salvie se folosește sub formă de infuzie, decoct sau extract fluid ca:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipoglicemiant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antitumoral",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coleretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antinevralgic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilatator",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Preparatul Salvina se utilizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Ca antiinflamator bucal și faringian",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În tratamentul arsurilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În tratamentul reumatismului articular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În stări astenice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru umectarea crustelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Selectaţi varianta corectă pentru eucalipt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Eucalipti folium, Eucaliptus globulus, Euphorbiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalipti cortex, Eucaliptus globulus, Euphorbiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypti folium, Eucalyptus globulus, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypti folium, Eucalyptus globulus, Myrtaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypthi cortex, Eucalypthus globulus, Myrthaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Indicați specii de eucalipt de la care se colectează frunzele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Eucalyptus canescens",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalyptus globulus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eucalyptus cinerea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eucalyptus officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalyptus viminalis",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Heterofilia la eucalipt se manifestă prin prezența a:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "2 tipuri de inflorescențe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "3 tipuri de inflorescențe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "3 tipuri de fructe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "2 tipuri de frunze",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "2 tipuri de flori",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Notați componentul principal al uleiului volatil de eucalipt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Geraniol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ciston",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citizină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Emodol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Indicați elementele microscopice caracteristice pentru frunza de eucalipt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Țesut palisadic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pungi eterouleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Țesut lacunar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glande eterouleioase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Canale cu ulei volatil",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Uleiul volatil de eucalipt întră în componența preparatelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ingalipt",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanalbin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalivit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eurosept",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucoplant Balsam",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Uleiul volatil de eucalipt se întrebuințează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În afecțiunile căilor respiratorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În bronșite purulente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În tratareae alopeciei areate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În abscese pulmonare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru stimularea contracțiilor mușchiului uterin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Selectaţi varianta corectă pentru chimen:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carvii semen, Carvum officinalis, Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvi fructus, Carum carvi, Apiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cari fructus, Carum carvy, Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carii fructus, Carium carvy, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvi semen, Carum carvi, Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Selectați componenții principali ai uleiului volatil de chimen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tuionă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Limonen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gențiogenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q61_option5.png"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Preparatele din chimen au acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gonadotropă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carminativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemostratică uterină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stomahică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galactogogă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  }
+]

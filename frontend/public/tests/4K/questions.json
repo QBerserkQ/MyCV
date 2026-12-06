@@ -1,0 +1,1300 @@
+[
+  {
+    "id": 1,
+    "question": "Cu variante de răspuns Alimentația parenterală reprezintă acel mod de alimentație în care principiile alimentare sunt administrate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Pe sondă nazogastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pe cale rectală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Subcutanat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Intravenos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Pe sondă nazo-jejunală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Cu variante de răspuns Indicațiile alimentației parenterale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Boli severe ale tubului digestiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Negativismul alimentar în caz de boli psihice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Curele de slăbire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În caz de maldigestie-malabsorbție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Stare inconștientă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Cu variante de răspuns Indicațiile alimentației parenterale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pacienți critici, comatoși",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Funcționalitatea sistemului venos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Stări hipercatabolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ocluzia segmentelor superioare ale tractului gastro-intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Atrofie intestinală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cu variante de răspuns Necesarul nutrițional de care ținem cont în cazul nutriției parenterale cuprinde:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Necesarul energetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Necesarul glucidic, lipidic, proteic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Necesarul electrolitic si vitaminic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Necesarul hidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Preferințele alimentare ale pacientului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Cu variante de răspuns În procesul elaborării unei diete postoperatorii se va ține cont de următoarele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tipul operației",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Starea generală a pacientului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Tipul anesteziei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dieta anterioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Preferințele alimentare ale pacientului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Cu variante de răspuns Soluțiile utilizate pentru administrarea alimentației parenterale sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Supa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluții încălzite până la 36-40℃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lipide sub formă de emulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluții de aminoacizi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Cu variante de răspuns Necesarul glucidic în sarcină este de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4-5 g/kg corp pe zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 135-175 g/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1,1 g/kg corp pe zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 71 g zilnic în ultimele două trimestre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,8 g/kg corp pe zi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Cu variante de răspuns Aportul de vitamine din laptele matern trebuie suplimentat medicamentos cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitaminele D și K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitaminele E și PP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitaminele B ₁, B₆ și B₁₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Cu variante de răspuns Componente principale care determină creşterea în greutate a femeii gravide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Creșterea volumului sanguin și a lichidelor extracelulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dezvoltarea uterului și sânilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Creșterii necesarului de lipide comparativ cu cel proteic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dezvoltarea fătului și a placentei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Depozitele materne de lipide și proteine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Cu variante de răspuns Care sunt cele mai întâlnite manifestări gastrointestinale la femei însărcinate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Greață",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vomă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ulcer gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reflux gastro-esofagian",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Constipație",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Cu variante de răspuns Cum poate fi combătută constipaţia, ce apare frecvent la gravide?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reducerea numărului de mese pe zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea activității fizice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Consumul de fibre alimentare, în special celor insolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Consumul de fibre alimentare, în special celor solubile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Creşterea aportului zilnic de apă/lichide",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Cu variante de răspuns Insuficiența de acid folic la femeile însărcinate duce la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scăderea imunității",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea riscului malformațiilor neurologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Creșterea riscului malformațiilor coloanei vertebrale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Risc de naștere prematură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Risc de obezitate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Cu variante de răspuns Creșterea scăzută în greutate în timpul sarcinii este asociată cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Imposibilitatea de a începe alăptatul la sân",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Creștere fetală întârziată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Naștere prematură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Necesității operației de cezariană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nașterea copiilor mai mari decât media",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Cu variante de răspuns Necesarul de nutrienți al femeilor gravide trebuie suplinit prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Consum mai mărit de lipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea aportului de proteine cu valoare biologică superioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alimente bogate în fier, calciu, acid folic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Creșterea aportului de glucide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 50-60% din caloriile zilnice să provină din glucide",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Cu variante de răspuns Alimentaţia femeii care alăptează trebuie să conţină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Condimente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aport caloric de +550 kcal/zi la cel de bază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aport caloric de +300 kcal/zi la cel de bază",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Un mic supliment de lichide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Usturoi, ceapă, arahide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Cu variante de răspuns Ceaiuri herbale permise în sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Izmă-bună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Zmeură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ghimbir",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mușețel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lemn-dulce",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Cu variante de răspuns La alimente permise în sarcină se referă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carne crudă sau incomplet gătită termic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ouă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ceai verde",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Băuturi energizante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Băuturi alcoolice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Cu variante de răspuns Selectați băuturile interzise în sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ceai verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ceai negru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cafea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sucuri proaspete",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Cu variante de răspuns Selectați alimentele și băuturile nerecomandate în sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lapte nepasteurizat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Arahide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ouă crude",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Spanac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cafea",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Cu variante de răspuns Care din cele de mai jos sunt enzime ale laptelui matern?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anticorpi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lipază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amilaza pancreatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Taurina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cu variante de răspuns Componentele laptelui matern sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid linoleic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Taurina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Colina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cu variante de răspuns Factorul ce determină completarea regimului alimentar al bebelușului cu formule de lapte comercial este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vărsăturile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hipogalactia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Regurgitaţiile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Diareea postprandială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Colicile abdominale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Cu variante de răspuns Menţionaţi factorii care scad necesarul energetic la vârstnici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scăderea masei musculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea necesarului de lichide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Scade rata filtrării glomerulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Scăderea activităţii fizice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Scăderea metabolismului bazal",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Cu variante de răspuns Cauzele frecvente ale constipației la vârstnici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Creșterea metabolismului bazal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Atonia tractului digestiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reducerea secreţiilor digestive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Carenţe hidrice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Aport crescut de fibre alimentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Cu variante de răspuns Deficitul de vitamină C în alimentaţia copilului duce la apariţia:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bolii beri beri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Scorbutului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Tulburărilor de coagulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rahitismului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Anemiei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Cu variante de răspuns Alimentaţia naturală este superioară celei artificiale deoarece:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Grăsimile laptelui matern se absorb mai greu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un aliment biologic „viu”, având enzime, anticorpi și vitamine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Favorizează dezvoltarea florei patogene",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Asigură o bună toleranţă digestivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Creează legătură afectivă mamă-sugar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Cu variante de răspuns Care dintre următoarele alimente fac parte dintre cei mai cunoscuţi alergeni alimentari?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Arahide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fasole",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Albuş de ou",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gălbenuş de ou",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carne de pui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Cu variante de răspuns Care dintre următoarele alimente fac parte dintre cei mai cunoscuţi alergeni alimentari?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Arahide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Miere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Albuş de ou",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gălbenuş de ou",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carne de pui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Cu variante de răspuns Alimentaţia diversificată (complementară) are următoarele caracteristici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nu trebuie introdusă înainte de vârsta de 17 săptămâni (4 luni)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este obligatorie după vârsta de 26 de săptămâni (6 luni)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Este hipolipidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Conţine minimum 25% lipide (pentru un aport caloric adecvat)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se recomandă copilului numai după vârsta de 1 an",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Cu variante de răspuns Dacă apar semne de intoleranţă digestivă la introducerea unui nou aliment în dieta copilului, se va proceda în felul următor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se va renunţa definitiv la acel aliment",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se va renunţa temporar (1-2 săptămâni) la acel aliment, urmând a se reintroduce cu prudenţă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se va insista cu administrarea sa, deoarece, de obicei, intoleranţa digestivă se remite în 2-3 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se va administra în continuare, dar în cantitate mai mică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se vor administra sorbenți",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Cu variante de răspuns Care dintre următoarele afirmații referitoare la diversificare sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se începe cu copilul în perfectă stare de sănătate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se poate efectua şi cu două sau chiar mai multe alimente noi administrate simultan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dacă un aliment nu este tolerat, acesta nu va putea fi administrat copilului decât după vârsta de 3 ani",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În caz de refuz al unui aliment recomandat pentru vârsta respectivă, părintele va insista cu administrarea lui, deoarece în caz contrar pot surveni carenţe nutriţionale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Introducerea unui aliment nou se va face progresiv, iar administrarea lui se va realiza cu linguriţa",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Cu variante de răspuns Se recomandă de evitat următorul principiu în diversificarea alimentației sugarului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alimentul nou se introduce treptat, începând cu cantități mici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu se introduce simultan două alimente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Un aliment nou va fi introdus doar dacă sugarul este perfect sănătos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dacă la introducerea unui nou aliment apar semne de intoleranță, acel aliment va fi suprimat 1-2 săptămâni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alimentul nou introdus se va administra cu biberonul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Cu variante de răspuns Alimentele cu care se începe diversificarea alimentației copilului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Legume și fructe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ciocolată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lapte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Pește",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Pâine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Cu variante de răspuns Alimentația copilului școlar include:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pâine din făină integrală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cartofi, orez",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Legume, fructe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ciocolată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Patiserie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Cu variante de răspuns Micronutrienții cu rol important în creșterea și dezvoltarea adolescentului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iod",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Proteine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fier",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Cu variante de răspuns Selectați parametrul care stă la baza evaluării creșterii în greutate pe parcursul sarcinii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Indicele de masă corporală (IMC)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Necesitățile fiziologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Necesitățile fiziopatologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Starea de sănătate a mamei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Activitatea fizică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Fără variante de răspuns Începând cu vârsta de 10 luni (nu mai devreme) se pot administra copilului următoarele alimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Carnea de vită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Peștele",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q37_option2.png"
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

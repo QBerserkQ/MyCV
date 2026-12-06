@@ -1,0 +1,1157 @@
+[
+  {
+    "id": 1,
+    "question": "Cu variante de răspuns Selectați situațiile când se recomandă suplinirea dietei în perioada de sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În cazul sarcinii cu mai mulți fetuși",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sarcină la femeie cu IMC = 23 kg/m²",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Subponderabilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Urmarea unei terapii medicamentoase ce necesită detoxifiere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fumatul și consumul abuziv de alcool",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Cu variante de răspuns Care este valoarea necesarului de acid folic în sarcină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 200 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 500 UI",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 100 mcg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 400 mcg",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 5 mg",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Cu variante de răspuns Selectați vitamina cu acțiune hemostatică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina E",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina K",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cu variante de răspuns Indicați, care vitamină este numită ”vitamina fertilității”:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina E",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina K",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Cu variante de răspuns Suplinirea alimentației femeii însărcinate, care urmează regim alimentar vegan, este obligatorie cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina B₁₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fier",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Cu variante de răspuns Specificați, care sunt nutrienții ce pot exercita efecte toxice asupra fătului și femeii gravide la depășirea DZR:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Biotina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tiamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina K",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina D",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Cu variante de răspuns Indicați proprietățile vitaminei D, care justifică recomandarea ei pentru suplinirea alimentației:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Osteogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Imunomodulator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Scade sensibilitatea celulelor la insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Participă la absorbția calciului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Apărarea organismului față de infecții",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Cu variante de răspuns Ciancobalamina are următoare caracteristici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Suplinirea alimentației reduce riscul de demență la vârstnici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sursele alimentare sunt de origine animală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se găseşte în produsele de origine vegetală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Simptomele de deficiență pot fi mascate prin megadoze de acid folic suplimentar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Tulburările neurologice asociate deficitului pot fi ireversibile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Cu variante de răspuns Indicați reacțiile adverse posibile în urma consumului suplimentelor alimentare cu conținut de fier:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Insomnie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Constipație",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lipsa poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Icter",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Senzație de greață",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Cu variante de răspuns Deficiențe nutriționale la copii se instalează din următoarele motive:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dietă alimentară săracă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dietă vegană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Evitarea administrării suplimentelor alimentare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lipsa poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Consumul alimentelor fortificate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Cu variante de răspuns Motivele deficitului nutrițional la persoanele vârstnice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Maladii cronice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Consumul alimentelor bogate în fibre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Scăderea percepției gustative și olfactive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Deteriorarea danturii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Scăderea metabolismului bazal",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Cu variante de răspuns Cauzele dietei alimentare sărace la vârstnici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hiperaciditate gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Demență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Medicamente care afectează apetitul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dificultăți la cumpărarea sau prepararea alimentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Consumul carbohidraților nerafinați",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Cu variante de răspuns Indicați situațiile necesității suplinirii dietei în perioada de sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sarcină în adolescent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Urmarea regimului alimentar vegan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Risc crescut de avort",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Istoric familial cu malformații cauzate de deficit de nutrient",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. ...",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Cu variante de răspuns Suplimentele recomandate pentru susținerea funcției cartilajelor pot conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Silimarina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Daidzeina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucozamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Condroitina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Cu variante de răspuns Nutraceuticele cu licopen sunt recomandate în următoarele cazuri:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Profilaxia hipertensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Micșorarea nivelului de colesterol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Prevenirea cancerului de prostată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Profilaxia osteoporozei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tratamentul litiazei renale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Cu variante de răspuns Suplimentarea alimentației în gestionarea alergiilor presupune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Creșterea titrului de anticorpi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Eliminarea radicalelor liberi generați de răspunsul inflamator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Îmbunătățirea funcției sistemului imunitar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Administrarea antioxidanților",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea aportului de vitaminele C, D și E",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Cu variante de răspuns Suplimentarea alimentației în gestionarea alergiilor presupune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Creșterea titrului de anticorpi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Eliminarea radicalelor liberi generați de răspunsul inflamator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Îmbunătățirea funcției sistemului imunitar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Administrarea antioxidanților",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Administrarea de acid folic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Cu variante de răspuns Suplimentele alimentare cu acțiune hepatoprotectoare pot conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Luteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Silimarina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Zinc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina E",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Zeaxantina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Cu variante de răspuns Indicați categoriile de suplimente alimentare, recomandate în prevenirea și tratamentul maladiilor cardiovascu- lare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fibre alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acizi grași saturați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fitosteroli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acizi grași polinesaturați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Magneziu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Cu variante de răspuns Acizii grași mononesaturați au în structura lor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. O legătură dublă în configurația trans",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. O legătură dublă în configurația cis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. O legătură dublă în configurația cis și una trans",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Poate avea mai multe legături duble",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. O legătură dublă în configurația eritro",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cu variante de răspuns Suplimentele alimentare cu conținut de fitosteroli au următoarele caracteristici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Efect antibacterian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Capacitatea de a reduce nivelul de colesterol sanguin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Este recomandat persoanelor cu maladii cardiovasculare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Efect hipocolesterolemiant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Nu se recomandă sportivilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cu variante de răspuns Selectați suplimentele alimentare (SA) a căror consum poate avea influiențe negative asupra sănătății adoles- centului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. SA pentru susținerea microflorei intestinale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. SA pentru restabilirea echilibrului hidro-electrolitic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. SA pentru pierderea în greutate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. SA pentru creșterea nivelului de energie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. SA pentru creșterea masei musculare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Cu variante de răspuns Selectați constituentul din supliemente alimentare, capabil să participe la sincronizarea ritmurilor circadiene și de somn:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucozamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Melatonina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Silimarina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Inulina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Cu variante de răspuns Selectați grupul de substanțe cu rol important în prevenirea maladiei canceroase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antacidele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sensibilizante la insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Antioxidanții",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aditivii alimentari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Doar vitaminele liposolubile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Cu variante de răspuns Selectați grupul de substanțe cu rol important în prevenirea maladiei canceroase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antacidele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ftalați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Antioxidanți",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aditivi alimentari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminoacizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Cu variante de răspuns Obiectivele suplinirii nutriționale în cancer sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reducerea efectelor secundare după tratament",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Corectarea deficitelor nutriționale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Creșterea performanței fizice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Administrarea dozelor mari de antioxidanți",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea masei slabe a organismului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Cu variante de răspuns Selectați forma de glucozamină cu biodisponibilitate optimală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfat de glucozamină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de glucozamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de glucozamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetat de glucozamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fosfat de glucozamină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Cu variante de răspuns Recomandările nutriționale pentru persoanele diabetice includ:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Luarea meselor principale la interval de 4-6 ore",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Monitorizarea zilnică a glicemiei și tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Suplinirea alimentației cu vitamina D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Evitarae suplinirii alimentației cu fibre",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Suplinirea alimentației cu vitaminele grupei B",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Cu variante de răspuns Categoriile de suplimente alimentare (SA) recomandate persoanelor diabetice țintesc producerea efectelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scăderea glicemiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mărirea nivelului de LDL colesterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Scăderea tensiunii arteriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Creșterea sensibilității la insulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Prevenirea complicațiilor diabetice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Cu variante de răspuns Selectați compușii, care pot proteja organismul împotriva complicațiilor infecțiilor respiratorii virale acute:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Zinc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Genisteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. DHA și EPA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucozamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Cu variante de răspuns Deficitul de fibre alimentare predispune la declanșarea următoarelor afecțiuni:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Diabet zaharat tip I",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ateroscleroză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Constipație",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cancer de colon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Boală celiacă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Cu variante de răspuns Specificați efectele suplimentelor alimentare cu conținut de izoflavone:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hiperglicemiant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Estrogenic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antibacterian",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reduce riscul de osteoporoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. În doze mari blochează efectele estrogenilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Fără variante de răspuns Luteina și zeexantina sunt substanțe nutraceutice cu rol protector în afecțiuni:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oculare/Neurodegenerative (Alzheimer)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  }
+]

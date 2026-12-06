@@ -1,0 +1,3362 @@
+[
+  {
+    "id": 1,
+    "question": "Numiți proprietățile balanțelor necesare pentru asigurarea unei dozări exacte:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Stabilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Invariabilitatea indicaţiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sensibilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Exactitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Devierea de la masă la incărcătură maximă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Numiți criteriile de clasificare a pulberilor farmaceutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Modul de administrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Compoziţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Caracterul de dozare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gradul de fineţe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Mărimea particulelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Numiți proprietățile care sunt caracteristice pentru pulberi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dimensiunea particulelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Forma şi suprafaţa specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbţia superficială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Solubilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Viscozitate plastică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Indicați avantajele pulberilor în comparaţie cu formele lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Compuse la preparare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Comode la transportare şi păstrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sunt stabile în procesul de păstrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se absorb mai rapid ca formele lichide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Comode la administrare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați dezavantajele pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acţionează mai lent în comparație cu formele lichide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sunt stabile la păstrare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorb umiditatea din atmosferă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Poate să irite mucoasa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Pulberile mirositoare sunt neplăcute la administrare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Numiți ce etape include controlul calităţii pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Chimic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Plasticitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Organoleptic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. În scris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fizic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Numiți cerințele de păstrare a pulberilor conform FR X:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În locuri uscate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. În locuri răcoroase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În locuri ferite de lumină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dacă este nevoie în locuri răcoroase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Dacă este nevoie în locuri ferite de lumină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați criteriile controlului organoleptic al pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Omogenitatea culorii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mirosul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gustul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Controlul chimic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Variaţiile de la masă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați ce substanțe se folosesc pentru păstrarea pulverulenţei şi mărirea stabilităţii pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Talc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amidon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aerosil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Zahăr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați când va crește efectul terapeutic al pulberilor compuse:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu micşorarea mărimii particulelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu triturarea și amestecarea minuțioasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu mărirea suprafeţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu micşorarea energiei superficiale libere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu mărirea energiei superficiale libere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Numiți etapele de preparare a pulberilor conform monografiei generale a FR X:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pulverizarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cernerea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amestecarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dozarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Comprimarea directă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Enumărați etapele obligatorii al procesului tehnologic de preparare a pulberilor compuse în farmacie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pulverizarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cernerea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Amestecarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dozarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ambalarea şi livrarea",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Enumărați etapele ,,la necesitate,, al procesului tehnologic de preparare a pulberilor compuse în farmacie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pulverizarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cernerea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amestecarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dozarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sterilizarea",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Marcați cerinţele FR X față de pulberi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pulverulență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Omogenitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Variaţiile de la masa admisă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Corespunderea culorii, mirosului și gustului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Higroscopicitate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Numiți care pulberi se prepară în condiţii aseptice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Care se aplică pe plăgile deschise",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pentru administrarea internă la adulţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Care se aplică pe mucoasa intactă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Pentru aspirare în nas",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Pentru nou-născuţi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați substanța auxiliară folosită la prepararea pudrelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfadimezina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzilpenicilina sodică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Talc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Streptocida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Numiți preparatele folosite în medicina clasică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oficinale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alopate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Industriale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Homeopate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Magistrale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Numiți clasificarea formelor medicamentoase după starea de agregare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Moi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lichide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gazoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Plastice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Numiți care sunt forme medicamentoase solide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Speciile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pulberile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Linimentele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bugiurile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Pilulele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți cerințele înaintate față de formele medicamentoase conform FR X:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Biodisponibilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Exactitatea dozării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Stabilitate în procesul de păstrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Stabile la temperatură ambiantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Transportabilitate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Farmacistul a preparat pulberi. Numiți pentru ce substanță se va folosi triturație: Rp.: Atropini sulfatis 0,0005 Papaverini hydrochloridi 0,1 Phenobarbitali 0,02 Glucosi 0,3 M. f. pulv. D.t.d. N. 10 S. Intern. Câte o pulbere de 2 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenobarbital",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de atropină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nu se folosește triturație",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Farmacistul a preparat o formă medicamentoasă solidă după reţetă. Indicați ce cantitate de trituraţie platifilină hidrotartrat (1:10) este necesar de cântărit: Rp.: Platyphyllini hydrotartratis 0,003 Sacchari 0,25 M. f. pulvis D.t.d. N. 10 S. Câte o pulbere de 3 ori în zi.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 0,03",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 0,3",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 3,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 2,53",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,28",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Propuneți varianta optimă de preparare a pulberii conform prescripției: Rp.: Magnesii oxydi Bismuthi subnitratis aa 0,2 M. f. pulvis D.t.d. N. 10 S. Intern. Câte o pulbere de 3 ori în zi, înainte de masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se triturează subnitratul de bismut în mojar, apoi se adaugă oxid de magneziu, totul se amestecă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidul de magneziu se adaugă între două straturi de bismut subnitrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu o parte de magneziu oxid se astupă porii mojarului, apoi se adaugă subnitrat de bismut, iar în ultimul rând oxid de magneziu în porţiuni, totul se amestecă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se mărunţeşte subnitratul de bismut în primul rând cu alcool etilic, apoi se adaugă oxidul de magneziu, totul se amestecă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se astupă porii mojarului cu oxid de magneziu, se adaugă subnitrat de bismut, totul se amestecă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pentoxil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Streptocida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bendazol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Iod",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenilsalicilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromura de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cloramfenicol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Timolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Timolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloramfenicolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxidul de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Enumărați substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Bromura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfatul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Numiți substanţele greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acidul boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenilsalicilatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de papaverină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Numiți substanţele greu triturabile indicate în pulberi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidratul de papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Numiți termenul de valabilitate a pulberilor compuse cu conţinut de substanţe greu triturabile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 5 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 30 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 20 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 10 zile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 25 zile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Numiți substanţa colorantă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Riboflavina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pentoxil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxid de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Numiți substanţa medicamentoasă colorantă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Albastru de metilen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxidul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carbonatul de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Numiți substanţele colorante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactat de etacridină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Eufilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iod",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Streptocida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Numiți substanţele colorante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Riboflavina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Verdele de briliant",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Enumărați substanţele colorante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactat de etacridină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulf",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dermatol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Albastru de metilen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Numiți substanţele colorante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Colargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Xeroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Extract de mătrăgună",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iod",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Furacilina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Numiți substanţele colorante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Amidonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidul nicotinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Extract de mătrăgună",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Riboflavina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Furacilina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Enumărați substanţele colorate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactatul de etacridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Timolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulful precipitat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfatul de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Riboflavina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Enumărați substanţele colorate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulf",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Dermatol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Extract de mătrăgună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Albastru de metilen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Numiți substanţele colorate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulful",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganat de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Verdele de briliant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Avem prescripţie cu următoarea componenţă: Rp.: Riboflavini 0,005 Natrii salicylatis 0,2 M. f. pulvis D.t.d. N. 10 S. Câte o pulbere de 2 ori în zi după masă Numiți varianta optimală de preparare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În mojar se cântăreşte riboflavina, apoi salicilatul de sodiu, amestecăm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se mărunţeşte la mojar salicilatul de sodiu, apoi se adaugă riboflavina, amestecăm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Riboflavina se adaugă între 2 straturi de salicilat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se triturează riboflavina cu alcool etilic, apoi se adaugă salicilatul de sodiu, totul se amestecă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se astupă porii mojarului cu salicilat de sodiu, o parte se trece pe o capsulă de hârtie, se adaugă riboflavina, se amestecă, apoi se adaugă restul salicilatului de sodiu, se amestecă până la omogenitate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Numiți ce cantitate de substanţă toxică trebuie să elibereze farmacistul, în caz dacă doza este depășită:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Jumătate din cantitatea de substanţă prescrisă în reţetă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Doza terapeutică pentru vârsta dată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Jumătate din doza unică maximă indicată în FR X",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Doza unică maximă indicată în FR X",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Jumătate din doza maximă pentru 24 ore indicată FR X",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Numiți pulberile cu substanțe medicamentoase ce se ambalează în capsule cerate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mirositoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Volatile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Higroscopice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Greu triturabile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu gust neplăcut",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Numiți pulberile cu substanțe medicamentoase ce se ambalează în capsule cerate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Teofelina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extract de mătrăgună",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Numiți pulberile cu substanțe medicamentoase ce se ambalează în capsule cerate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Zahăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Tiamin bromid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extract de mătrăgună",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Numiți pulberile cu substanțe medicamentoase ce se ambalează în capsule cerate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iod",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tiamin bromid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extract de mătrăgună",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Numiți pulberile cu substanță medicamentoasă ce nu se ambalează în capsule cerate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Teofilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bendazol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extract de mătrăgună",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Numiți pulberile cu substanțe medicamentoase ce se ambalează în capsule simple:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Furacilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Extract de mătrăgună",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Zahăr",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Numiți pulberile cu ce substanțe medicamentoase se ambalează în capsule pergamenate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Substanţe greu triturabile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Substanţe volatile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Substanţe mirositoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Substanţe higroscopice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Substanţe colorate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Enumărați ce substanțe medicamentoase în componența pulberilor necesită ambalare obligatorie în capsule per- gamenate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eufilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Timolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Enumărați ce substanțe medicamentoase în componența pulberilor necesită ambalare obligatorie în capsule per- gamenate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Zahăr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Numiți ce capsule se vor folosi pentru eliberarea pulberilor cu conţinut de mentol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Gelatinoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pergamenate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Parafinate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cerate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Simple",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Numiţi substanţele medicamentoase volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Xeroformul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Timolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromura de tiamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hexametilentetramina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Numiţi substanţele mirositoare-volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Xeroformul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Timolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromura de tiamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hexametilentetramina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Numiți substanţa care nu este mirositoare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de procaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Numiți substanţa care nu este mirositoare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tiamin bromid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Furacilina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Indicați ce capsule se folosesc pentru ambalarea pulberilor cu substanțe mirositoare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Simple",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pergamenate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Celofană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cerate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Parafinate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Numiți pentru triturarea cărei substanţe se foloseşte lichid auxiliar:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxid de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Indicați pentru triturarea cărei substanţe se foloseşte lichid auxiliar:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Subnitrat de bismut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bendazol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxid de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Numiți substanțele ce posedă proprietăţi volatile, care se vor lua în consideraţie la asigurarea preparării și păst- rării pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxidul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Talcul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidul benzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Numiți substanțele, proprietăţile volatile ale cărora se iau în consideraţie atât la prepararea cât și la păstrarea pulberilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de papaverină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Barbitalul de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Indicați în ce cantitate și reeșind din ce factori se adaugă alcool etilic la triturarea mentolului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solubilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Câteva picături",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Compatibilitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. După regula Dereaghin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. În cantitate egală cu substanța",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Numiţi la ce grupă de substanţe se referă camfora:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mirositoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Toxice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Volatile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Greu triturabile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Colorante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 66,
+    "question": "Indicați cum se va prepara prescripția: Rp : Camphorae 0,1 Sacchari 0,25 M. f. p. D.t.d. N. 10 S. Intern, câte o pulbere de 2 ori în zi după mese.",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se triturează la mojar camfora în primul rând, apoi se adaugă zahărul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se triturează camfora în prezenţa alcoolului etilic de 50%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se triturează în primul rând camfora în prezenţa alcoolului etilic 95%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se triturează camfora în prezenţa eterului medicinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se triturează camfora în prezenţa glicerolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 67,
+    "question": "Numiţi ce capsule pot fi folosite la ambalarea acestei forme medicamentoase: Rp : Camphorae 0,1 Sacchari 0,25 M. f. p. D.t.d. N. 10 S. Intern, câte o pulbere de 2 ori în zi după mese.",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Simple",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cerate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Pergamenate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Parafinate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. De celofană",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 68,
+    "question": "Indicați câte picături de alcool de 95% se vor adăuga la triturarea camforei: Rp : Camphorae 0,1 Sacchari 0,25 M. f. p. D.t.d. N. 10 S. Intern, câte o pulbere de 2 ori în zi după mese.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. I",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. V",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. XX",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. X",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. XV",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 69,
+    "question": "Indicați la dispersare ce substanță nu necesită pulverizare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Timolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Сamfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidul de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicalatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 70,
+    "question": "Indicați la dispersare ce substanță nu necesită pulverizare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Timolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenilsalicalatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfatul de atropină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 71,
+    "question": "Indicați ce substanţă auxiliară se folosește la prepararea trituraţiilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Amestec zahăr-amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Zaharoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fructoza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Indicați ce cantitate de alcool etilic se adaugă pentru triturarea 1,0 g de substanță:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 10 picături",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 5 picături",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 20 picături",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 15 picături",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1 picătură",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Numiți la prepararea pulberilor, ce lichide auxiliare se folosesc la triturarea substanţelor greu triturabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glicerolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcoolul etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Eterul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de vaselină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 74,
+    "question": "Indicați cu ce etichetă se marchează flacoanele cu substanţe medicamentoase anodine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Inscripţie neagră pe fond alb",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Inscripţie albă pe fond negru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Inscripţie roşie pe fond alb",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Inscripţie albă pe fond roşu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Inscripţie verde pe fond alb",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 75,
+    "question": "Indicați cu ce etichetă se marchează flacoanele cu substanţe puternic active:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Inscripţie neagră pe fond alb",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Inscripţie albă pe fond negru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Inscripţie roşie pe fond alb",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Inscripţie albă pe fond roşu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Inscripţie verde pe fond alb",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 76,
+    "question": "Indicați substanţele medicamentoase puternic active:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de procaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Extractul de mătrăgună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 77,
+    "question": "Indicați substanţele medicamentoase puternic active:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Extractul de mătrăgună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Streptocida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloramfenicolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Analgina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 28,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 78,
+    "question": "Enumărați substanţele puternic active prescrise în pulberi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Barbitalul de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cloramfenicol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul nicotinic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de papaverină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 28,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 79,
+    "question": "Indicați cu ce mențiuni se eliberează pulberile cu conţinut de stupefiante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. “A se păstra la loc uscat”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. “A se păstra la loc ferit de copii”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. “A se comporta cu precauţie”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. “A se păstra la loc răcoros”",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. “A se păstra la loc ferit de lumină”",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 28,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 80,
+    "question": "Indicați cu ce mențiuni se eliberează pulberile cu conţinut de substanțe toxice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. “A se păstra la loc uscat”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. “A se păstra la loc ferit de copii”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. “A se comporta cu precauţie”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. “A se păstra la loc răcoros”",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. “A se păstra la lumină”",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 29,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 81,
+    "question": "Numiți timpul în care nu se stratifică trituraţia cu substanțe toxice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 30 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 35 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 20 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 25 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 15 zile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 29,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 82,
+    "question": "Numiți timpul în care nu se stratifică trituraţia cu atropin sulfat (1:100):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 25 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 15 zile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 2 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 10 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 30 zile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 29,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 83,
+    "question": "Indicați măsurile ce se folosesc pentru evitarea stratificării trituraţiilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ca diluant se utilizează glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Periodic se amestecă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se amestecă cu colorant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ca diluant se utilizează lactoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se prepară în cantităţi mici, corespunzător consumului în farmacie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 30,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 84,
+    "question": "Indicați în ce raport se prepară triturațiile conform FR X:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 1:1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:10",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:1000",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 50:100",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:100",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 30,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 85,
+    "question": "Indicați în ce raport se prepară triturațiile conform FR X:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 1:1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:100",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:10",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 30,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 86,
+    "question": "Enumăraţi substanţele cu acţiune stupefiantă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Codeina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fosfatul de codeină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de morfină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Promedol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 31,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 87,
+    "question": "Enumăraţi substanţele puternic active cu acţiune stupefiantă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eufelina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Barbital de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloramfenicol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Codeina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de efedrină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 31,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 88,
+    "question": "Enumăraţi substanţele din lista ,,Separandum”:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dermatolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Extract de mătrăgună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de procaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cloramfenicol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 31,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 89,
+    "question": "Indicați termenul de valabilitate a pulberilor compuse cu extracte:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 15 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 10 zile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 5 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 3 zile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 48 ore",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 32,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 90,
+    "question": "Indicați cum se vor păstra pulberile compuse cu extracte:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. La loc uscat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. La loc ferit de lumină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. La loc răcoros",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. La loc ferit de copii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. La rece",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 32,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 91,
+    "question": "Numiți în caz de lipsa indicațiilor medicului, ce extract de mătrăgună se presupune de utilizat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Dens",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluție de extract dens",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fluid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uscat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentrat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 32,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 92,
+    "question": "Indicați folosirea cărui extract de mătrăgună va duce la creșterea masei pulberii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Uscat (1:2)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dens",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluția extractului dens (1:2)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fluid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentrat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 33,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 93,
+    "question": "Indicați cu ce lichid se amestecă extractul de mătrăgună când se încorporează în pulberi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcool etilic 1:2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicerina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amestec alcool : apa : glicerol (1:6:3)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ulei de floarea soarelui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 33,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 94,
+    "question": "Indicați ce cantitate de extract de mătrăgună uscat (1:2) trebuie de luat reieşind din următoarea prescripţie: Rp.: Extracti Belladonnae 0,01 Papaverini hydrochloridi 0,02 Sacchari 0,2 M. f. pulvis D.t.d. N. 10 S. Intern, câte o pulbere de 3 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 0,10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 0,20",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 0,50",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,46",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,15",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 33,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 95,
+    "question": "Ce cantitate de extract de mătrăgună uscat (1:2) trebuie de luat reieşind din următoarea prescripţie: Rp.: Extracti Belladonnae 0,01 Papaverini hydrochloridi 0,02 Sacchari 0,2 M. f. pulvis D.t.d. N. 10 S. Intern, câte o pulbere de 3 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 0,2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 0,1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 0,44",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,15",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,01",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 34,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 96,
+    "question": "Numiți doza zilnică și nictemerală a amidopirinei în următoarea prescripție: Rp: Metoclopramidi 0,1 Amidopyrini 0,3 M. f. pulvis D.t.d. N. 10 S. Intern, câte o pulbere de 2 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 0,3 : 0,6",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 0,03 : 0,6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 0,3 : 0,9",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,03 : 0,06",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,3 : 0,3",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 34,
+    "warnings": [],
+    "question_images": []
+  }
+]

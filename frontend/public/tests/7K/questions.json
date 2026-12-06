@@ -1,0 +1,985 @@
+[
+  {
+    "id": 1,
+    "question": "Cu variante de răspuns Medicamentul administrat pe cale orală parcurge următoarele etape farmacocinetice în organism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dezintegrarea formei farmaceutice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dizolvarea medicamentului în mediul gastric sau intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbția din TGI",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Distribuirea și eliminarea din organism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea de compuși complecși",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Cu variante de răspuns Medicamentul administrat pe cale orală parcurge următoarele etape farmacocinetice în organism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dezintegrarea formei farmaceutice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dizolvarea medicamentului în mediul gastric sau intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbția din TGI",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Distribuirea și eliminarea din organism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Evaporarea din soluții",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Cu variante de răspuns Acizii grași omega-3 cresc riscul de hemoragie la interacțiunea cu medicamente din grupul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Expectorante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Beta-blocante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tetracicline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Anticoagulante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hipocolesterolemiante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cu variante de răspuns Absorbția fierului poate fi redusă în cazul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidității gastrice mărite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Asocierii cu acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Limitării consumului produselor lactate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Administrării antacidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Administrării sărurilor fieroase",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Cu variante de răspuns Hepatotoxicitatea paracetamolului poate fi crescută prin asocierea lui cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Produse lactate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Niacina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetilcisteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Cu variante de răspuns Indicați grupul de substanțe din grapefrut, responsabile de inactivarea enzimei CYP 3A4:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carotenoizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Furanocumarine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Saponozide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uleiuri volatile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fitoestrogeni",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Cu variante de răspuns Inductori enzimatici ai CYP 3A4 întâlniți în suplimente alimentare pe bază de plante sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glycyrrhiza glabra (lemn dulce)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Allium sativum (usturoi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Anethum graveolens",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Echinacea sp.",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Chamomilla off.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Cu variante de răspuns Asocierea terapiei medicamentoase cu alimentul dat este strict contraindicată, datorită creșterii toxicității medi- camentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Varză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sucul de grepfruit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Apă carbogazoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Suc de mere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Pește gras (somon)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Cu variante de răspuns Specificați interacțiunile posibile între sursele bogate de potasiu și următoarele medicamente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu inhibitorii enzimei de conversie a angiotenzinei II (enalapril, lizinopril)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu anticoagulante (warfarina)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu fluorochinolone (ciprofloxacina)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu antagoniști ai receptorilor de angiotenzină II (losartan etc.)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu diuretice economisitoare de potasiu (spironolactona)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Cu variante de răspuns Eficiența terapiei cu fluorochinolone, tetracicline va fi redusă în cazul asocierii lor cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Suplimente cu fier",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Produse lactate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antacide cu magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suplimente cu calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Izoflavone",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Cu variante de răspuns Specificați alimentele ce pot influiența absorbția nutrienților din suplimente alimentare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Apa potabilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Laptele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cafeaua",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Broccoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antacidele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Cu variante de răspuns Selectați alimentele, ce pot reduce asimilarea fierului din suplimente alimentare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sucul de citrice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cafea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lapte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antacide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ceai",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Cu variante de răspuns Indicați plantele din componența suplimentelor alimentare ce prezintă risc de interacțiuni medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Usturoi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ginkgo biloba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sunătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mușețel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. In",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Cu variante de răspuns Riscul potențialelor interacțiuni nutrient-medicament crește în caz de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Informarea pacienților despre modul de administrare a medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Asociere a medicamentelor și suplimentelor alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Atenționarea pacientului despre timpul de administrare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Informarea despre băuturile/alimentele de evitat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Detectarea semnelor de interacțiuni aliment-medicament",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Cu variante de răspuns Indicați efectul, care poate apărea la administarea concomitentă a suplimentelor alimentare pe bază de fibre cu preparate medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Absorbția mărită a medicamentului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Crește riscul de supradozare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Scăderea metabolizării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Scăderea absorbției medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Nu influiențează eficacitatea terapeutică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Cu variante de răspuns Specificați consecința interacțiunii warfarinei cu sursele concentrate de vitamina K:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Creșterea riscului de hemoragie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Scăderea acțiunii anticoagulante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nefrotoxicitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Creșterea concentrației de medicament",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scăderea absorbției medicamentului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Cu variante de răspuns Selectați medicamentele care prezintă grupări funcționale capabile să interacționeze cu calciu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tetraciclina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ciprofloxacina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alendronat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Levotiroxina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Orlistat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Cu variante de răspuns Specificați mecanismul de interacțiune între suplimentele alimentare cu calciu și medicamentele din grupul flu- orochinolonelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Reacție de neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacție de formare a compușilor complecși insolubili",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reacție de precipitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reacție de condensare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacție asupra enzimelor de metabolizare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Cu variante de răspuns La baza interacțiunilor aliment-medicament stau procesele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reacții chimice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacții fizice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Modificări fiziologice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Terapie eficientă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Depășirea dozei terapeutice de medicament",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Cu variante de răspuns Selectați fenomenul fizic, posibil la interacțiunea aliment-medicament:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Reacție de neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea ratei de eliminare a medicamentului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Scăderea timpului de înjumătățire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reacție de precipitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Procesul de adsorbție a medicamentului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cu variante de răspuns Selectați răspunsul fiziologic al organismului la interacțiunea aliment-medicament:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Reacție de precipitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacție de neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Creșterea secreției gastrice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Schimbarea stării de agregare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacție de complexare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cu variante de răspuns Selectați medicamentele, administrarea cărora în mod cronic poate duce la scăderea nivelului de calciu în orga- nism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Corticosteroizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Carbonatul de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid folic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Diuretice de ansă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Orlistat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Cu variante de răspuns Pacienții cu risc de insuficiență renală trebuie să evite:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Suplimente alimentare cu antioxidanți",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Suplimente alimentare cu potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Dieta hipoproteică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Suplimente de multivitamine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Înlocuitorii de sare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Cu variante de răspuns Marcați semnele intoxicării cu vitamina A:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Greață",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amețeli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vedere încețoșată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. ”Orbul găinii”",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Coordonare slabă a mușchilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Cu variante de răspuns Indicați o consecință frecventă a asocierii AINS cu băuturile alcoolice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Creșterea riscului de hemoragie gastrointestinală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea pH-ului sucului gastric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Creșterea ratei de metabolizare a medicamentului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Micșorarea acidității gastrice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mărirea timpului de înjumătățire a medicamentului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Cu variante de răspuns Specificați regimul de administrare recomandat pentru probiotice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Înainte de masă cu 30 minute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Imediat după masă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În timpul mesei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Indiferent de aportul alimentar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu 30 de minute înainte de somn",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Cu variante de răspuns Pentru evitarea interacțiunii medicamentelor cu fibrele alimentare se recomandă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Administrarea medicamentelor cu 1 oră înainte de consumul fibrelor alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Administrarea medicamentelor cu 2 ore după consumul fibrelor alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Consumul fibrelor alimentare din surse naturale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sistarea la consumul fibrelor alimentare pentru o zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. ...",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Fără variante de răspuns Unul din factori, care poate scădea riscul de interacțiune dintre alimente și medicamente, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Respectarea intervalelor de timp recomandate între administrarea medicamentului și consumul de alimente (înainte/după mese, conform indicațiilor medicului)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q28_option2.png"
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

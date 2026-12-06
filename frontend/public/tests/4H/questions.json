@@ -1,0 +1,1684 @@
+[
+  {
+    "id": 1,
+    "question": "Monoterpenoidele biciclice au formula generală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "C ₆H₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₈H₁₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₀H₁₆",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₂H₁₈",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₆H₂₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Hidrocarburile monoterpenoidelor biciclice constau din compuși de tipul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Limonenei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carenei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pinenei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sabinenei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Camfenei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Selectați produse vegetale care conţin monoterpenoide biciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fructe de ienupăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rădăcini de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Muguri de plop",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de fenicul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flori de vetrice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați produse vegetale care conţin monoterpenoide biciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rosmarini folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Juniperi fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanaceti flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melissae herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypti folium",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați produse vegetale care conţin monoterpenoide biciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hyssopi herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Valerianae radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eucalypti folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tanaceti flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Juniperi fructus",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați monoterpenoide biciclice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Valerianae radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosmarini folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanaceti flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosae flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calami rhizoma et radix",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Selectaţi varianta corectă pentru ienupăr:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Yuniperi folium, Yuniperus vulgaris, Cupressaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Juniperi fructus, Juniperus communis, Cupressaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Iuniperi semen, Iuniperus communis, Pinaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Yuniperi fructus, Yuniperus officinalis, Iridaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Juniperi cormus lateralis, Juniperus officinalis, Pinaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Selectați componenții principali ai uleiului volatil de ienupăr:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pinen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apigenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camfen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Crizinol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sabinen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Produsul de ienupăr sub formă de decoct se întrebuințează ca:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Emenagog",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sudorific",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxativ",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Preparatele ienupărului sunt contraindicate în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nefrită acută și cronică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anorexie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Abscese pulmonare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Boala vitiligo",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nefroză",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Selectaţi varianta corectă pentru vetrice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tanacethi flos, Tanacethum officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tanacethi fructus, Tanacethum vulgare, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thanaceti herba, Thanacetum vulgaris, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tanaceti flos, Tanacetum vulgare, Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanacetum radix, Tanacetum vulgare, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Preparatele din vetrice se întrebuințează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ca vermifug",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca coleretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În tratarea psoriazului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ca emenagog",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cа expectorant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Uleiul volatil de vetrice este format în mare parte din:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tuionă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tanacetonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectaţi varianta corectă pentru odolean:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Valerianae herba, Valeriana vulgaris, Valerianaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Valleriana radix, Valleriana odorata, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Valeriannae folium, Valerianna officinalis, Valeriannaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Valerianae rhizoma et radix, Valeriana vulgaris, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Valerianae radix, Valeriana officinalis, Valerianaceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați componenţii ce conferă miros specific produsului vegetal de odolean:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Izovalerianatul de bornil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antraceni derivați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul izovalerianic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flavonoide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Uleiul volatil în rădăcina de odolean se localizează în:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Epidermă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fascicule colaterale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipodermă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cambiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Endodermă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectaţi varianta corectă pentru isop:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Hyssopi herba, Hyssopus officinalis, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hysopi fructus, Hysopus officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hissopi herba, Hissopus vulgaris, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hisopy radix, Hisopus communis, Hypericaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hyssopi folium, Hyssopus officinalis, Hypericaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Produsul vegetal de isop are acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Expectorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiscorbutică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilatatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiseptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasoconstrictoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Selectați surse naturale de camfor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Amygdalus communis, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cinnamomum camphora, Lauraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Abies sibirica, Pinaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pinus silvestris, Pinaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Schizandra chinensis, Schizandraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Selectaţi produsul vegetal sursă de camfor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carvi semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cinnamomi camphorae cortex",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Valerianae radix",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hyssopi herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosmarini folium",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Sesquiterpenoidele au formula generală:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "C ₆H₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₅H₂₄",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₀H₁₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₂H₁₈",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C ₁₆H₂₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Selectați sesquiterpenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acoran",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Damaran",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bisabolenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Matricină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați produse vegetale care conţin sesquiterpenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Părţi aeriene de coada şoricelului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flori de muşeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de coriandru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rizomi și rădăcini de iarbă-mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalipt",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați produse vegetale care conţin sesquiterpenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Betulae gemma",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calami rhizoma",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coriandri fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inulae rhizoma et radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tanaceti flos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Selectaţi varianta corectă pentru obligeană:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acorhi radix, Acorhus calamus, Araliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Callami rhizoma et radix, Callamus officinalis, Araceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calami rhizoma, Acorus calamus, Araceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calami rhizoma, Acorus calamus, Araliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acori folium, Acorus officinalis, Aliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați componenții principali ai uleiului volatil de obligeană:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Azaronă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apigenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aloină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acoronă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Pulberea din PV de obligeană întră în compoziția preparatelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vicalin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Validol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Silibor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ascovit",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vicair",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectaţi varianta corectă pentru mesteacăn:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Betullae gema, Betulla verucosa, Betullaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Betula flos, Betula verrucosa, Salicaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bethulae gemma, Bethula verrucosa, Bethulaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Betulae gemma, Betula verrucosa, Betulaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bethulae folium, Bethula verrucosa, Salicaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați componenții principali ai uleiului volatil din mugurii de mesteacăn:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Betulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Baicalinol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Borneol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Betulinol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Betadin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectați specii medicinale în compoziția cărora întră mugurii și frunzele de mesteacăn:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diuretice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Colagoge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoroidale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitaminice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Selectaţi varianta corectă pentru iarbă-mare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inulae rhizoma, Inula elenium, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inula folium, Inula helenium, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inulae flos, Inula officinalis, Iridaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inulae rhizoma et radix, Inula officinalis, Iridaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Inulae rhizoma et radix, Inula helenium, Asteraceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Indicați sesquiterpenoidele din iarbă-mare care formează helenina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Amirina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izoalantolactona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alantolactona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Helicrizina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dihidroizoalantolactona",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "PV de iarbă-mare posedă proprietăți:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Expectorante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiseptice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiinflamatoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Selectaţi varianta corectă pentru mușețel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Chamomillae folium, Matricaria recutita, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Chamomillae flos, Matricaria recutita, Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chamomillae flos, Matricaria recutita, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Chamomillae flos, Recutita camomilla, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Chamomillae flos, Recutita camomilla, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați componenții principali ai uleiului volatil de mușețel:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Matricina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chinazolina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Matricarina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Teobromina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulena",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Indicați preparate în compoziția cărora întră PV de mușețel:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Kamillosan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Romazulan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Corglicon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rotocan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucaltin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Produsul vegetal de mușețel posedă proprietăți:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cicatrizante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antialergice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Spasmolitice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Revulsive",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Indicați denumirea formulei de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Izovalerianat de bornil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid galic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid crizantemic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Salipurpozidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": [
+      "images/q38_prompt_1.png"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Uleiul volatil de mușețel are culoare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Verde-închis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Galbenă-deschis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Incoloră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Albastru-deschis",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectați elementele microscopice caracteristice pentru florile de mușețel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Peri tectori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Canale eterouleioase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glande eterouleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pungi eterouleioase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Selectaţi varianta corectă pentru coada șoricelului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Millefolii herba, Achillea milefoliium, Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Millefolii flos, Achillea milefoliium, Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Achilleae herba, Achillea milefoliium, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Achilleae flos, Achillea milefoliium, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Achilleae millefolii herba, Achillea milefoliium, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Selectați componenții de bază a uleiului volatil din coada șoricelului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carenele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Proazulenele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Benzaldehidele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Timolii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alantolactonele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Gustul amar al produsului de coada șoricelului este conferit de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Achilină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Galotanin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eritrocentaurină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "PV de coada șoricelului posedă proprietăți:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stomahice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Expectorante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coleretice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoroidale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Indicați elementele microscopice caracteristice pentru produsul vegetal de coada șoricelului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Peri tectori unicelulari, verucoși",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri mamelari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glande eterouleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri tectori pluricelulari сu celule bazale (4-7)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Celule eterouleioase",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Selectaţi varianta corectă pentru arnică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Arnicae herba, Arnica officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arnicae flos, Arnica silvestris, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arnicae folium, Arnica silvestris, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arnicae flos, Arnica montana, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arnicae flos, Arnica montana, Asteraceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Produsul vegetal de arnică are acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Galactogogă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Revulsivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ocitocică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasoconstrictoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Decongestionantă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați componenții principali ai uleiului volatil de arnică, care determină acțiunea specifică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Aralozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Arniflorina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Helenanina acetat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Arnicolida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alantolactona",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  }
+]

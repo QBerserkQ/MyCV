@@ -1,0 +1,1961 @@
+[
+  {
+    "id": 1,
+    "question": "Substanța medicamentoasă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromizoval",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+      "images/q1_prompt_3.png"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Grupa funcțională care conferă acidului ascorbic proprietăţi acide este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Endiolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Inel lactonic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxil alcoolic din poziția 5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxil alcoolic din poziţia 6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxil enolic din poziţia 3",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+      "images/q2_prompt_1.png"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Grupa funcțională din molecula acidului ascorbic care conferă proprietăţi reducătoare este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxil alcoolic primar",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q3_option1.png"
+      },
+      {
+        "text": "B. Hidroxil alcoolic secundar",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q3_option2.png"
+      },
+      {
+        "text": "C. Endiolică",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q3_option3.png"
+      },
+      {
+        "text": "D. Hidroxil enolic",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q3_option4.png"
+      },
+      {
+        "text": "E. Inel lactonic",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q3_option5.png"
+      }
+    ],
+    "source_page": 3,
+    "warnings": [
+      "у вариантов [1, 2, 3, 4, 5] есть и текст, и изображение"
+    ],
+    "question_images": [
+      "images/q3_prompt_1.png"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "În molecula acidului ascorbic sunt prezente grupele funcționale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică enolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Endiolică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": [
+      "images/q4_prompt_1.png"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "În molecula acidului ascorbic sunt prezente grupele funcționale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Endiolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Eterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uretanică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxigen molecular",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": [
+      "images/q5_prompt_1.png"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Substanța medicamentoasă ce aparține vitaminelor hidrosolubile este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Lactoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Substanța inițială de sinteză a acidului ascorbic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Zaharoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. L-glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. D-glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Procesul chimic care poate avea loc în timpul păstrării incorecte a acidului ascorbic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Reducere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroliză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Polimerizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Substituţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Acidul ascorbic se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reactivul Fehling",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidul picric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfatul de fer (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 2,6-diclorfenolindofenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluția amoniacală de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Substanța medicamentoasă care se determină cantitativ prin metoda alcalimetrică directă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glicerina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Indicați metodele chimice prin care acidul ascorbic poate fi determinat cantitativ:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Acidul ascorbic se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Substanțele medicamentoase ce posedă proprietăţi reducătoare pronunţate sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formaldehidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectați substanţele medicamentoase optic active:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați reacțiile chimice de identificare ale bromizovalului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dehalogenarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroliza cu acid sulfuric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroliza cu hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Condensarea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați produsul comun al reacţiei de hidroliză a bromizovalului şi meprotanului cu hidroxid de sodiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid izovalerianic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid valerianic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bioxid de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uree",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amoniac",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicați produșii chimici obținuți la hidroliza bromizovalului cu acid sulfuric concentrat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid izovalerianic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bioxid de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid valerianic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Brom molecular",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": [
+      "images/q17_prompt_1.png"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Indicați proprietățile chimice, care conferă aminoacizilor gruparea aminică alifatică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bazice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amfotere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidrofobe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutre",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați proprietățile chimice, care conferă aminoacizilor gruparea carboxilică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bazice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amfotere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidrofobe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutre",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Grupele funcționale ce conferă aminoacizilor proprietăți amfotere sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică alifatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică alifatică secundară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ceto",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Grupa funcțională din molecula aminoacizilor care este pusă în evidență prin reacția cu sulfat de cupru este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ceto",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică alifatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Azot terțiar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică aromatică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați grupa funcțională din molecula aminoacizilor care este pusă în evidență prin reacția cu ninhidrina:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ceto (carbonilică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică alifatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Azot terțiar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică aromatică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați reacțiile chimice comune de identificare ale aminoacizilor alifatici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu nitroprusiat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu ninhidrina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu clorura de fer (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Identificarea aminoacizilor alifatici se face prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nitroprusiat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ninhidrina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați metodele de determinare cantitativă a substanțelor medicamentoase derivați de aminoacizi alifatici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Neutralizare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea azotului total (metode Kjeldahl)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați clasele de substanţe medicamentoase care pot fi determinate cantitativ prin metoda Kjeldahl (determi- narea conţinutului de azot total):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Uretani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amidele acizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acizi carboxilici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Selectați substanțele medicamentoase derivați de aminoacizi alifatici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metionină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid glutamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetilcisteină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați grupele funcționale prezente în acetilcisteină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tio-",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică alifatică secundară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Azot terțiar",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": [
+      "images/q28_prompt_1.png"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Indicați efectul terapeutic al acetilcisteinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hipnotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mucolitic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antialergic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiseptic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antihipertensiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Acetilcisteina se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rezorcina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ninhidrina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Acetilcisteina se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Kjeldahl",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Wolhard",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Substanța medicamentoasă ce are formula de structură este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid glutamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Metenamină (hexametilentetramină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetilcisteină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metionină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": [
+      "images/q32_prompt_1.png"
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Indicați reacția specifică de identificare a acidului glutamic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cu sulfatul de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu ninhidrina în mediu acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu ninhidrina în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu rezorcina în mediu acid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu rezorcina în mediu bazic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Acidul glutamic se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rezorcina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ninhidrina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați metodele titrimetrice care pot fi utilizate la determinarea cantitativă a acidului glutamic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Kjeldahl",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formolică Sierens",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Grupele funcționale prezente în metionină sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică aromatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică aromatică secundară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică alifatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică alifatică secundară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": [
+      "images/q36_prompt_1.png"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Metionina se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rezorcina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ninhidrina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Metionina se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutralizare în mediu anhidru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Metionina se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Kjeldahl",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Fajans",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Substanțele medicamentoase care reacționează cu ninhidrina sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metionina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acetilcisteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul glutamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidul ascorbic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Formula de structură corespunde substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Validol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfocamfocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromcamfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q41_prompt_1.png"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Grupa funcțională prezentă în mentol este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilică enolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ceto (carbonilică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Etilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q42_prompt_1.png"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Mentolul se obţine din:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ulei de mentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Metoda cu bor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. m-crezol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Mentolul se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vanilina în acid sulfuric concentrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vanilina în acid clorhidric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vanilina în acid azotic concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. p-dimetilaminobenzaldehida în acid sulfuric concentrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. p-dimetilaminobenzaldehida în acid azotic concentrat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Mentolul se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. De acetilare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Substanțele medicamentoase din grupul terpenelor monociclice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Validol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromcamfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfocamforic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Substanțele medicamentoase ce intră în componența validolului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Esterul mentilic al acidului izovaleric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Esterul malonic al acidului valerianic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfocamforic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Substanța medicamentoasă din grupul terpenelor biciclice este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Validol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetilcisteină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metionină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Substanțele medicamentoase din grupul terpenelor biciclice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Validol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromcamfor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfocamforic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Efectele terapeutice ale camforului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antipruriginos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Stimulează circulația sanguină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sedativ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antialergic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Camforul se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Furfurol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Benzaldehidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Metanol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Grupele funcționale prezente în bromcamfor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Brom legat covalent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Brom legat ionic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ceto",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Metilică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q52_prompt_1.png"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Reacţia de obţinere a oximei poate fi utilizată pentru identificarea substanțelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfocamfocaina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Metionină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acetilcisteină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Substanțele medicamentoase ce intră în componența sulfocamfocainei sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid sulfocamforic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Procaină (Novocaină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromcamfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentol",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q54_option5.png"
+      }
+    ],
+    "source_page": 21,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Substanţe medicamentoase optic active sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidul ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  }
+]

@@ -1,0 +1,2214 @@
+[
+  {
+    "id": 1,
+    "question": "Dozarea acidului benzoic se efectuează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Substanța medicamentoasă care poate fi dozată prin metoda acidimetrică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Benzoat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Etamsilat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Pentru identificarea benzoatului de sodiu se utilizează reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid sulfuric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid clorhidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganat de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "În calitate de indicator la dozarea acidului benzoic prin metoda de neutralizare se utilizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Roşu de metil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cristalin violet",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenolftaleină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Albastru de bromfenol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Acidul benzoic are acţiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anestezică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Anticoagulantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Analgezică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antihistaminică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Acțiunea farmacologică a acidului benzoic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antivirală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Analgezică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antipiretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiartimică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Substanța medicamentoasă care poate fi identificată prin reacția cu zincuranilacetat este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenilsalicilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Benzoat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Metodele de obținere ale acidului benzoic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxidarea alcoolilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidarea aldehidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reducerea aldehidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Din toluen la oxidare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acetilarea acidului salicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Acidul benzoic poate fi obţinut la oxidarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcoolilor alifatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcoolilor aromatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidelor alifatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehidelor aromatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Toluenului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Pentru identificarea acidului benzoic se folosesc reacţiile cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid sulfuric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzaldehidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de procaină (novocaină)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q11_prompt_1.png"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Acidul salicilic se utilizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Intern, ca antiinflamator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Extern, ca antiseptic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Extern, ca emolient",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Intern, ca expectorant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extern, ca antialergic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Acidul salicilic posedă acțiunile farmacologice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antipiretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antifungică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Keratoplastică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Keratolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Bronhodilatatoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Factorul de care depinde colorația ionului salicilat cu clorură de fer (III) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Temperatura",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. pH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cantitatea de reactiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lumina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Solventul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicatorul utilizat în dozarea salicilamidei prin neutralizare în mediu anhidru cu solvenți protofili este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenolftaleina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Timolftaleina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cristalinul violet",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Negru de eriocrom",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "La încălzirea fenilsalicilatului cu acid sulfuric concentrat se degajă miros caracteristic de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Amoniac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid acetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ester etilacetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Izonitril",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Salicilamida poate fi dozată prin metoda Kjeldahl datorită prezenței grupei funcționale:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Carbonilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Esterică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Formarea bazelor Shiff area loc la interacțiunea aminelor aromatice cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 2,4-dinitroclorbenzen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. p-dimetilaminobenzaldehidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apă de brom",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": [
+      "images/q19_prompt_1.png"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Grupele funcționale din structura acidului salicilic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroxil aromatic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ceto",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxil alifatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică aromatică primară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": [
+      "images/q20_prompt_1.png"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": [
+      "images/q21_prompt_1.png"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Grupele funcționale din structura chimică a fenilsalicilatului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Inelul benzenic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxil fenolic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": [
+      "images/q22_prompt_1.png"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q23_prompt_1.png"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Grupele funcționale din structura chimică a salicilamidei sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboxamidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ceto",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxil fenolic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q24_prompt_1.png"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Selectați produșii rezultați în urma hidrolizei acide a salicilamidei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Salicilat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ioni de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Bioxid de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfuric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": [
+      "images/q25_prompt_1.png"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Salicilamida se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Kjeldahl",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizarea în mediu anhidru cu solvenți protofili",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutralizarea în mediu anhidru cu solvenți protogeni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Spectrofotometrică UV-VIS",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": [
+      "images/q26_prompt_1.png"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Gruparea hidroxilică fenolică conțin următoarele substanțe medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenilsalicilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Salicilamida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Reactivii care permit identificarea grupei hidroxilice fenolice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Marquis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Apă de brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluție de clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Diazoreactiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sodiu metalic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Substanțele medicamentoase care au în structură grupa carboxilică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Substanțele medicamentoase care pot fi identificate prin reacția de formare a bromderivaților sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxolină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Derivații acidului para-aminobenzoic au acțiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Anestezică locală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anestezică generală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antipiretică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Substanțele medicamentoase care pot fi dozate prin metoda alcalimetrică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid benzoic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenilsalicilat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Substanțele medicamentoase cu proprietăți anestezice locale sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Benzocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de procaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mesalazină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de articaină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Substanțele medicamentoase cu proprietăți anestezice locale sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de bupivocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de articaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de lidocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Formula de structură a substanţei medicamentoase corespunde:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Benzocainei (anestezinei)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Etamsilatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rezorcinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidratului de procaină (novocaină)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": [
+      "images/q35_prompt_1.png"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Substanța inițială de sinteză a benzocainei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Toluen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Xilidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid p-aminobenzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Produsul iniţial de obţinere a benzocainei (anestezinei) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitrobenzenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzaldehida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. p-aminofenolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. p-nitrotoluenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidul p-aminobenzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Acțiunea farmacologică a benzocainei (anestezinei) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antivirală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Anestezică locală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antipiretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antispastică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Particularitățile benzocainei (anestezinei) sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reacția iodoformică pozitivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solubilitate bună în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sare clorhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Grupa aminică aromatică primară în structură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acțiune anestezică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Pentru identificarea benzocainei (anestezinei) se utilizează reacţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea bazelor Şiff",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidarea cu soluţia de cloramină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Proba iodoformică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu ninhidrina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea bromderivaţilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Benzocaina (anestezina) se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nitritometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutralizarea indirectă după saponificare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fotocolorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Formula de structură a substanţei medicamentoase corespunde:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Salicilamidei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidratului de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidului benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Benzocainei (Anestezinei)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "A. Clorhidratului de procaină (Novocaină)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q42_prompt_1.png"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Grupele funcționale prezente în structura clorhidratului de procaină sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică aromatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxil fenolic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q43_prompt_1.png"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "În calitate de stabilizator în timpul preparării soluției de procaină (novocaină) pentru injecție se adaugă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid clorhidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid sulfuric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Dozarea clorhidratului de procaină (novocaină) poate fi efectuată prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Argintometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitritometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Clorhidratul de procaină (novocaină) poate fi dozat cu ajutorul metodelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nitritometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometrică IR",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromatometrică indirectă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Formula de structură corespunde substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clohidrat de procaină (novocaină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Menadionă (Vicasol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de lidocaină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q47_prompt_1.png"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Formula de structură a substanţei medicamentoase corespunde:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorhidratului de procaină (Novocaină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilamidei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidratului de lidocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidului benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzocainei (Anestezinei)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q48_prompt_1.png"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Grupele funcționale prezente în structura clorhidratului de lidocaină sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică aromatică liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică aromatică substituită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Metilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q49_prompt_1.png"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Particularitățile clorhidratului de lidocaină sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gust amar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solubilitate bună în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reacție pozitivă cu azotatul de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Grupa aminică aromatică primară în structură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acțiune anestezică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Metodele de determinare cantitativă a clorhidratului de lidocaină sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Neutralizare în mediu anhidru cu solvenți protogeni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Neutralizare în mediu anhidru cu solvenți protofili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Clorhidratul de lidocaină poate fi dozat cu ajutorul metodelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Argintometria Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometria IR",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromatometria indirectă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcalimetria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidimetria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Formula de structură a substanţei medicamentoase corespunde:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorhidratului de articaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rezorcinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidratului de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzocainei (Anestezinei)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q53_prompt_1.png"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Heterociclu ce stă la baza structurii clorhidratului de ultracaină este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Piridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pirimidină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tiofen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Furan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tiazină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q54_prompt_1.png"
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Formula de structură corespunde substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de articaină (Ultracaină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clohidratul de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Menadionă (Vicasol)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q55_prompt_1.png"
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Formula de structură corespunde substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Salicilamidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzocaină (Anestezină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de mеtoclorpramid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Menadionă (Vicasol)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": [
+      "images/q56_prompt_1.png"
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Azocolorantul se formează la interacțiunea sărurilor de diazoniu cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcooli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Amine aromatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acizi aromatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Esteri",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Substanțele medicamentoase care formează azocolorant în condiții obișnuite sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Benzocaină (Anestezină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de procaină (Novocaină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Substanțele medicamentoase formează azocolorant după hidroliză prealabilă sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de procaină (Novocaină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de lidocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Benzocaină (Anestezină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de bupivacaină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Reacția de formare a hidroxamaților de fer sau cupru poate fi utilizată la identificarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidratului de procaină (Novocainei)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidratului de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzocainei (Anestezinei)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidratului de bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Substanțele medicamentoase care pot fi identificate prin reacția de formare a bazelor Schiff sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzocaină (Anestezină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de procaină (Novocaină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxolină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Reactivii ce pot oxida clorhidratul de procaină (novocaină) și benzocaina (anestezina) sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cloramina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganat de potasiu",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q62_option2.png"
+      },
+      {
+        "text": "C. Peroxid de hidrogen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

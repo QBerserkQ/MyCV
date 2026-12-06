@@ -1,0 +1,2070 @@
+[
+  {
+    "id": 1,
+    "question": "Enumărați substanțele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxid de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromura de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodura de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Subnitratul de bismut",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Enumărați substanțele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Barbital de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidrocarbonat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cofein benzoat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxid de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carbonat de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Enumărați substanțele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxid de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidrocarbonat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Enumărați substanțele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxidul de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Enumărați substanțele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de papaverină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloramfenicol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Numiți formele medicamentoase lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mixturile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Picăturile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Compresele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clătiturile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Unguentele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Numiți clasificarea formelor lichide pentru uz extern după modul de administrare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spălături",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gargarisme",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Mixturi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Comprese",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clisme",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Enumărați criteriile de clasificare a formelor lichide după natura solventului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Apoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Uleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcoolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Eterice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Numiți modalitatea de clasificare a formelor lichide în funcție de mediul de dispersie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluții reale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluții coloidale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Suspensii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Supozitoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Emulsii",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Numiți modalitatea de clasificare a formelor lichide în funcție de mediul de dispersie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Unguente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluții reale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluții coloidale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suspensii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Supozitoare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Numiți prevederile DAN pentru formele lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Controlul organoleptic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dozarea conținutului în substanța activă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Controlul fizic (devierea de la volumul total)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Volumul total",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Masa totală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Numiți cerințele inaintate față de formele farmaceutice lichide destinate pentru uz intern:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aspect",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Miros",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lipsa incluziunilor mecanice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sterilitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Dozarea substanțelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Numiți ce indici include controlul cantitativ al soluțiilor apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dozarea principiilor active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aspectul exterior",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea volumului soluției",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Identificarea substanțelor active",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Controlul purității",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Numiți materialele ce se folosesc la strecurarea soluțiilor apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tifonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pânza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hârtia de filtru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Filtru de sticlă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați materialele utilizate la strecurarea formelor farmaceutice lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Tifonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hârtia de filtru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Filtru de sticlă N1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bumbacul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Numiți materialele filtrante:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vata",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tifon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hârtia de filtru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Filtru de sticlă N1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Filtru de sticlă N2",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Numiți metodele de preparare a soluțiilor apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. După masă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. După volum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Numai după masă – volum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Folosind coeficienţii de mărire a volumului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Folosind densitatea soluţiei substanţei de analizat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Numiți în ce caz la prepararea formelor medicamentoase lichide la calcule, se va lua în considerație KMV:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 1%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 2%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 3%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 4%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 5% şi mai mult",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Numiți când este necesar de folosit coeficientul de mărire a volumului la calculul cantității de apă purificată în formele medicamentoase lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cantitatea substanței solide este mai mica de 1% din volumul total",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cantitatea substanței solide este mai mare de 2% din volumul total",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cantitatea substanței solide este mai mare de 3% din volumul total",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cantitatea substanței solide este mai mare de 4% din volumul total",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cantitatea substanței solide este mai mare de 5% din volumul total",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți ordinea de dizolvare a substanțelor solide în formele lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Substanțele se dizolvă în apă în ordinea descreșterii toxicității",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se dizolva inițial substanțele mai greu solubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Dacă se folosesc soluții concentrate acestea se vor adăuga direct în vasul de livrare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Substanțele volatile se adaugă în ultimul rând",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Tincturile se adaugă la urmă în ordinea descreșterii concentrației alcoolului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Numiți materialele folosite pentru ambalarea formelor lichide în farmacie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Recipiente din plastic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Recipiente închise etanș",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Recipiente din sticlă brună, dacă este prezentă substanța fotosensibilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Recipiente din sticlă transparentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Recipiente din porțelan",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Numiți mențiunile care se aplică la eliberarea soluțiilor reale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. A se agita inainte de intrebuințare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. A se păstra la loc ferit de lumină, în prezența substanței fotosensibile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. A se păstra la loc răcoros la necesitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. A nu se păstra la îndemâna copiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Termenul de valabilitate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați solubilitatea în apă a sulfatului de cupru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Foarte bine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu se dizolvă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se dizolvă bine, dar cristalele se umectează slab cu apa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este practic insolubil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se dizolvă lent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicați ce substanță se adaugă pentru obţinerea soluţiei transparente de gluconat de calciu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cărbune activat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați raportul de dizolvare în apă a furacilinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:3000",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:4000",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:4500",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:5000",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:2000",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați la prepararea soluției de furacilină ce se adaugă în apa purificată pentru a mări acţiunea farmacologică a substanței:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tetraborat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cărbune activat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Alegeți care afirmații se referă la soluția de furacilină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se dizolvă in apă rece",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Substanță colorată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Substanță din lista B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Substanță colorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Solubilitatea în apă 1:5000",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Numiți soluţiile apoase ale oxidanţilor folosiți în practica farmaceutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gluconat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Diclorură de mercur",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați cum se prepară soluţia de permanganat de potasiu de 3% – 5%:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În balon se dizolvă permanganatul de potasiu în apă purificată adăugată în porţiuni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se mărunțesc cristalele de permanganat de potasiu în mojar cu o cantitate neânsemnată de apă purificată caldă, strecurată, proaspăt preparată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se triturează la mojar cristalele de substanţă cu o cantitate de apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dizolvă în balon permanganatul de potasiu în apă purificată proaspătă fiartă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se pune substanţa în flaconul de livrare, se adaugă apă purificată, se agită",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați cum se eliberează de incluziuni mecanice soluţia de permanganat de potasiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se filtrează prin hârtie de filtru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu se filtrează",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se filtrează prin vată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se filtrează prin tifon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. La necesitate se filtrează prin filtru de sticlă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați cu ce lichid se triturează cristalele de permanganat de potasiu, la prepararea soluției apoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Eter medicinal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nu se adaugă lichid auxiliar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apă purificată proaspăt preparată, filtrată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Indicați cum se dizolvă nitratul de argint în apă, la prepararea soluției apoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Greu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nu se dizolvă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dizolvă la încălzire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se dizolvă fiind prealabil mărunţit în mojar",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Numiți cum se oformează flaconul cu soluție apoasă de nitrat de argint:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. “A se păstra în loc ferit de lumină”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. “A se comporta cu precauţie”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. “A se păstra în locuri răcoroase”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. “A se agita înainte de întrebuinţare”",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. “Steril”",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Indicați componența soluţiei Lugol pentru uz intern:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iod, kaliu iod, apă purificată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iod, natriu iod, apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclorura de mercur, natriu clorid, apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Osarsol, natriu hidrocarbonat, apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iod, kaliu iod, glicerol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați solubilitatea iodului în apă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se dizolvă foarte uşor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se dizolvă slab",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se dizolvă foarte lent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Practic este insolubil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se dizolvă bine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Indicați cum a fost dizolvat iodul la prepararea soluției Lugol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În apă rece",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. În apă fierbinte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În soluţie saturată de iodură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. În soluţie diluată de iodură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Indicați concentraţia iodului în soluţia Lugol pentru uz intern:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 5%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 3%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Intern nu se foloseşte",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Indicați concentraţia iodului în soluţia Lugol pentru uz extern:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 3%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 4%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați substanța care fiind dizolvată în apă formează compuşi complecși solubili:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Osarsol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganat de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Indicați substanța care se dizolvă în apă formând numai compus complex ușor solubil:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid nicotinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Osarsol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Numiți în ce mediu se dizolvă ușor osarsolul la prepararea soluției apoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţie de hidrocarbonat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluție de clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţie de iodură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Numiți pentru care substanțe se folosește procesul de formare a compuşilor complecşi în soluții apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitratul de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclorura de mercur",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidratul de procaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactatul de etacridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Numiți la prepararea căror soluții are loc procesul de formare a sării solubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Permanganat de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Osarsol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclorură de mercur",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Indicați la prepararea căror soluții apoase, apa purificată trebuie să fie proaspăt preparată şi controlată la lipsa substanţelor reducătoare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iod",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Osarsol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Peroxid de hidrogen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Indicați la prepararea căror soluții, apa purificată trebuie să fie proaspăt preparată şi controlată la lipsa substan- ţelor reducătoare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Peroxid de hidrogen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Enumărați substanțele care se dizolvă în apă fără încălzire:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid glutaminic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidrocarbonat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Furacilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid nicotinic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Indicați pentru obținerea căror soluții, încălzirea este un factor obligator:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iod",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Furacilina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Camfora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Protargol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Numiți substanțele medicamentoase la prepararea soluțiilor apoase a cărora este necesar de folosit procesul de încălzire:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid glutaminic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid nicotinic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de etacridină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cofein-benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Numiți substanțele active ce se dizolvă în apă fierbinte la prepararea soluțiilor apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acidul boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Furacilina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactatul de etacridină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicați soluția apoasă a cărei s.m. se colorează cu fuxină sau eozină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclorură de mercur",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Osarsol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Indicați cu ce scop la prepararea soluţiei de diclorură de mercur se adaugă clorura de sodiu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formează mediu acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formează complex uşor solubil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Micşorează hidroliza mercurului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formează mediu neutru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Mărește stabilitatea soluţiei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Indicați cum se oformează soluţiile cu conţinut de diclorură de mercur:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se colorează soluţia cu fuxină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Flaconul de livrare se sigilează",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Flaconul de livrare se ajustează cu eticheta “Toxic”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se ajustează eticheta auxiliară “A se comporta cu precauţie”",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se colorează soluția cu verde de briliant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Indicați ce este caracteristic pentru soluţiile reale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sisteme omogene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sisteme de difuzie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sisteme unifazice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sisteme iono-disperse",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sisteme eterogene",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Indicați soluțiile căror substanțe sunt soluții reale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromură de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Marcați indicațiile de pe vasul de colectare a apei purificate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Data preparării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nr. analizei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nr. seriei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Semnătura persoanei ce a petrecut analiza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Semnătura persoanei care a obținut apa",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Indicați pH-ul apei purificate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4,0 – 5,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 5,0 – 6,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 6,0 – 7,0",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 7,0 – 8,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 3,0 – 4,5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Numiți cum se exprimă concentraţia soluţiilor în reţete:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În %",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Definirea fiecărui component şi a solventului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Indicarea aducerii soluţiei la volumul dat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Indicarea raportului dintre cantitatea de substanţă şi cantitatea de solvent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Numai în %",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Numiți compoziţia elixirului pectoral:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Extract de lemn dulce, apa purificată, ulei de anason, alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Extract de lemn dulce, soluţie de amoniac, alcool etilic, apa purificată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţie de amoniac, ulei anason, extract de lemn dulce",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ulei de anason, soluţie de amoniac, apa purificată, alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extract de lemn dulce, soluţie de amoniac, apa purificată",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q58_option5.png"
+      }
+    ],
+    "source_page": 21,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Numiți compoziţia liquoarei de anason şi amoniac:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ulei de anason, alcool, soluţie de amoniac, extract de lemn-dulce",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Apa purificată, alcool, ulei de anason",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ulei de anason, soluţie de amoniac, alcool etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ulei de anason, soluţie de amoniac, glicerina, apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool, soluţie de amoniac, apa purificată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  }
+]

@@ -1,0 +1,2249 @@
+[
+  {
+    "id": 1,
+    "question": "Indicați cum se clasifică vitaminele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hidrolizabile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nehidrolizabile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hidrosolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Liposolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Condensate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Indicați cum se numește lipsa totală a unei vitamine în organism:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Poliavitaminoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipoavitaminoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hiperavitaminoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Avitaminoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antivitaminoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Notați vitaminele liposolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina E",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina B",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Notați vitaminele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina P, PP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina B",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectați denumirea chimică a vitaminei A:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tiamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid folic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Retinol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Riboflavină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piridoxină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați denumirea chimică a vitaminei E:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Retinol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piridoxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cianocobolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ergosterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tocoferol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Selectați denumirea chimică a vitaminei B ₁:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tiamină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid folic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Piridoxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Riboflavină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid paraaminobenzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Selectați denumirea chimică a vitaminei B ₁₂:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cianocobolamină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid nicotinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid pangamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Retinol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid paraaminobenzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Selectați denumirea chimică a vitaminei D:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acid pantotemic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calciferol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cianocobolamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ergosterol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tocoferol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați denumirea vitaminei K, după rolul fiziologic care-l îndeplinește în organism:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Antixeroftalmică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoragică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antirahitică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiscorbutică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antisterilităţii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Indicați denumirea vitaminei C, după rolul fiziologic care-l îndeplinește în organism:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Antixeroftalmică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoragică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antirahitică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiscorbutică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antisterilităţii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați denumirea vitaminei D, după rolul fiziologic care-l îndeplinește în organism:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Antixeroftalmică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoragică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antirahitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiscorbutică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antisterilităţii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Notați vitaminele care asigură permeabilitatea vaselor sanguine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina B",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina P",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectați în ce solvenți sunt solubile carotenoidele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cloroform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri grase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eter",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acetonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Selectați pigmenţii naturali de culoare galbenă sau portocalie, care după natura chimică sunt tetraterpenoide, so- lubile în uleiuri grase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Mucilagii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carotenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pectine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amidon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați pe ce este bazată metoda de dozare a acidului ascorbic în fructele de măceş:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Reducerea 2,6-diclofenacului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea 2,6-etilendiamintetraacetatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea 2,6-etilendiamintetraacetatului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oxidarea 2,6-diclorfenolindofenolului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reducerea 2,6-diclorfenolindofenolului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectați în ce solvent este solubil acidul ascorbic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eter",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Grăsimi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Benzen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați în ce solvent sunt insolubile carotenoidele:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eter",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Grăsimi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acetonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Selectați metoda de determinare calitativă a acidului ascorbic în fructele de măceș:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Potențiometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polarimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gravimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cromatografia pe strat subțire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Titrimetria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Selectați denumirea latină a speciei de gălbenele:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tanacetum vulgare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tussilago farfara",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glaucium flavum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gentiana lutea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calendula officinalis",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Indicați ce acțiuni farmacologice posedă preparatele din flori de gălbenele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Emenagogă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coleretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galactogogă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cicatrizantă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Selectați compoziția chimică a produsului vegetal de gălbenele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Alfa-caroten",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flavonozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivați oxigenați ai carotenului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Beta-caroten",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Notați denumirea latină a dentiței:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bidens tripartita",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Delphinium consolida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Berberis vulgaris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gnaphalium uliginosum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calendula officinalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați din ce familie face parte dentița:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Brassicaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați denumirea latină a speciei de scoruș:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Rubus idaeus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sorbus aucuparia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sambucus nigra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viburnum opulus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați compoziţia chimică a fructelor de scoruş:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sorbitol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carotenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina P",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Fructele de scoruş se utilizează în tratamentul diabetului, ca urmare a conţinutului ridicat de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carotenoide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pectine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sorbitol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina P",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați acţiunea farmacologică a decoctului obţinut din fructe de scoruş:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antiscorbutică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antidiabetică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antituberculoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antileucodermică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați denumirea latină, produsul vegetal și familia pentru cătină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Crataegus monogyna, Crataegi fructus, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides, Hippophaes rhamnoides fructus, Elaeagnaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sorbus aucuparia, Sorbi fructus, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aesculus hippocastanum, Hippocastani fructus, Hippocastanaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viburnum opulus, Viburni fructus, Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați compoziţia chimică a fructelor de cătină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Acid ascorbic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitaminele E, B ₂, PP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carotenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulei gras",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați, la tratarea căror maladii se întrebuinţează uleiul de cătină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Arsuri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erozia colului uterin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer gastric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diaree",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ateroscleroză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "În vederea conservării vitaminei C fructele de cătină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Se usucă numai pe cale artificială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se usucă numai la umbră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se usucă la o temperatură de 70-80℃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se usucă lent în condiţii obişnuite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se supune fermentării 2-3 zile, apoi se usucă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați denumirea latină a speciei de urzică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Ursicum album",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urticum dioicum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urtica dioica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Urtica alba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ursica alba",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Selectați vitaminele care se conţin în produsul vegetal de urzică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carotenoide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina B₂",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați caracterele microscopice ale cărui produs sunt reprezentate în imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Foeniculi fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Salviae folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bursae pastoris herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis lanatae folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urticae folium",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": [
+      "images/q35_prompt_1.png"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Indicați caracterele microscopice la frunza de urzică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celulele cu cistolite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri în formă de retortă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri urticanţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri în formă de \"T\"",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Selectați ce proprietăţi posedă preparatele din frunze de urzică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gonadotrope",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemostatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cicatrizante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antianemice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polivitaminice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Selectați produsul vegetal utilizat de la porumb:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stigmata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stipites",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Notați denumirea latină a porumbului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Oryza sativa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brassica juncea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Zea mays",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Maydis amylum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Triticum vulgare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Indicați în ce cazuri se utilizează produsul vegetal de porumb:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Disfuncții hepatobiliare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cistite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tulburări de menopauze",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Supraoboseli mintale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Litiază renală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicați preparate medicamentoase pentru Maydis stigmata:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ceai mătase de porumb, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nefroherba, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Specie diuretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Renal-Plus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Menovazine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Notați denumirea latină pentru specia traista-ciobanului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bursa pastoris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Capsella bursa pastoris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Capsicum pastoris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brassica juncea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Capsella pastoris",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Indicați din ce familie face parte traista-ciobanului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cupressaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Papaveraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Poaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brassicaceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Selectați ce acţiuni farmacologice au preparatele din Bursae pastoris herba:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tonifiantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carminativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colagogă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemostatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vasoconstrictoare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Indicați caracterele microscopice ale cărui produs sunt reprezentate în imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bursae pastoris herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lini semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calendulae flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gnaphalii uliginosi herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convallariae folium",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q45_prompt_1.png"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Notați denumirea latină pentru călin:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Viburnum opulus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sambucus nigra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viburnum album",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calinum officinalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați vitaminele ce se conţin în fructele de călin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina H",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina P",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați vitaminele ce se conţin în scoarță de călin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina E",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina K",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Indicați ce acțiune au preparatele din scoarţă de călin:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Antidiabetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemostatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Expectorantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Colagogă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Fructele de călin se folosesc ca remediu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anafrodiziac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitaminic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sudorific",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galactogog",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Selectați denumirea latină, produsul vegetal și familia pentru măceș:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Viburnum opulus, Viburni fructus, Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosa canina, Rosae fructus, Rosaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ribes nigrum, Ribes nigri fructus, Saxifragaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosa damascena, Rosae flos, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crataegus oxyacantha, Crataegi fructus, Rosaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Indicați compoziţia chimică a produsului vegetal de măceş:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Provitamina A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pectine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Zaharuri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivați ai antracenului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Selectați preparatele medicamentoase ce se obţin din fructe de măceş:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cholosasum, sirop",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bronchophyt, sirop",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sorbitol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hepatophyt, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Novo-passit",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Selectați denumirea latină, produsul vegetal și familia pentru coacăz:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Viburnum opulus, Viburni fructus, Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosa canina, Rosae fructus, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ribes nigrum, Ribes nigri fructus, Saxifragaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosa damascena, Rosae flos, Rosaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Crataegus oxyacantha, Crataegi fructus, Rosaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Indicați compoziţia chimică a produsului vegetal de coacăz:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitamine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cardiotonice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acizi organici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Zaharuri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Microelemente",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Selectați produse vegetale care conțin carotenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Herniariae herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Calendulae flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hippophaes rhamnoides fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bidentis herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convallariae flos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Selectați produse vegetale care conțin carotenoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calendulae flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bidentis herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Secale cornutum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophaes rhamnoides fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sorbi fructus",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Selectați produse vegetale bogate în vitamina C:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Carvi fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ribes nigri fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosae fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Viburni fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sorbi fructus",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Selectați produse vegetale cu conținut de vitamina C:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fructe de măceșe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de călin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de coacăz-negru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de lăsnicior",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de scoruș",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Selectați produse vegetale care conțin vitamina K:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lini semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viburni cortex",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bursae pastoris herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiliae flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urticae folium",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Selectați produse vegetale ce manifestă acțiune vasoconstrictoare și hemostatică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Laminariae stipites",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bursae pastoris herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eryngii plani herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urticae folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Viburni cortex",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectați plante cu conținut de vitamine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dioscorea nipponica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ribes nigrum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Urtica dioica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Zea mays",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Calendula officinalis",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Selectați plante cu conținut de vitamine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adonis vernalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Capsella bursa pastoris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bidens tripartita",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erysimum diffusum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Selectați plante cu conținut de vitamina E:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Inula helenium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q64_option2.png"
+      },
+      {
+        "text": "Rosa canina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hippophae rhamnoides",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saponaria officinalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

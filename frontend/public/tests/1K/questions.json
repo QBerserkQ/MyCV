@@ -1,0 +1,2732 @@
+[
+  {
+    "id": 1,
+    "question": "Cu variante de răspuns Definiţia de nutrient esențial este următoarea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Organismul nu îl poate sintetiza, este necesar aportul exogen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Organismul îl poate sintetiza, dar este recomandat să existe şi aport exogen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Organismul nu îl poate sintetiza sau îl poate sintetiza, dar în cantități prea mici pentru a susține sănătatea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aportul exogen este benefic sănătăţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Organismul îl poate sintetiza în cantităţi suficiente",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Cu variante de răspuns Compoziția chimică a aminoaczilor distinge proteinele de alți nutrienți prin:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Prezența atomilor de oxigen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezența atomilor de hidrogen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Prezența atomilor de azot",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Prezența atomilor de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Absența atomilor de azot",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Cu variante de răspuns Factorii nutritivi, care prin arderea în organism generează calorii, sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Proteinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sărurile minerale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Enzimele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lipidele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucidele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cu variante de răspuns Componentele structurale ale acidului folic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acidul pteroic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidul fosforic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul para-aminobenzoic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glutamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidul glutamic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Cu variante de răspuns Necesarul energetic total zilnic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Trebuie să acopere metabolismul bazal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu are legătură cu acţiunea dinamică specifică a alimentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Trebuie să acopere cheltuielile energetice determinate de activitatea fizică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Modificările temperaturii mediului nu determină cheltuieli energetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hipertiroidismul nu determină modificarea cheltuielilor energetice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Cu variante de răspuns Prin arderea unui gram de lipide se eliberează cantitatea de energie, egală cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 9,3 kcal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 6,0 kcal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 12,60 kcal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 7 kcal/ min",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 50 moli ATP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Cu variante de răspuns Care din afirmațiile următoare sunt corecte privind metabolismul bazal (MB):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. MB reprezintă nivelul minim de energie necesar menținerii vieții",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. MB reprezintă energia necesară activității fizice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. MB este termogeneza secundară exercițiului fizic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. MB reprezintă necesarul caloric zilnic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. MB reprezintă consumul energetic total",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Cu variante de răspuns De câte kilocalorii are nevoie un adult pentru asigurarea metabolismului bazal zilnic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1 kcal/corp/24 h",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 3 kcal/kg corp/24 h",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1 kcal/kg corp/24 h",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1 kcal/kg corp/h",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1 kcal %",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Cu variante de răspuns Rata metabolismului bazal este de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 1 kcal/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1 kcal/kg corp/oră",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 4 kcal/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 60-75% din consumul energetic zilnic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 30 kcal/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Cu variante de răspuns Valoarea cea mai mică a metabolismului bazal este la:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Copii în perioada de creștere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Adulți",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Femei însărcinate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vârstnici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Adolescență",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Cu variante de răspuns Clima influențează metabolismul bazal astfel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. La frig nu se modifică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La cald nu se modifică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. La frig este mai mare decât la cald",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. La frig este egal cu zero",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. La cald este mai mare decât la frig",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Cu variante de răspuns Care dintre următorii factori determină o rată mai scăzută a metabolismului bazal?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Înaintarea în vârstă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea efortului fizic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Creşterea masei de ţesut adipos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Perioada ciclului menstrual la femei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Arsurile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Cu variante de răspuns Care din factorii următori determină creşterea metabolismul bazal la un individ:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Deficitul de tiroxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Somnul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dezvoltarea musculaturii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Creșterea consumului de alimente",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Graviditatea",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Cu variante de răspuns Care sunt hormonii care influențează metabolismul bazal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tiroxina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Leptina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cortizolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldosteronul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Insulina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Cu variante de răspuns Afirmațiile corecte despre valoarea energetică a unul aliment sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Exprimă potențialul nutrienților din aliment de a furniza energie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un proces biochimic prin care corpul cedează energia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Energia latentă a alimentului se transformă în organism în energie activă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Unitatea de măsură este caloria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Exprimă energia furnizată de consumul micronutrienților",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Cu variante de răspuns Afirmațiile corecte despre valoarea energetică a unui aliment sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Exprimă potențialul nutrienților din aliment de a furniza energie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un proces biochimic prin care corpul transformă energia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Energia latentă a alimentului se transformă în corpul nostru în energie activă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Unitatea de măsură a valorii energetice este caloria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Unitatea de măsură a valorii energetice este kilocalorie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Cu variante de răspuns Afirmațiile corecte referitoare la malnutriție:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reprezintă un dezechilibru caloric la diferite grupe de populație",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Reprezintă un aport alimentar inadecvat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Poate fi clasificată în cea primară și secundară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Semnele clinice apar în stadii avansate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Este cauzată de insuficiența de proteine de origine animală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Cu variante de răspuns Necesarul caloric trebuie să se stabilească în funcție de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vârstă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Preferințe alimentare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sex",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Tipul efortului fizic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Starea de sănătate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Cu variante de răspuns Valoarea necesarului caloric pentru diferite persoane este:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Bărbați (65 kg) – 3400 kcal/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Femei gravide (primul trimestru) – +250 kcal/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Femei gravide (al treilea trimestru) – +350 kcal/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Femei (55 kg) – 2200 kcal/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Femei care alăptează – +550 kcal/zi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Cu variante de răspuns Bolile de nutriție sunt stări patologice ce apar în următoarele situați:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Când organismul se alimentează echilibrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Când organismul se alimentează sănătos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Când suferă dezechilibru alimentar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Când suferă dezechilibru acido-bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Când organismul este în repaus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cu variante de răspuns Alegeţi recomandările nutriţionale pentru un consum optim de colesterol:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Consumul zilnic de carne roșie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Consumul de carne slabă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Consumul cât mai rar de peşte gras (somon)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Consumul zilnic a 5 porţii de fructe sau legume",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Evitarea preparării alimentelor prin prăjire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cu variante de răspuns Care este necesarul zilnic de colesterol la adult?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 800 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 0 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 300 mg",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 600 mg",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1 g",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Cu variante de răspuns Care este necesarul recomandat de proteine?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4-5 g/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 7 g/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 10 g/kg corp/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,8-1,0 g/kg corp/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 40 g/zi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Cu variante de răspuns Care afirmații referitoare la indicele glicemic sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cuantifică capacitatea hiperglicemiantă variabilă a unei raţii glucidice identice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu cât indicele glicemic este mai mare, cu atât valoarea biologică a alimentului e mai superioară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În funcţie de indicele glicemic, alimentele se clasifică în: cu indice mare, mediu şi mic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alimente cu indice glicemic mare sunt: pâinea integrală, fasolea verde, morcovii cruzi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carbohidrați rafinați prezintă indice glicemic mărit",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Cu variante de răspuns Componentele principale ale consumului energetic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aportul proteic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metabolismul bazal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Termogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rata de absorbție a vitaminelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Activitatea fizică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Cu variante de răspuns Care dintre următorii factori poate duce la creșterea nivelului seric al HDL colesterolului?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Activitatea fizică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aportul de acizi graşi saturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aportul de acizi graşi trans nesaturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aportul de acizi graşi polinesaturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fumatul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Cu variante de răspuns Care dintre următorii factori poate duce la creșterea nivelului seric al HDL colesterolului?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hiperglicemia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aportul de acizi graşi saturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aportul de acizi graşi trans nesaturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aportul de acizi graşi polinesaturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fumatul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Cu variante de răspuns Cantitatea maximă recomandată de acizi graşi saturaţi, la adultul sănătos, este de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 15% din necesarul energetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 10% din necesarul energetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 25% din necesarul energetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 12% din necesarul energetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 20% din necesarul energetic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Cu variante de răspuns Vitaminele termolabile sunt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina A, D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina E, K",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitaminele B și C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina K",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina F",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Cu variante de răspuns Fierberea distruge următoarele vitamine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. B₁",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. B₅",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. A",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Cu variante de răspuns Ce se întâmplă cu absorbția fierului în anaclorhidrie?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Poate să crească",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Poate să scadă până la zero",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Este stimulată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Stimulează și absorbția altor elemente minerale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ramâne neschimbată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Cu variante de răspuns Prezența potasiului în fructe și legume le conferă proprietatea de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sunt indicate în enterocolite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sunt diuretice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sunt neutralizante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sunt antidiuretice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sunt acidifiante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Cu variante de răspuns Prezența elementelor minerale bazice într-o proporție mai mare decât elementele minerale acidifiante, în fructe și legume, permit ca aceste produse alimentare să fie considerate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alimente acidifiante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alimente alcalinizante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alimente neutralizante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ca soluții tampon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ca soluții de echilibru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Cu variante de răspuns Despre Vitamina D se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Esenţială pentru menţinerea integrității scheletului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamină liposolubilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se găseşte doar în produsele vegetale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Este obligatorie suplinirea dietei pentru toate vârstele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina D din depozitele subcutanate se activează prin expunere la soare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Cu variante de răspuns Rolul vitaminei D în organism este în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Osteogeneza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Normalizează funcționarea glandelor tiroidă, hipofiză, pancreas",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Implicată în diviziunea celulară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Participă la absorbția calciului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Apărarea organismului față de infecții",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Cu variante de răspuns Necesarul zilnic de vitamina D pentru vârstnici este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 10 micrograme/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 700 UI/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 200 UI/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 5 micrograme/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 400 UI/zi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Cu variante de răspuns Despre Vitamina E se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vitamină liposolubilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Are rol antioxidant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Deficitul duce la o boală numită scorbut",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se găseşte mai ales în alimente vegetale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Necesarul zilnic nu este stabilit",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Cu variante de răspuns Necesarul zilnic de vitamină E pentru adulți:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1 mg/1 g de acid gras polinesaturat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu este stabilit",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 0,4 mg/zi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 10 mg/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 0,4 mg/1 g de acid gras saturat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Cu variante de răspuns Despre Vitamina K se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rol esenţial în coagulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamină liposolubilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Deficitul alimentar este frecvent în ţările dezvoltate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Necesarul creşte în sarcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina K₂ se sintetizează de către flora din colon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Cu variante de răspuns Despre Vitamina C se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Are rol antioxidant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este denumită acidul pantotenic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Excesul poate cauza tulburări gastrointestinale (greţuri, diaree), depunerea de oxalați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este o vitamină liposolubilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Deficitul duce la boala numită pelagra",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Cu variante de răspuns Care sunt principalele surse pentru aportul vitaminei C:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ardei dulce",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Laptele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Măceș",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Carnea și mezelurile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Coacăza neagră",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Cu variante de răspuns Lipsa vitaminei C produce:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fragilitate capilară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Atrofie musculară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Anemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Depunerea de oxalați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Peteșii perifoliculare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Cu variante de răspuns Carenţa de vitamina A produce:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Xeroftalmie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hepatotoxicitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cecitate nocturnă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Anemie microcitară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tulburări de coagulare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Cu variante de răspuns Depășirea dozei zilnice recomandate de acest nutrient prezintă risc de teratogenitate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina B₁₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidul L-ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina K",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Cu variante de răspuns Carența de vitamina B₁ (tiamina) produce:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gută",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Beri beri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Dureri și parestezii în membre",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Pelagra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scorbut",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Cu variante de răspuns Despre Vitamina B₂ se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nu este sensibilă la acțiunea razelor ultraviolete",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sursa alimentară principală fiind produsele lactate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Intervine în metabolismul lipidelor, corpilor cetonici, glucidelor, proteinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Are rol în coagulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este o vitamină hidrosolubilă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Cu variante de răspuns Despre Vitamina B₃ se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Deficitul duce la boala numită pelagra",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Participă la absorbția calciului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Facilitează transferul electronic în reacţiile redox celulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este denumită niacina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Este denumită riboflavina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Cu variante de răspuns Despre Vitamina B₆ se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este o vitamină hidrosolubilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. În cantităţi mari se conține în viscere, cereale integrale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Are rol în sinteza neurotransmiţătorilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este sintetizată şi de flora intestinală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este o vitamina liposolubilă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Cu variante de răspuns Despre Vitamina B₉ se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sursele principale sunt de origine vegetală: spanac, broccoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Intervine în sinteza purinelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se recomandă suplimentarea la femeile în perioada fertilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nu se degradează prin preparare termică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Face parte dintre vitaminele liposolubile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Cu variante de răspuns Semnele clinice întâlnite în anemia prin deficit de acid folic sunt reprezentate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Diaree",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anorexie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Glosită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Scădere ponderală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Creștere ponderală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Cu variante de răspuns Despre Vitamina B₁₂ se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Are rol în producerea acizilor nucleici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Sursele alimentare sunt de origine animală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se găseşte doar în produsele de origine vegetală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Deficitul duce la anemie megaloblastică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Tulburările neurologice asociate deficitului pot fi ireversibile",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Cu variante de răspuns Surse importante de vitamina B₁₂ se găsesc în următoarele alimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Brânză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Salată verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fasole boabe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ouă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Cu variante de răspuns Despre Fier se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este un macroelement",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Necesarul zilnic pentru un adult constituie 14 mg",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Prezenţa acidului ascorbic scade absorbţia fierului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Deficitul de fier este unul dintre deficitele nutriţionale majore identificate de OMS",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. La adulți, necesarul de fier este mai mare la femei, înainte de menopauză, decât la bărbați",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Cu variante de răspuns Despre Fier se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Necesarul zilnic crește în sarcină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fierul intervine în sinteza hemului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nu intră în componența mioglobinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sursele alimentare mai valoroase sunt citricele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fierul este component al ciancobalaminei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Cu variante de răspuns Surse alimentare importante de fier sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Grăsimile vegetale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lapte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ficat de vită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Spanac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Mierea de albine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Cu variante de răspuns Absorbția fierului este potențată de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina B₁",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B₆",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina D",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Cu variante de răspuns Factorii care modifică absorbția fierului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Prezența acidului ascorbic (vitamina C) crește absorbția fierului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezența acidului ascorbic (vitamina C) scade absorbția fierului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul clorhidric din sucul gastric favorizează absorbția fierului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ceaiul, cafeaua diminuiază absorbția fierului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbția fierului alimentar nu este influențată de nici un factor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Cu variante de răspuns Efectele secundare gastrointestinale determinate de administrarea orală a preparatelor de fier sunt reprezentate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Greaţa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Discomfort abdominal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Constipaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amețeli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vomă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Cu variante de răspuns Necesarul de fier al organismului este crescut în următoarele situații:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sarcină și alăptare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Obezitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Pancreatită cronică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Perioadele de creștere rapidă la copii și adolescenți",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Dislipidemii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Cu variante de răspuns Despre Fluor se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se găsește în numeroase enzime",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Are rol în dezvoltarea smalţului dentar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Este un macroelement",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cea mai importantă sursă este apa de băut",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Are efect anticariogen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Cu variante de răspuns Despre Fosfor se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Absorbția este diminuată de prezența antacidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezența lipidelor crește absorbţia lui",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Component major al țesutului osos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Frecvent se instalează deficiența de fosfor în organism",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Excesul de fosfor poate duce la calcificări în țesuturile moi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Cu variante de răspuns Despre Iod se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Necesar pentru sinteza hormonilor tiroidieni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Necesarul creşte în sarcină şi alăptare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Surse bune: peşte, lactate, nuci",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Deficitul de iod este extrem de rar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sursa alimentară principală este sarea iodată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Cu variante de răspuns Despre Magneziu se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Principalul anion intracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Are rol de cofactor enzimatic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Surse bune: legume verzi, seminţe de floarea-soarelui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Excesul nu provoacă reacții adverse",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Intervine în reglarea excitabilității neuromusculare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Cu variante de răspuns Rolurile în organism ale magneziului sunt următoarele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Facilitează asimilarea fierului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acțiune calmantă prin inhibiția eliberării de neurotransmițatori excitători",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Facilitează reglarea glicemiei și eliberarea de insulină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Manifestă efect diuretic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Funcționarea sistemului cardiovascular",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Cu variante de răspuns Alimente bogate în magneziu sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Migdale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pâine albă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Carne de porc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Pâine integrală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Leguminoase",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 66,
+    "question": "Cu variante de răspuns Alimente bogate în magneziu sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spanac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pâine albă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Carne de porc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Pâine integrală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Leguminoase",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 67,
+    "question": "Cu variante de răspuns Despre Mangan se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este un micronutrient esenţial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este cofactor în metaloenzime",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sursa principală este laptele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Este principalul anion extracelular",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Intervine în coagularea sângelui",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 68,
+    "question": "Cu variante de răspuns Despre Potasiu se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este principalul cation intracelular",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Excesul poate determina crampe musculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Atât deficitul, cât şi excesul duc la modificări electrocardiografice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Necesarul la adulţi este de 4,7 g/zi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Surse bune de potasiu sunt banane, carnea și laptele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 69,
+    "question": "Cu variante de răspuns Despre Zinc se poate afirma că:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nu este un oligoelement esenţial",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Intervine în procesul de învăţare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Deficitul se întâlnește în dermatita seboreică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este parte componentă a numeroase enzime",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se găsește în carne, leguminoase",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 70,
+    "question": "Cu variante de răspuns Alimentele ce au un impact negativ asupra absorbției mineralelor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ceaiul negru, cafeua scad absorbția fierului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Legumele crucifere cresc absorbția iodului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Laptele scade absorbția calciului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lecitinele din leguminoase scad absorbția zincului, fierului, fosforului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Legumele cu frunze verzi scad absorbția calciului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 71,
+    "question": "Cu variante de răspuns Dintre vitaminele hidrosolubile din produsele alimentare fac parte:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Retinol, alfa-tocoferol, filochinona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Biotina, glutamina, niacina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tiamina, piridoxina, ciancobolamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidul folic, biotina, acidul pantotenic, caroteni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitaminele A, D, E, K",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 72,
+    "question": "Cu variante de răspuns Afirmații adevărate referitor la vitaminele hidrosolubile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sunt compuși ușor solubili în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Degradează în cursul operațiunilor de prelucrare termică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Străbat ușor membranele lipidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nu se cumulează în organism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sunt transportate prin sistemul limfatic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 25,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 73,
+    "question": "Cu variante de răspuns Factorii de care depinde necesarul de vitamine sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vârsta",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dieta",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Condițiile economice a persoanei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Valoarea metabolismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Preferințele alimentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 74,
+    "question": "Cu variante de răspuns Principalii factori ce influenţează valoarea metabolismului bazal sunt reprezentaţi de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Masa și compoziția corporală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vârsta",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Statusul hormonal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sexul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Consumarea suplimentelor alimentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 75,
+    "question": "Cu variante de răspuns Selectați factorii de care depinde fixarea calciului în oase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vitamina D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Raze solare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamine hidrosolubile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fibre alimentare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. ...",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 26,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 76,
+    "question": "Fără variante de răspuns Prin arderea unui gram de glucide se eliberează cantitatea de energie, egală cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4,1 kcal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 77,
+    "question": "Fără variante de răspuns Prin arderea unui gram de proteine se eliberează cantitatea de energie, egală cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4,3 kcal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 78,
+    "question": "Fără variante de răspuns Care sunt principalele surse pentru aportul vitaminei C:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Legume verzi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 27,
+    "warnings": [],
+    "question_images": []
+  }
+]

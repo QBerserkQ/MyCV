@@ -1,0 +1,880 @@
+[
+  {
+    "id": 1,
+    "question": "Numiți solventul miscibil cu apa:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Uleiul de piersic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Uleiul de măsline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Uleiul de floarea soarelui",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de ricin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Numiți solvenții miscibili cu apa:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcoolul etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Uleiul de măsline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Uleiul de floarea soarelui",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uleiul de ricin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicerina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Numiți solvenții nemiscibili cu apa:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcoolul etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Propilenglicolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Uleiul de piersic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de ricin",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Numiți solvenții nemiscibili cu apa:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcoolul etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Propilenglicolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicerolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uleiul de ricin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de floarea-soarelui",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Numiti solventul nemiscibil cu apa:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Uleiul de măsline",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Uleiul de floarea soarelui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicerolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Uleiul de ricin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ulei de vaselină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Indicați ce prezintă alcoolul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solvent neapos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solvent apos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lichid volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lichid fără miros",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lichid cu gust stringent",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Numiți substanțele medicamentoase solubile în alcool:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Camforă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulf",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Numiți substanțele medicamentoase ce se dizolvă în alcool:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cloramfenicol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid salicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Camfora",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Numiți substanțele medicamentoase care se dizolvă în alcool etilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Bromura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Camfora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mentolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cloramfenicolul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați condițiile de păstrare a alcoolului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În ambalaj ermetic închis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Departe de flacără",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. La temperatura camerei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În locuri răcoroase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. În flacoane întunecate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Alegeți pentru care substanțe active alcoolul etilic se folosește ca solvent:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Barbital de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iod",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cloramfenicol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Enumărați proprietățile eterului medicinal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lichid incolor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lichid neinflamabil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lichid transparent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lichid volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lichid inflamabil",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Numiți lichidul volatil care se folosește ca solvent la prepararea formelor farmaceutice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Polietilenoxidul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glicerolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcoolul etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de floarea soarelui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Enumerați lichidele nevolatile care se folosesc la prepararea formelor farmaceutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glicerolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cloroformul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcoolul etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Siropul de zahăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiul de floarea soarelui",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Enumărați substanțele medicamentoase care se prescriu sub formă de soluții glicerolice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Tetraborat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzocaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de procaină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Enumerați soluțiile care se prepară direct în flaconul de livrare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Apoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcoolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Uleioase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentrate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicați care soluții se obțin după masă, la care în calitate de mediu de dispersie este:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glicerină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ulei de floarea soarelui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ulei de măsline",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ulei de vaselină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Apa de mentă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Numiți concentrațiile soluţiei de acid clorhidric diluat folosit la prepararea formelor farmaceutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 8,3%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 9,5 – 10,2%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 24,8 – 25,2%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 0,83% (1:10)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 2,7 – 3,3%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați cum se prepară forma medicamentoasă cu următoarea componenţă: Rp.: Sol. Formalini 3% – 100 ml D.S.: Extern, pentru prelucrarea mâinilor.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În flaconul de eliberare se măsoară 3 ml formalină, apoi se adaugă 97 ml apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. În flaconul de eliberare se măsoară 97 ml apă purificată, apoi se adaugă 3 ml de formalină standardă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. În flaconul de eliberare se măsoară 88 ml apă purificată şi 12 ml de formalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În balon de sticlă se măsoară formalina, apoi se adaugă apă purificată, soluţia obţinută se strecoară în flaconul de eliberare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. În balon de sticlă se amestecă formalina cu apă purificată şi se transferă în flaconul de livrare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți concentrația de peroxid de hidrogen, dacă în reţetă nu este indicată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 31%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 8,2 – 8,4%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 3%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Numiți concentrația acidului clorhidric, dacă în reţetă nu este indicată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 98,8%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 37%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 8,2 – 8,4%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 30%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați dacă în reţetă nu este indicată concentraţia soluţiei de amoniac, trebuie de eliberat de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 3%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 10%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 30%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Numiți care soluţii farmacopeice standarde se diluează cu apă purificată, reieşind din conţinutul factic al subs- tanţei în preparat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluţia de subacetat bazic de aluminiu 6% – 100 ml",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Licoarea burov 8% – 100 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţia de perhidrol 3% – 100 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluţia de formaldehidă 10% – 100 ml",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţia de amoniac 5% – 100 ml",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicați cum se eliberează soluțiile, dacă în reţetă nu este indicată concentraţia acestora:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid clorhidric de 8,3%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Peroxid de hidrogen de 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid clorhidric de 0,83%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formaldehida de 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Peroxid de hidrogen de 3%",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați ce prezintă Liquoarea Burov:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acetat de kaliu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acetat de plumb",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q25_option2.png"
+      },
+      {
+        "text": "C. Acetat de aluminiu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alăuni",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

@@ -1,0 +1,2242 @@
+[
+  {
+    "id": 1,
+    "question": "Numiți factorul de care depinde gradul de fragmentare a produsului vegetal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Structura anatomo-histologică a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gradul de umectare a produsului vegetal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Raportul dintre produsul vegetal şi apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Natura principiilor active din produsul vegetal medicamentos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Regimul de temperatură în timpul extracţiei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Numiți de ce factori va depinde regimul de extracție la prepararea infuziilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Raportul dintre produs vegetal şi extragent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezenţa în farmacii a soluţiilor concentrate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Structura histologică a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gradul de fragmentare a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Natura fizico-chimică a principiilor active",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Enumărați factorii ce influenţează asupra calităţii extracţiei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gradul de mărunţire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Viscozitatea extragentului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Temperatura mediului ambiant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Calitatea produsului vegetal medicamentos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. pH-ul mediului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Enumăraţi factorii ce influenţează asupra extracţiei principiilor active din produsele vegetale medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Diferența de concentrații",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Temperatura mediului ambiant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Natura extragentului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Durata infuzării",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. pH-ul mediului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Numiți factorii ce favorizează o extracţie deplină a principiilor active din produsele vegetale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Folosirea extractelor standardizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Raportul dintre produs vegetal şi extragent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ordinea de adăugare a ingredienţilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Regimul de extracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de extracție",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Numiți factorii care influențează extracţia deplină a principiilor active din produse vegetale medicamentose:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Volumul extragentului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ordinea de adăugare a ingredienţilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Regimul de extracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gradul de fragmentare a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Regimul de temperatură",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Enumărați factorii de care depinde regimul de extracţie la prepararea infuziilor și decocturilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gradul de fragmentare a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Natura fizico-chimică a principiilor active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Viscozitatea mediului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Structura histologică a produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Conținutul principiilor active în produsul vegetal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Numiți etapele de bază a procesului de extracţie la prepararea soluțiilor extractive:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Schimbul de masă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Umectarea produsului vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea extracţiei primare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dializa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Desorbţia",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați procesele fizico-chimice care au loc în timpul extracției la prepararea soluțiilor extractive apoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Difuzia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Umectarea produsului vegetal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Desorbţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dizolvarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Dializa",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați ce se ia în considerație la determinarea volumului de apă purificată la prepararea soluțiilor extractive apoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Coeficientul de consum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Coeficientul de îmbibare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Factorul de dislocuire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Coeficientul de mărire a volumului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Coeficientul indirect de mărire a volumului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Indicați din ce produse vegetale se permite de preparat soluţie extractivă apoasă, folosind extract standardizat uscat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de linte lanceolată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină de nalbă mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Scoarţă de cruşin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de salvie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați la prepararea soluţiilor extractive apoase cu folosirea extractelor standardizate fluide, ultimele se vor adăuga la mixtură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În primul rând",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. În ultimul rând",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Până la lichidele cu concentraţia alcoolului mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. După lichidele cu concentraţia alcoolului mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Înainte de adăugarea adonizidei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicați particularităţile procesului de preparare a infuziei din extract standardizat fluid (1:2):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Extract standardizat fluid se ia în volum egal cu masa produsului vegetal prescris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Extractul standardizat fluid se va adăuga la soluţia apoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nu folosesc soluţii concentrate a altor substanţe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. După adăugarea extractului standardizat fluid, mixtura nu se filtrează",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Extractul standardizat fluid se va lua de 2 ori mai mult, decât cantitatea de produs vegetal prescrisă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicați acțiunile farmacistului la folosirea produsului vegetal nestandard, cu conținutul mărit de principii acti- ve:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se măreşte cantitatea produsului vegetal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se micşorează cantitatea de produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Produsul vegetal se întoarce distribuitorului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se petrece standardizarea produsului vegetal în farmacie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se expediază în laboratorul analitic de control",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați acțiunile farmacistului la folosirea produsului vegetal nestandard, cu conținutul scăzut de principii acti- ve:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. La prepararea soluţiei extractive apoase se măreşte cantitatea produsului vegetal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La prepararea soluţiei apoase se micşorează cantitatea produsului vegetal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Produsul vegetal nu se foloseşte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se petrece standardizarea în farmacie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se expediază la laboratorul analitic de control",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Numiţi produsele vegetale ce conţin uleiuri volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rădăcină şi rizomi de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de salvie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de tei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Flori de muşeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Numiţi produsele vegetale ce conţin uleiuri volatile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Flori de tei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Flori de muşeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Flori de lăcrămioară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină de scara domnului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Indicați care produs vegetal medicamentos conține uleiuri volatile:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Coada-calului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lăcrămioara",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. In",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nalba-mare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Numiți din ce produse vegetale se prepară infuziile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de strugurii-ursului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rădăcină şi rizomi de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Părţi aeriene de talpa-gâştei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Scoarţă de cruşin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de mentă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți din ce produse vegetale medicamentoase se prepară infuziile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Părţi aeriene de talpa-gâştei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Scoarţă de cruşin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de mentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Flori de muşeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină de scara domnului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Numiți din care produse vegetale se obține infuzie, infuzată la baia de apă fierbândă timp de 15 minute şi răcire de 45 minute:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Flori de muşeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină şi rizomi de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de nalbă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Flori de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați din ce produse vegetale se poate obţine o soluţie extractivă apoasă pe calea infuzării pe baia de apă fier- bândă 15 minute şi răcire 45 minute:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Flori de tei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină şi rizomi de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de nalbă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de mentă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați din ce produse vegetale se poate obţine o soluţie extractivă apoasă pe calea infuzării pe baia de apă fier- bândă 15 minute şi răcire 45 minute:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rădăcină de nalbă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de mentă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarță de crușin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Numiți care va fi regimul de extracţie la prepararea soluţiei extractive apoase din produs vegetal de rădăcină şi rizomi de odolean:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Încălzirea pe baia de apă 30 minute, răcire artificială",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Încălzirea pe baia de apă clocotindă 15 minute, răcire 45 minute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Infuzarea pe baia de apă 30 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Infuzarea pe baia de apă 30 minute, răcirea 10 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Asigurarea descompunerii principiilor active",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați timpul de infuzare și răcire a soluției extractive apoase după prescripția: Rp.: Barbitali natrii 2,0 Infusi herbae Leonuri ex 6,0 – 100 ml Kalii bromidi 6,0 Tincturae Convallariae Tincturae Valerianae aa 5 ml M.D.S. Câte o lingură de masă de 3 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 15 minute şi 45 minute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 45 minute şi 15 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 20 minute şi 30 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 30 minute şi 25 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 10 minute şi 45 minute",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați în ce mod a fost adăugată bromura de sodiu la soluția extractivă apoasă, preparată din produs vegetal medicamentos: Rp.: Inf. herbae Adonidis vernalis ex 6,0 – 200 ml Natrii bromidi 6,0 M.D.S. Câte o lingură de masă de 3 ori în zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sub formă de soluţie concentrată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. În stare uscată, dizolvând-o în paharul de infuzare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În stare uscată, dizolvând-o în infuzia gata preparată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Triturată în mojar, se adaugă la infuzia finită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sub formă de soluţie concentrată, se adaugă în paharul de infuzare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați din ce produs vegetal se prepară soluție extractivă apoasă care se infuzează la temperatura camerei în decurs de 30 minute și se strecoară fără stoarcere:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Frunze de strugurii-ursului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rădăcină de poligală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rizomi de răculeț",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină de nalbă mare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați din ce produs vegetal medicamentos se prepară soluție extracţivă apoasă la temperatura camerei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Flori de tei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină de nalbă mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Flori de muşeţel",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați din ce produs vegetal medicamentos se prepară soluție extracţivă apoasă la temperatura camerei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rădăcină de nalbă mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de muşeţel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarță de crușin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați care este particularitatea preparării infuziei de nalbă-mare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se infuzează 30 minute, se răceşte 10 minute, se filtrează",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se infuzează pe baia de apă fierbândă 10 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se stoarce produsul vegetal după infuzare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se infuzează 30 minute, se strecoară fără stoarcere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se infuzează la temperatura camerei timp 30 minute şi se strecoară fără stoarcerea rezidiului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Care este particularitatea de extragere a principiilor active din părţi aeriene de ruşcuţă de primăvară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se extrage în mediu neutru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se extrage în mediu slab bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se extrage în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se extrage în mediu slab acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se extrage în mediu acid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Indicați care este particularitatea de extragere a principiilor active din flori de mușețel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se extrage în mediu neutru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se extrage în mediu slab bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se extrage în mediu bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se extrage în mediu slab acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se extrage în mediu acid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Numiți ce principii active se extrag din flori de mușețel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Substanțe tanante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Saponozide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicozide cardiotonice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mucilagii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ulei volatil",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Indicați timpul infuzării soluțiilor extractive apoase cu menţiunea “ Cito”:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 10 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 15 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 25 minute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 30 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 40 minute",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați la prepararea soluţiei extractive apoase cu menţiunea “Cito” infuzarea are loc:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 25 minute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 15 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 45 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 30 minute",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 40 minute",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Numiți în ce raport se prepară infuzia din părţi aeriene de ruşcuţă de primăvară fără indicarea concentraţiei ace- steia în rețetă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:400",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:30",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Numiți în ce raport se prepară infuzia din părţi aeriene de ruşcuţă de primăvară fără indicarea concentraţiei ace- steia în rețetă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:400",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:30",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:1",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Numiți în ce raport se prepară infuzia din rizomi cu rădăcină de odolean fără indicarea concentraţiei acesteia în rețetă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:30",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:400",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați în ce raport se prepară infuzia din flori de lăcrămioară fără indicarea concentraţiei acesteia în rețetă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:100",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:30",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:400",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Indicați pentru care produs vegetal se prepară soluţia extractivă apoasă 1:400, în lipsa indicațiilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Flori de muşeţel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Flori de tei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcini cu rizomi de odolean",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de degeţel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Numiți ce este similar pentru extracţiile apoase din flori de lăcrămioară, rădăcină şi rizomi de odolean, părţi ae- riene de ruşcuţă de primăvară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Prepararea infuziei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prepararea decoctului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Evidenţa produsului vegetal standard",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Prepararea în raport 1:30",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Prepararea în raport 1:10",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Numiți pentru prepararea cărei forme medicamentoase nu se va lua în consideraţie coeficientul de îmbibare a produsului vegetal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Decocti radicis Glycyrrhizae 6,0 – 200 ml Natrii hydrocarbonatis 12,0 Elixiris pectoralis 5 ml M.D.S. Intern, câte 1 lingură de masă de 3 ori în zi după masă.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Inf. folii Digitalis ex. 0,6 – 200 ml Camphorae 3,0 Natrii bromidi 2,0 T-rae Valerianae 5 ml M.D.S. Intern, câte 1 lingură de masă de 3 ori în zi după masă.",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Codeini phosphatis 0,12 Infusi herbae Thermopsidis 200 ml Elixiris pectoralis 20 ml M.D.S. Intern, câte 1 lingură de masă de 3 ori în zi după masă.",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Infusi rhizomatis cum radicibus Althaeae 100 ml Natrii hydrocarbonatis Natrii benzoatis aa 2,0 Sirupi sacchari 10 ml M.D.S. Intern, câte 1 lingură de desert de 3 ori în zi.",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Infusi flores Chamomilae 100 ml M.D.S. Pentru gargare.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Numiți produsele vegetale cu conținut de heterozide cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de degețel",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Părți aeriene de rușcuță de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de scara-domnulu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Numiți produsele vegetale cu conținut de heterozide cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de scara domnului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rizomi de răculeţ",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Numiţi produsele vegetale cu conţinut de heterozide cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Seminţe de gutui",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de lăcrămioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de scara domnului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarță de stejar",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Numiți conținutul standard de UAB pentru produsele vegetale cu conținut de heterozide cardiotonice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 30 – 40 UAB",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 15 – 45 UAB",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 25 – 35 UAB",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 40 – 45 UAB",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 50 – 66 UAB",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Indicați care produs vegetal medicamentos conține mucilagii:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Lăcrămioara",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mușețelul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Odoleana",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nalbă mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Stejarul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Enumăraţi produsele vegetale, folosite la prepararea muсilagiilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rădăcină de nalbă mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Seminţe de in",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de linte lanceolată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Seminţe de gutui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Seminţe de dovleac",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Numiți particularitățile produselor vegetale din care se prepară decocturile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu structura histologică compactă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu conţinut de substanţe termostabile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu conţinut de substanţe termolabile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu conţinut de substanţe nevolatile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu conținut de substanțe volatile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicați din ce produse vegetale se prepară decocturile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de strugurii-ursului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină şi rizom de odolean",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de poligală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Flori de lăcrămioară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Numiți din ce produse vegetale medicamentoase se prepară decocturile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Părţi aeriene de talpa-gâştei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Scoarţă de cruşin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Flori de muşeţel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină de scara domnului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Numiți produsele vegetale medicamentoase, ce conțin substanțe tanante care se vor folosi la prepararea decoc- turilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scoarţa de stejar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de mentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rizomi de coada-racului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Flori de mușețel",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Numiți produsele vegetale medicamentoase, ce conțin substanțe tanante care se vor folosi la prepararea decoc- turilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Frunze de urzică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rizomi de coada racului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Flori de tei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarță de stejar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Numiți produsele vegetale medicamentoase, ce conțin substanțe tanante care se vor folosi la prepararea decoc- turilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scoarța de stejar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de strugurii-ursului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rizomi de coada-racului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de poligală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Indicați din ce produse vegetale se prepară decoct, infuzând pe baia de apă fierbândă 30 minute şi strecurând imediat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rădăcina şi rizom de revent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Scoarţă de cruşin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină de lemn dulce",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină de nalbă-mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină şi rizomi de odolean",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Numiți din ce produse vegetale se prepară decoct, infuzând pe baia de apă fierbândă 30 minute şi strecurând imediat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rădăcina şi rizomi de revent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Scoarţa de cruşin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcina de lemn dulce",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcina de nalbă-mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarţa de stejar",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Farmacistul a preparat decoct din scoarţă de stejar. Indicați raportul dintre produs și extragent:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1:400",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1:30",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1:10",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 1:20",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1:5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Indicați care principiu activ se va extrage în mediu bazic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alcaloizii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Saponozidele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Substanţe tanante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mucilagiile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiurile volatile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Indicați produsul vegetal cu conținut de care principii active necesită mediu bazic la preparare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alcaloizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Saponozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antraglicozide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Polizaharide de natură mucilaginoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiuri eterice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Numiţi din ce produs vegetal se prepară decoct în prezenţa hidrocarbonatului de sodiu pentru a dizolva sapono- zidele (la 10,0 produs vegetal – 1,0 hidrocarbonat de sodiu):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Scoarţă de stejar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rădăcină de nalbă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rădăcină de scara domnului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Frunze de siminichie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rădăcină şi rizomi de odolean",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Indicați ce proces mărește extragerea alcaloizilor din produs vegetal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidularea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea mediului bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Folosirea apei purificate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Saturarea cu bioxid de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Adăugarea alcoolului etilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Numiți ce proces mărește extragerea alcaloizilor din produsul vegetal medicamentos:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alcalinizarea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidularea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Adăugarea glicerinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Adăugarea alcoolului etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Adăugarea clorurii de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Numiți la care produs vegetal pentru o extragere mai eficientă a principiilor acive se adaugă acid clorhidric:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Părţi aeriene de ruşcuţă de primăvară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Frunze de strugurii-ursului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Părţi aeriene de rostopască",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rădăcină şi rizomi de revent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scoarţă de cruşin",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Indicați pentru a evita trecerea în soluţia extractivă a substanţelor răşinoase care acţionează nefast asupra orga- nismului, pentru care produs vegetal medicamentos este necesară o răcire deplină, la prepararea decoctului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rădăcină de scara domnului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rădăcină de lemn dulce",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Frunze de strugurii-ursului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Rizomi de răculeţ",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Frunze de siminichie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  }
+]

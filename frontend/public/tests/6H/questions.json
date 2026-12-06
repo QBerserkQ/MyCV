@@ -1,0 +1,2183 @@
+[
+  {
+    "id": 1,
+    "question": "Farmacognozie (Examen – Tioheterozide, Heterozide Cianogenetice și Cardiotonice, Partea Generală) Indicaţi clasificarea heterozidelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Heterozide senevolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cianogenetice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cardiotonice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide aromatice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Indicaţi ce proprietăţi farmacologice posedă heterozidele senevolice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rubifiante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fungicide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bacteriostatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Citostatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxative",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Indicaţi speciile de muștar de la care se utilizează semințele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Brassica cyanus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brassica juncea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinapis juncea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Brassica nigra",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Brassica alba",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Indicaţi tioheterozida ce se conţine în semințele de muștar:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sambunigrozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amigdalozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinigrozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonitoxozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectați ce acțiuni posedă produsul vegetal de la Sinapis juncea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diuretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adaptogenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Revulsivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rubefiantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galactogogă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Menționați în ce patologii se recomandă produsul obținut din semințele de muștar (Sinapis farina):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Vitiligo",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronșite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stări de răceală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constipații",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Traheite",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Numiți preparatele medicamentoase obținute din semințe de muștar:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Charta sinapisata, emplastru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatosid, comprimate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Efcamon, unguent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis, comprimate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sinapis farina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați denumirea latină a speciei de soc:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Sinapis juncea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sambucus alba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sambucus nigra",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinapis nigra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sanguisorba officinalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Selectați ce acțiuni posedă produsul vegetal Sambuci flos:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diuretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sudorifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fotosensibilizantă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați denumirile latine pentru migdale-dulci:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Amygdalus communis var. dulcis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Padus avium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Prunus amygdalus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prunus padus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amygdalus globulus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Indicaţi heterozidele cianogenetice ce se conţin în semințele de migdale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Prunazozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erizimozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amigdalozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adonitoxozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați ce acțiuni posedă Aqua Amygdalarum amararum:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hemostatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronholitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Expectorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antitusivă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicaţi heterozidele cianogenetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Convalozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Strofantozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amigdalozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Prunazozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sambunigrozida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicaţi produsele vegetale ce conţin heterozide cianogenetice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adonidis vernalis herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convallariae herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sambuci flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hippocastani flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amygdalarum semen",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Molecula heterozidelor cardiotonice este formată din:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Aglicon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Partea volatilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Partea glucidică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Partea condensată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Partea azotată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați agliconul heterozidelor cardiotonice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Derivaţi ai antrachinonei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai ciclopentanperhidrofenantrenei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai perhidrofenantrenei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai ciclopentanantrachinonei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţi ai ciclohexanului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicați cum se clasifică heterozidele cardiotonice, în funcţie de natura radicalului din poziţia 10:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Subgrupul degeţelului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul lăcrămioarei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul helebrigenolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul strofantului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul rușcuței",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați clasificarea heterozidelor cardiotonice, în dependență de caracterul acțiunii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Subgrupul degeţelului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul lăcrămioarei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul periplocăi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul strofantului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Subgrupul rușcuței",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați compușii chimici din subgrupul degețelului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Purpureaheterozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucoconvalozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Indicați compușii chimici din subgrupul degețelului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Purpureaheterozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucoconvalozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Indicați compușii chimici din subgrupul strofantului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Purpureaheterozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida B",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonitoxozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convalotoxozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erizimozida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicaţi heterozidele cardiotonice, la baza cărora stă agliconul K-strofantigenolul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Convalozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erizimozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adonitoxozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "K-strofantozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cariofilena",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați proprietățile fizico-chimice a heterozidelor cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanțe cristaline",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe incolore sau albe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe cu gust amar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Posedă fluorescență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La t 210℃ sublimează",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați formula de structură a ciclopentanperhidrofenantrenei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "3",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "4",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "5",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": [
+      "images/q24_prompt_1.png"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Numiți radicalii ce se găsesc la nucleul steroidic al heterozidelor cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gruparea metilică în poziția C₁₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gruparea hidroxilică în poziția C₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gruparea hidroxilică în poziția C₁₄",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lactona nesaturată (pentaatomică sau hexatomică) în poziția C₁₇",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lactona nesaturată (pentaatomică sau hexatomică) în poziția C₁₀",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați solvenţii cu care se extrag heterozidele cardiotonice din produsele vegetale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cloroform 70-80%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Etanol 70-80%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acid acetic diluat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid sulfuric 2%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metanol 70-80%",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați la ce temperaturi optimale se usucă produsele vegetale cu conţinut de heterozide cardiotonice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "140 – 150℃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "50 – 60℃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "30 – 35℃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "25 – 30℃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "18 – 22℃",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectați reacția pentru identificarea părții glucidice a heterozidelor cardiotonice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Legal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Libermann-Bourchard",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosenheim",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Keller-Killiani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Baljet",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Selectați reacțiile pentru identificarea inelului lactonic nesaturat al heterozidelor cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Keller-Killiani",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Libermann-Bourchard",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Baljet",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Legal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rosenheim",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectați reacțiile pentru identificarea nucleului steroidic al heterozidelor cardiotonice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Libermann-Bourchard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Keller-Killiani",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Baljet",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Legal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosenheim",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați produsele vegetale care se administrează în pauze digitalice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adonidis vernalis herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis purpureae folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convallariae herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthi semen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convolvuli herba",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Marcați denumirea latină a degețelului-roșu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Dygytalis grandiflora",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis purpurea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis feruginea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis roseus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dygytalis purpureum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați din ce familie face parte Digitalis purpurea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Primulaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polemoniaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Polygonaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scrophulariaceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Indicați organul utilizat ca produs vegetal de la degețelul-roșu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Alabastra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rhizoma",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Selectați ce prezintă produsul vegetal de degețel-purpuriu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze bazilare din I an de vegetaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Părți aeriene recoltate în faza butonizării",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze tulpinale din anul II de vegetaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lăstari vegetativi fără flori",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rizomi împreună cu resturi de pețioli",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Indicați heterozidele cardiotonice din frunzele de degețel purpuriu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Purpureaheterozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purpureatoxozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purpureatoxozida B",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucogitaloxozida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Selectaţi produsul vegetal, planta producătoare și familia pentru degeţelul-lânos:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Digitalis lanatae folium, Digitalis lanata, Scrophulariaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis ferrugineae folium, Digitalis ferruginea, Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis grandiflorae folium, Digitalis grandiflora, Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis lanata folium, Digitalis lanata, Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis ciliatae folium, Digitalis ciliata, Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Indicați heterozidele cardiotonice genuine din degețelul-lânos:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lanatozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida SD",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Identificați preparatele medicamentoase din Digitalis lanatae folium:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celanid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucaltin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digoxin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanicor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozid",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectați agliconii comuni pentru heterozidele cardiotonice, izolate din frunzele de degeţel-roşu şi din frunze de degeţel-lânos:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Digitoxigenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Digoxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitoxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gitaloxigenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gitoxigenol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicați heterozidele agliconul cărora este prezentat în imagine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lanatozida A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "K-strofantozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Primverozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida A",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": [
+      "images/q41_prompt_1.png"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Indicați din ce familie face parte strofantul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Anacardiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Araliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apocynaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Araceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Indicați produsul vegetal pentru strofant:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Semen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Selectați specii din genul Strophanthus:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Strophanthus kombe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthus gratus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthus nipponicus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthus hispidus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthus caucasicus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Selectați dinumirea compusului chimic prezentat în imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "K-strofantigenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "K-strofantozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "K-strofantozida-β",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ouabaigenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cimarozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q45_prompt_1.png"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Numiți preparate medicamentoase obţinute din strofant:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Saparal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Strofantin K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Solutan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Celanid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Strophantină acetat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați denumirea latină a speciei rușcuță-de-primăvară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Vernalis officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonys autumnale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonys viminalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonis vernalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adonis veris",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați din ce familie face parte rușcuță-de-primăvară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Apocynaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eleagnaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ranunculaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rhamnaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Indicați organul utilizat ca produs vegetal de la rușcuță-de-primăvară:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Alabastra",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rhizoma",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Herba",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Numiți principalele heterozide cardiotonice din rușcuță-de-primăvară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Digitoxozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cimarozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erizimina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convalozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonitoxozida",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Selectați preparate medicamentoase din rușcuță-de-primăvară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Celanidum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonis-Brom, comprimate filmate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adonisidum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cardiovalenum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Extractum Adonidis herba",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Selectaţi denumirea latină a lăcrămioarei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Convallaria majalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Chelidonium majalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convallaria majoris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convallaria vernalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Chelidonium majus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Numiți principalele heterozide cardiotonice care se conțin în lăcrămioară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Convalotanină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Convalotoxol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glucoconvalozidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convalozidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convalotoxozidă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Selectați caracterele microscopice pentru frunzele de lăcrămioară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rafide de oxalat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cristale aciculare de oxalat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stomate, înconjurate de 2 celule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stomate, înconjurate de 4 celule",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri în formă de furtun şi în formă de vezică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Selectați preparate medicamentoase obținute din lăcrămioară:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lanatozidum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tinctura Convallariae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Corgliconum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convaflavinum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Celanidum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Selectați plantele medicinale ce potentează acțiunea sedativă a lăcrămioarei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pătlagina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Odoleanul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Talpa-gâștei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Măselărița",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urzica",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Selectați denumirea latină pentru mixandre-sălbatice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Verbascum thapsiforme",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mixandrum officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Erysimum diffusum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Melilotus officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eryngium planum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Indicați din ce familie fac parte mixandrele-sălbatice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Apocynaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eleagnaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Brassicaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rhamnaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scrophulariaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Selectați heterozidele cardiotonice principale din mixandre-sălbatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mixandrozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Erizimina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Erizimozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sferozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Esculozida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Numiţi heterozida cardiotonică prezentată în imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Erizimina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lanatozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Purpureaheterozida A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Dioscina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q60_prompt_1.png"
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Selectați componentele preparatului farmaceutic Cardiovalenum:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Suc din mixandre",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Adonizidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tinctură de odolean",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tinctură de strigoaie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Extract de păducel",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q61_option5.png"
+      }
+    ],
+    "source_page": 22,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectați plante cu сonținut de heterozide cardiotonice din flora spontană a Republicii Moldova:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Digitalis purpurea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Digitalis lanata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Convallaria majalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophantus Kombe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Adonis vernalis",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  }
+]

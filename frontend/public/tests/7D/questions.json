@@ -1,0 +1,1851 @@
+[
+  {
+    "id": 1,
+    "question": "Selectați substanţa medicamentoasă cu următoarea formulă de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ibuprofen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mefenaminat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Diclofenac sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+      "images/q1_prompt_2.png"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Potrivit clasificării chimice a antiinflamatoarelor nesteroidiene, ibuprofenul este derivat de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. p-aminofenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxicam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid aril-propionic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+      "images/q2_prompt_1.png"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Selectați produsul inițial de sinteză a ibuprofenului prin metoda Friedel Craft:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Izo-butilbenzen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Toluen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ninhidrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid salicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": [
+      "images/q3_prompt_1.png"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Selectați metoda de dozare a ibuprofenului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică în mediu hidro-alcoolic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": [
+      "images/q4_prompt_1.png"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Selectați particularitățile ibuprofenului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solubilitate bună în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacție pozitivă cu nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Grupa carboxilică în structură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acțiune antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acțiune antihipertensivă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": [
+      "images/q5_prompt_1.png"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Indicaţi acţiunile farmacologice ale ibuprofenului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Analgezică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antihistaminică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiulceroasă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Selectați substanţa medicamentoasă cu următoarea formulă de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Salicilat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid mefenamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Diclofenac sodic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q7_prompt_1.png"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Potrivit clasificării chimice a antiinflamatoarelor nesteroidiene, diclofenacul sodic este derivat de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid arilacetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxicam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfuric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q8_prompt_1.png"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Precizați grupele funcționale din structura diclofenacului sodic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clor legat covalent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxil fenolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Benzen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică aromatică secundară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică aromatică primară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": [
+      "images/q9_prompt_1.png"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Selectați metoda de dozare a diclofenacului sodic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Neutralizarea în mediu anhidru cu solvenți protogeni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": [
+      "images/q10_prompt_1.png"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Selectați particularitățile diclofenacului sodic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pulbere cristalină albă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solubilitate mare în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Reacție pozitivă cu nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Grupa aminică aromatică primară în structură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acțiune antiinflamatoare, antireumatică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": [
+      "images/q11_prompt_1.png"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Selectați substanţa medicamentoasă ce posedă formula de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Salicilat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ketoprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclofenac sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mefenaminat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": [
+      "images/q12_prompt_1.png"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Precizați acțiunile farmacologice ale salicilatului de sodiu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antireumatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiaritmică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Anestezică locală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antihistaminică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Indicați grupele funcționale prezente în structura chimică a acidului acetilsalicilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clor legat covalent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": [
+      "images/q14_prompt_1.png"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Indicați produșii chimici obținuți în urma hidrolizei bazice (cu hidroxid de sodiu) a acidului acetilsalicilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid acetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acetat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Salicilat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": [
+      "images/q15_prompt_1.png"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Acidul acetilsalicilc posedă următoarele efecte farmacologice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Analgezic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antipiretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiseptic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiinflamator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiagregant",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicaţi acţiunile farmacologice ale acidului acetilsalicilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Analgezică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiagregantă plachetară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antivirală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Precizați acțiunile farmacologice ale acidului acetilsalicilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiagregantă plachetară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Anestezică locală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiemetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Selectați substanţa medicamentoasă cu următoarea formulă de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ketoprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid mefenamic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Diclofenac sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q19_prompt_1.png"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Selectați metoda de dozare a acidului mefenamic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutralizarea în mediu anhidru cu solvenți protofili",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": [
+      "images/q20_prompt_1.png"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Selectați metoda de dozare a indometacinului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcalimetrică în mediu hidro-alcoolic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": [
+      "images/q21_prompt_1.png"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Alegeți substanța medicamentoasă ce posedă în structura chimică gruparea esterică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid acetilsalicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mefenaminat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Selectați substanța medicamentoasă care poate fi identificată prin reacția de formare a hidroxamaților de fier sau cupru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid acetilsalicilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzoat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ketoprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mefenaminat de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați substanțele medicamentoase care pot fi identificate prin reacția cu zinc-uranil-acetat:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mefenaminat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Salicilat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Diclofenac sodic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenilbutazonă (Butadion)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați reactivii ce permit identificarea grupei carboxilice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de cupru (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de cobalt (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ninhidrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfuric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Corticosteroizii sunt derivaţi de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. p-aminofenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Pregnan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxicam",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid carboxilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați corticosteroizii naturali:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dexametazon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cortizon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Betametazon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Metilprednizolon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidrocortizon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectați substanțele medicamentoase derivați de corticosteroizi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Prednizolon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Metilprednizolon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ketoprofen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați acţiunile farmacologice ale corticosteroizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antireumatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antialergică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Analgezică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați efectele farmacologice ale substanțelor medicamentoase derivați de hormoni glucocorticoizi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antireumatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antialergică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiemetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați grupa funcțională din poziţia 17 a ciclului steroidic al corticosteroizilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ciclul β-lactonic pentagonal nesaturat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. α-cetolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ceto",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Indicaţi reactivul cu ajutorul căruia pot fi deosebiți derivații corticosteroizilor între ei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid sulfuric concentrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ninhidrină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Izoniazidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicaţi reactivii folosiţi pentru identificarea grupei α-cetolice a corticosteroizilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluţia amoniacală de azotat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fehling",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sărurile de tetrazoliu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Indicaţi metodele fizico-chimice utilizate pentru analiza derivaților de corticosteroizi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spectrofotometria UV-VIS",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometria IR",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fotocolorimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cromatografia lichidă de înaltă performanță (HPLC)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Refractometria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Indicați substanța medicamentoasă ce posedă formula de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acetat de hidrocortizon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dexametazon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metilprednizolon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q35_prompt_1.png"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Indicați grupele funcționale din molecula dexametazonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fluor ionic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fluor covalent",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q36_prompt_1.png"
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Indicaţi reacțiile chimice utilizate pentru identificarea grupei ceto din poziţia 3 a dexametazonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea hidroxamaţilor de fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea fenilhidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea oglinzii de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea izonicotinilhidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea oximei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": [
+      "images/q37_prompt_1.png"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Indicaţi reactivii utilizați pentru identificarea fluorului din structura dexametazonului după mineralizare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de fier (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de bariu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alizarinat de zirconiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": [
+      "images/q38_prompt_1.png"
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Indicaţi reacţiile chimice de identificare a dexametazonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea oximei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Descompunere hidrolitică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea fenilhidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea oglinzii de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacţia cu reactivul Fehling",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": [
+      "images/q39_prompt_1.png"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Indicați efectele farmacologice ale dexametazonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antireumatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antialergică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiemetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicați grupele funcționale din molecula acetatului de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ceto în poziția 3",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q41_prompt_1.png"
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Indicaţi reacţiie chimice folosite pentru identificarea grupei esterice a acetatului de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea hidroxamaţilor de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea oximului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea hidroxamaţilor de fier",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea oglinzii de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea azocolorantului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q42_prompt_1.png"
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Indicaţi reactivii utilizați pentru identificarea grupei ceto din poziţia 3 a acetatului de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid sulfuric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluţie amoniacală de nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenilhidrazină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidrazină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ninhidrină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q43_prompt_1.png"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Selectați reacțiile chimice de identificare ale acetatului de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea fenilhidrazonei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea oximei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea hidroxamaților de fier",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea oglinzii de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea hidroxamaților de cupru",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q44_prompt_1.png"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Indicați grupele funcționale din molecula prednizolonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. α-cetolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": [
+      "images/q45_prompt_1.png"
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Indicați grupele funcționale din molecula metilprednizolonului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. α-cetolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q46_prompt_1.png"
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Indicați particularitățile structurale care contribuie la mărirea activității glucocorticoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Legătura dublă în poziția 1-2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gruparea metilică în poziția 6",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Deschiderea ciclului A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Legătura dublă în poziția 3-4",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gruparea metilică în poziția 16",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": [
+      "images/q47_prompt_1.png"
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Indicați particularitățile structurale care contribuie la mărirea activității glucocorticoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluorul în poziția 9",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fluorul în poziția 17",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Gruparea metilică în poziția 6",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Deschiderea ciclului A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Legătura dublă în poziția 1-2",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": [
+      "images/q48_prompt_1.png"
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Indicați particularitățile structurale care contribuie la mărirea activității glucocorticoide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluorul în poziția 9",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fluorul în poziția 17",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Deschiderea ciclului A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Legătura dublă în poziția 1-2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Legătura dublă în poziția 3-4",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": [
+      "images/q49_prompt_1.png"
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Indicați particularitățile structurale care contribuie la mărirea considerabilă a activității glucocorticoide a dexa- metazonului față de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluorul în poziția 9",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Legătura dublă în poziția 1-2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gruparea metilică în poziția 16",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fluorul în poziția 10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gruparea α-cetolică esterificată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q50_prompt_1.png"
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Indicați particularitățile structurale care contribuie la mărirea activității glucocorticoide a prednizolonului față de hidrocortizon:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluorul în poziția 9",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Legătura dublă în poziția 1-2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gruparea metilică în poziția 16",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gruparea metilică în poziția 17",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gruparea α-cetolică esterificată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 24,
+    "warnings": [],
+    "question_images": [
+      "images/q51_prompt_1.png"
+    ]
+  }
+]

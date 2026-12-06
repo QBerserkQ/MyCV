@@ -1,0 +1,1860 @@
+[
+  {
+    "id": 1,
+    "question": "Cu variante de răspuns Dieta sanatoasă trebuie să asigure:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Un aport energetic individualizat (în funcție de înălțime, greutate, sex, vârstă, activitate fizică)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Necesarul hidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Necesarul de aminoacizi esențiali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Necesarul de acizi grași esențiali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Necesarul de alcool",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Cu variante de răspuns Aportul de lipide, într-o dietă sănătoasă, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 50%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 15%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. <30%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 70%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Cu variante de răspuns Aportul de proteine, într-o alimentație sanatoasă, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 11-15%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 80%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sub 10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 45-65%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 30%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cu variante de răspuns Aportul de glucide, într-o alimentație sanatoasă, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 11-15%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 35%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 45-65%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 80%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Cu variante de răspuns Un adult are nevoie zilnic de un necesar maxim de apă egal cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1 L",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 0,5 L",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1,5-2 L",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 5 L",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 4 L",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Cu variante de răspuns Cea mai importantă proteină din lapte este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cazeinogenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactuloza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Colagenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Colostul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Cu variante de răspuns Care nutrienţi lipsesc în laptele de vaci:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Calciu, fosfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidraţi de carbon sub forma lactozei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fibre alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grăsimi într-o formă emulsionată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Cu variante de răspuns Glucidul cel mai important din lapte:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Gucoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Zaharoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fructoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cazeina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Cu variante de răspuns Lactoza este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Un diglucid format din 2 molecule de fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Un diglucid format din o molecula de glucoză și fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Un diglucid format din o molecula de glucoză și galactoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Un poliglucid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Un triglucid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Cu variante de răspuns Indicați compușii chimici din compoziția fructelor și legumelor ce intervin în reglarea tranzitului intestinal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Polizaharide, lipide complexe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fibre alimentare insolubile, solubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Glucoza, manoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon, glicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acizi minerali",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Cu variante de răspuns Surse ale fibrelor alimentare insolubile sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hemiceluloza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pectina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lignina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mucilagii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Cu variante de răspuns Principalii nutrienţi din cereale sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Polizaharide de tipul amidonului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acizi grași polinesaturați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fibre alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamine din complexul B",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina C",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Cu variante de răspuns Funcțiile fibrelor alimentare în organism pot fi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sursă rapidă de energie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Întârzie golirea gastrică și intestinală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Accelerează tranzitul intestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ajută la absorbția aminoacizilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Constituie un substrat favorabil pentru colon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Cu variante de răspuns Care este efectul fibrelor alimentare la nivelul tractului digestiv superior?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Stimulează dezvoltarea probioticelor din colon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cresc senzaţia de saţietate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Întârzie rata de digestie şi de absorbţie a unor nutrienţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Favorizează absorbția grăsimilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reduc absorbția glicemică postprandială",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Cu variante de răspuns Deficitul de fibre alimentare predispune la următoarele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Diabet zaharat tip 1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ateroscleroză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Constipaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cancer de colon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Boală celiacă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Cu variante de răspuns Saliva este amestecată cu alimentele și începe transformarea amidonului și a dextrinelor în:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Lactoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fructoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Maltoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Zaharoză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Galactoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Cu variante de răspuns Care dintre afirmaţiile privind metabolismul glucidelor sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Absorbţia intestinală este posibilă pentru monozaharide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gumele şi pectinele încetinesc golirea gastrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Excesul de glucoză este transformat de către ficat în aminoacizi esenţiali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cantitatea recomandată la adulţi este de 300 g/zi glucide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Polizaharidele sunt scindate până la monozaharide sub acțiunea enzimelor gastrice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Cu variante de răspuns Care dintre următoarele reprezintă roluri ale glucidelor în organism?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sunt convertite în glicogen, care este stocat în ficat şi în muşchi, fiind o rezervă de energie rapid mobilizată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rol de transportor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sursă energetică majoră",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sunt folosite în sinteza de grăsimi, la care organismul apelează când rezervele de glicogen se epuizează",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Favorizează absorbţia vitaminelor A, D, E, K",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Cu variante de răspuns Căile de metabolizare a glucidelor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxidarea imediată cu eliberare de energie pentru țesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroliza și absorbția în sânge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Convertirea în glicogen, stocat în țesutul adipos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Convertirea în glicogen, stocat în ficat și mușchi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicogenoliza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Cu variante de răspuns Aportul excesiv de glucide duce la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Obezitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dezvoltarea proceselor de fermentație în intestin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Organismul este predispus alergiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Capacitate redusă de muncă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Intoxicația organismului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cu variante de răspuns Ce este indicele glicemic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Este o valoare constantă pentru toate alimentele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Este raportul dintre glicemie și glicozurie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Este raportul dintre valoarea glicemiei determinată de ingestia unui aliment și cea a unei soluții de glucoză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Valoare glicozuriei determinată de ingestia unui aliment",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este raportul echivalent a valorii de glucide ingerate și eliminate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cu variante de răspuns Index glicemic slab sub 50 au următoarele alimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Linte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pâine din făină albă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fructoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cartofi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Legume",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Cu variante de răspuns Index glicemic slab sub 50 au următoarele alimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Linte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pâine din făină albă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cireșe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cartofi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Legume verzi",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Cu variante de răspuns Care din următoarele alimente au index glicemic peste 90 (mărit):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pâine din făină albă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iaurt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Portocale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Orez nedecorticat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Cu variante de răspuns Care din polizaharide sunt considerate substanţe de rezervă?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Amidonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Galactoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicogenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Maltoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hemiceluloza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Cu variante de răspuns Surse alimentare de dizaharide sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lapte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pește",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Legume",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fructe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ficat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Cu variante de răspuns Care dintre următoarele afirmaţii despre alcool sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este nociv în orice cantitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1 g alcool furnizează 7 kcal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vinul roşu conţine tanin şi flavonoizi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nu influiențează aciditatea gastrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1 g alcool furnizează 9 kcal",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Cu variante de răspuns Dintre efectele nocive ale alcoolului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scade pierderile de căldură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Interacţionează cu nutrienţii la diferite niveluri ale tractului gastrointestinal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Scade rata metabolismului bazal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Este toxic pentru numeroase ţesuturi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Crește efectele toxice ale medicamentelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Cu variante de răspuns O porţie de alcool este reprezentată de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 700 ml bere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1 l vin roşu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 50 ml spirtoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 500 ml bere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 150 ml vin",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Cu variante de răspuns Colagenul și zeina din punct de vedere al conținutului în aminoacizi esențiali, sunt proteine de tipul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Proteine complete",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Proteine cu valoare biologică medie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Proteine cu valoare biologică inferioară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Proteine insolubile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Proteine cu valoare biologică superioară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Cu variante de răspuns Exemple de alimente ce conţin proteine complete sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fasole",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Carne de vită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Albuş de ou",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Grâu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fructe",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Cu variante de răspuns Surse de proteinele cu valoare biologică medie sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Legume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Carne",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fructe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cereale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Boboase",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Cu variante de răspuns Selectați aminoacidul care nu poate fi sintetizat de organism:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alanina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Glicina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid aspartic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid glutamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Triptofan",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Cu variante de răspuns Selectați aminoacidul care poate fi sintetizat de organism din alți aminoacizi esențiali:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Treonina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lizina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glutamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Arginina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Valina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Cu variante de răspuns Care dintre următoarele reprezintă roluri ale proteinelor în organism?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Intră în compoziţia hormonilor şi enzimelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rol de transportor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sursă energetică majoritară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Participă la procesele de glucuronoconjugare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Favorizează absorbția vitaminelor A, D, E, K",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Cu variante de răspuns Principalele deșeuri proteice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ureea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidul uric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Adenozintrifosfatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Creatinina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Amoniacul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Cu variante de răspuns La o persoană sănătoasă pierderile de azot se produc prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mase fecale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Plămâni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Piele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Urină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sânge",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Cu variante de răspuns Substanța care rezultă din metabolizarea nucleotidelor este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Adenozinmonofosfatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid glutamic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cafeina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid uric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Izoleucina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Cu variante de răspuns Care din următoarele afirmaţii privind rolul lipidelor în organism este eronată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rol energetic si de rezervă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rol structural",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Încetinesc absorbția mineralelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nu influențează absorbția vitaminelor liposolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Izolatori termici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Cu variante de răspuns Referitor la recomandările aportului de lipide care afirmaţii sunt valabile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lipidele să fie sub 30% din rația calorică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 10% vor fi furnizate de acizii graşi saturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 10% de acizii graşi mononesaturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 10% de acizii graşi polinesaturaţi forma cis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 10% de acizii graşi polinesaturaţi forma trans",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Cu variante de răspuns Care dintre următoarele reprezintă roluri ale lipidelor în organism?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Intră în structura unor hormoni",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Intră în componența enzimelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sursă energetică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mențin integritatea membranelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Favorizează absorbția vitaminelor A, D, E, K",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Cu variante de răspuns Care dintre următoarele cresc nivelul colesterolului seric?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acizii graşi saturaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fibrele alimentare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acizii graşi nesaturați trans",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acizii graşi polinesaturaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Activitatea fizică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Cu variante de răspuns Grăsimile alimentare neutre, provenite din alimente, se scindează în intestin în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glicerol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acizi grași",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fosfolipide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminoacizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Cu variante de răspuns Excesul de acizi grași esențiali duce la:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Tulburări ale pielii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tulburări metabolice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Insuficiență renală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Leziuni celulare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Creșterea necesității de tocoferol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Cu variante de răspuns Care sunt alimentele care conţin acizi graşi trans?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Untul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Margarină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ulei de măsline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Untura de porc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ulei de pește",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Cu variante de răspuns Care afirmații despre acidul linoleic sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este un acid gras polinesaturat omega-6",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un acid gras neesenţial",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se găseşte în cantitate mare în uleiul de floarea soarelui şi în uleiul de seminţe de struguri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este precursor al sintezei în organism de prostaglandine, leucotriene, tromboxan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Are ca efect scăderea colesterolului total",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Cu variante de răspuns Care afirmații referitoare la carnitină sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se găseşte mai ales în produse de origine vegetală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un nutrient esenţial",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Are rol în oxidarea acizilor graşi cu lanţ lung de atomi de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Efect posibil de scădere ponderală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Aportul este asigurat doar din surse alimentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Cu variante de răspuns Corpii cetonici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acetona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Leucina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul aceto-acetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidul beta-hidroxibutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acidul glutamic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Cu variante de răspuns Indicați care este componenta majoră din zahăr:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fructoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Maltoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amidonul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Cu variante de răspuns Sursa majoră de energie a celulei nervoase este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Aminoacizii esențiali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acizii grași polinesaturați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Trigliceridele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicogenul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Cu variante de răspuns Indicați necesarul zilnic de fibrele alimentare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 10-15 g",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 20-30 g",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 50-60 g",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 5-10 g",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 30-40 g",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Cu variante de răspuns Macronutrienții de bază într-o dietă sănătoasă sunt reprezentate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Glucidele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lipidele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitaminele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Proteinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Mineralele",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q52_option5.png"
+      }
+    ],
+    "source_page": 19,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Fără variante de răspuns Rolul proteinelor în organism:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rol plastic (de construcție)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rol funcțional",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rol energetic (în ultimul rând)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  }
+]

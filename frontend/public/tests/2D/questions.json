@@ -1,0 +1,1761 @@
+[
+  {
+    "id": 1,
+    "question": "Indicați impuritatea specifică, toxică, care se determină în cloroform:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodoform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fosgen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloralhidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Monoxid de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Conservantul în cloroform este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bisulfit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Timol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcool etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Indicați tipul legăturii chimice dintre clor și carbon în molecula cloroformului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. De hidrogen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metalică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Coordinativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ionică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Covalentă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Indicați metodele de obținere ale cloroformului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Din vaselină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Din parafină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Din acetonă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Metoda electrolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Din cloralhidrat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați reacția specifică de identificare a cloroformului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Formarea sărurilor de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea sărurilor de fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea sărurilor de oxoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea azocolorantului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea colorantului aurinic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Proprietățile fizice utilizate în analiza cloroformului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Temperatura de topire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Temperatura de solidificare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Densitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. pH-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de fierbere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Indicați substanța chimică cu rol de conservant în fluorotan (halotan):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bisulfit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Semicarbazidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați tipul legăturii chimice prin care sunt legați halogenii în molecula fluorotanului (halotanului):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. De hidrogen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Metalică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Coordinativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ionică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Covalentă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "În molecula fluorotanului (halotanului) sunt prezenți halogenii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Astatiniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iod",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fluor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Brom",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați elementele structurale din molecula fluorotanului (halotanului), care contribuie la mărirea acțiunii anes- tezice generale față de cloroform:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Introducerea grupei hidroxilice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Introducerea fluorului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Introducerea clorului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Introducerea bromului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Introducerea iodului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Fluorul din molecula fluorotanului (halotanului) se identifică după topirea cu sodiu metalic prin reacțiile chimi- ce cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alizarinat de zirconiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de bariu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amestec de calcinare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Proprietățile fizice utilizate în analiza fluorotanului (halotanului) sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Temperatura de topire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Temperatura de solidificare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Densitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. pH-ul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de fierbere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Substanța medicamentoasă cu acțiune antiseptică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fluorotan (Halotan)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool etilic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Impuritatea care se determină în etanol prin reacția cu nitratului de argint în prezenţa soluției de amoniac este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Alcool metilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Uleiuri reziduale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Substanţe reducătoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Furfurol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aldehide",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Impuritatea care se determină în etanol prin reacția cu permanganat de potasiu în mediu acid este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcool metilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Substanţe reducătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiuri reziduale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Impuritatea care se determină în etanol cu ajutorul soluţiei de permanganat de potasiu şi apoi cu sarea de sodiu a acidului cromotropic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Substanţe reducătoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcool metilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiuri reziduale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Impuritatea care se determină în etanol prin reacţia cu anilina în prezenţa acidului clorhidric concentrat este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Furfurol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcool metilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Uleiuri reziduale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Indicați impuritățile care se determină în alcoolul etilic conform cerințelor DAN:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eter etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcool metilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloruri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Substanţe reducătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Furfurol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Grupa funcțională prezentă în molecula alcoolului etilic este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică enolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ceto (carbonilică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Indicați concentrațiile preparatelor farmacopeice ale alcoolului etilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 40%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 70%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 60%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 95%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 100%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Indicați reacțiile chimice utilizate la identificarea alcoolului etilic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea esterului etilacetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Proba iodoformică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Proba Belștein",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxidarea cu bicromat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea cu praf de zinc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Reacţia de obţinere a iodoformului se folosește la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Identificarea etanolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Depistarea impurității de etanol în cloroform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Identificarea iodurii de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Depistarea impurității de iodaţi în iodura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Identificarea iodurii de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați metodele de obținere a alcoolilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroliza esterilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fermentarea glucidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Condensarea apei cu substanțe aromatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reducerea aldehidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea cetonelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Indicați clasele de alcooli în dependență de numărul grupelor hidroxilice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Monoatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Biatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Triatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Octatomici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nanoatomici",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Alcoolii, după natura atomului de carbon saturat, de care este legată gruparea hidroxilică, sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Primari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Binari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Secundari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Terțiari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cuaternari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Elementele structurale care contribuie la mărirea acțiunii terapeutice a alcoolilor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Micșorarea lanțului de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Introducerea halogenilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ramificarea lanțului de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Introducerea legăturii duble",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Introducerea ionilor de sodiu și potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Elementele structurale care contribuie la mărirea acțiunii terapeutice a alcoolilor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Introducerea halogenilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Micșorarea lanțului de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ramificarea lanțului de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mărirea lanțului de carbon până la C₉",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Introducerea grupei carboxilice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Alegeți substanța medicamentoasă ce conţine grupa funcțională eterică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de difenhidramină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cloroform",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Grupa funcțională prezentă în molecula clorhidratului de difenhidramină (dimedrol) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică enolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ceto (carbonilică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Eterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați proprietatea chimică specifică eterilor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Formarea sărurilor de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea sărurilor de fer",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea sărurilor de oxoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxidarea pînă la acizi carboxilici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea până la aldehide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Efectul advers pronunțat al clorhidratului de difenhidramină (dimedrol) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Somnolență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anestezic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Febră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Anemie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Disbacterioză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Efectele terapeutice ale clorhidratului de difenhidramină (dimedrol) sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antialergic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hipnotic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiemetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiseptic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antihipertensiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați substanța medicamentoasă cu următoarea formulă de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": [
+      "images/q33_prompt_1.png"
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Indicați grupa funcțională care permite determinarea cantitativă a clorhidratului de difenhidramină (dimedrol) prin metoda de neutralizare în mediu anhidru în solvenți protogeni:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică aromatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Eterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Azot terţiar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": [
+      "images/q34_prompt_1.png"
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Indicați grupele funcționale prezente în clorhidrat de difenhidramină (dimedrol):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clor legat ionic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clor legat covalent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aminică terțiară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": [
+      "images/q35_prompt_1.png"
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Clorhidratul de difenhidramină (dimedrol) poate fi dozat prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Neutralizarea în mediu anhidru, cu solvenţi protofili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetria în mediu apos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidimetria în mediu apos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutralizarea în mediu anhidru, cu solvenţi protogeni",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Glicerina este un alcool:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Monoatomic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Biatomic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Triatomic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Octoatomic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nanoatomic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Substanța medicamentoasă care conține grupa funcțională esterică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitroglicerină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați denumirea chimică IUPAC a nitroglicerinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1,2-dinitroxipropan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1,2,3-trinitroxipropan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 1-mononitroxipropan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1,2,3-trinitroxibutan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1,2,3,4-tetranitroxibutan",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": [
+      "images/q39_prompt_1.png"
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Glicerina se identifică prin reacțiile de formare a:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acroleinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Esterului etilacetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodoformului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Gliceratului de cupru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gliceratului de zinc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Substanţa medicamentoasă ce prezintă o pulbere de culoare albă, cristalină este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de fier (II)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Halotan (fluorotan)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Metodele de mineralizare a substanţelor medicamentoase cu conţinut de clor covalent sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Încălzirea eprubetei ce conține substanța medicamentoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Încălzirea substanței medicamentoase cu amestec de calcinare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reducerea substanței medicamentoase cu praf de zinc în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Combustia substanței medicamentoase în oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Încălzirea substanței medicamentoase cu soluţie apoasă sau alcoolică de hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Metodele de mineralizare a substanţelor medicamentoase cu conţinut de iod covalent sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Încălzirea eprubetei ce conține substanța medicamentoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Încălzirea substanței medicamentoase cu acid sulfuric concentrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Încălzirea substanței medicamentoase cu hidroxid de aluminiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Combustia substanței medicamentoase în oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Încălzirea substanței medicamentoase cu soluţie de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Metodele de mineralizare a substanţelor medicamentoase cu conţinut de fluor covalent sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Încălzirea eprubetei ce conține substanța medicamentoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Calcinarea substanței medicamentoase cu sodiu metalic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Încălzirea substanței medicamentoase cu acid sulfuric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Combustia substanței medicamentoase în oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Utilizarea probei Beilştein",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Metoda de combustie în oxigen se utilizează pentru compușii organici ce conțin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fluor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Iod",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Indicați culoarea flacării la introducerea substanței medicamentoase cu conținut de halogen organic pe sârma de cupru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Roșu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Galben",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Albastru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Violet",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Verde",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Substanţele medicamentoase care colorează flacăra în verde la calcinare pe sârma de cupru sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cloroform",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați substanțele medicamentoase cu acțiune anestezică generală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cloroform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fluorotan (Halotan)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Alegeți substanţele medicamentoase lichide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcool etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloroform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Halotan (fluorotan)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Substanţele medicamentoase lichide sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Etanol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitroglicerină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de difenhidramină (dimedrol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloroform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicerină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  }
+]

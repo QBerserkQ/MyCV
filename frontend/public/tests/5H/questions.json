@@ -1,0 +1,2142 @@
+[
+  {
+    "id": 1,
+    "question": "Indicați terpenoide aromatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eugenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sabinen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anetol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Indicați denumirea formulei de structură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linalool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farnezol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cineol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+      "images/q2_prompt_1.png"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Indicați produse vegetale care conţin terpenoide aromatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Părţi aeriene de sovârv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flori de trandafir",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de ienupăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de fenicul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flori de muşeţel",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați produse vegetale care conţin terpenoide aromatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Părți aeriene de cimbru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Părți aeriene de sovârv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de eucalipt",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de fenicol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructe de anason",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Selectați produse vegetale care conţin terpenoide aromatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Foeniculi fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Origani vulgaris herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Arnicae flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thymi vulgaris herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Basilici herba",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați produse vegetale care conţin terpenoide aromatice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Anisi vulgaris fructus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Serpylli herba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lupuli strobuli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hyssopi herba",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Matricariae flos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Selectaţi varianta corectă pentru anason:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Anisi officinali fructus, Anisum officinalis, Aliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anisi vulgaris fructus, Anisum vulgare, Apiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anissi vulgaris semen, Anissum vulgare, Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anissi officinalis semen, Anissum officinalis, Araceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anisii vulgaris herba, Anisum vulgare, Aliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Uleiul volatil de anason conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Anetol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aldehidă decilenică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aldehidă anisică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Citronelol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "PV de anason posedă proprietăți:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stomahice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carminative",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Expectorante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Galactogoge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensive",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Selectaţi varianta corectă pentru fenicul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Foeniculi fructus, Foeniculum vulgare, Apiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Feniculi folium, Feniculum vulgaris, Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Foeniculi semen, Foeniculum officinalis, Fabaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Foeniculi radix, Foeniculum officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Feniculi semen, Feniculum vulgare, Araceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Selectați componentul de bază a uleiului volatil din fenicul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Anetol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Trans-anetol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gențiogenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cis-anetol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Produsul vegetal de fenicol este utilizat ca:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Digestiv",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carminativ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galactogog",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Abortiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicați elementele microscopice, caracteristice pentru fructele de fenicul:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Canale cu ulei volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glande cu ulei volatil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fascicule conducătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pungi cu ulei volatil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri mamelari",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectaţi varianta corectă pentru cimbru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Timi vulgaris herba, Timus vulgaris, Theaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thimi vulgaris flos, Thimus vulgaris, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thymi vulgaris herba, Thymus vulgaris, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Thymi herba, Thymus officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thymi herba, Thymus officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Uleiul volatil de cimbru conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farnezol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gențiogenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Componentul principal al uleiului volatil de cimbru are proprietăți:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antibacteriene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidiabetice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Expectorante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diuretice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectați elementele microscopice caracteristice pentru frunzele de cimbru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glande cu ulei volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri geniculaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri papilari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Celule cu ulei volatil",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Produsul vegetal de cimbru este utilizat în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tuse",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bronșite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tuse convulsivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Constipații",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hemoragii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Selectaţi varianta corectă pentru cimbrișor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Serpylli herba, Thymus serpyllum, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Thimi flos, Thimum serpyllum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serpillii herba, Timum serpillus, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Serpillii fructus, Tymus serpillum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Thymi serpylli folium, Thymus serpyllum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Uleiul volatil de cimbrișor conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farnezol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gențiogenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Preparatul Pertusin are acțiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Analgezică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vasodilatatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Expectorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diuretică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Selectaţi varianta corectă pentru sovârv:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Origani vulgaris herba, Origanum vulgaris, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Orygani officinali herba, Oryganum officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Origani officinalis herba, Origanum officinalis, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oryganum vulgarum herba, Oryganum vulgarum, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Origani vulgaris herba, Origanum vulgaris, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Uleiul volatil de sovârv conține:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farnezol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gențiogenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camazulenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carvacrol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Produsul vegetal de sovârv întră în compoziția speciilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antibronșitice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sudorifice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sedative",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoroidale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați elementele microscopice caracteristice pentru părți aeriene de sovârv:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Peri tectori",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Canale eterouleioase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glande eterouleioase 8-celulare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri fasciculați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri glandulari",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectaţi varianta corectă pentru busuioc:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bassilici herba, Ocimum bassilicum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Basilici herba, Ocimum basilicum, Lamiaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Basilici herba, Basilicum vulgare, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bazilici fructus, Bazilicum officinalis, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ocimi herba, Ocimum basilicum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Produsul vegetal de busuioc se utilizează ca:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Stomahic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diuretic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carminativ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cicatrizant",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anticoagulant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Selectați denumirea produsului vegetal, plantei producătoare şi familiei la hamei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lupuli herba, Lupulus humulus, Convolvulaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Humuli flos, Humulus lupulus, Convolvulaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lupuli strobuli, Humulus lupulus, Cannabinaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Humuli strobuli, Lupulus humulus, Cannabinaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lupuli radix, Humuli lupulus, Cannabaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Care părţi ale hameiului se folosesc ca produs vegetal?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Fructele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Florile femele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Florile mascule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conurile femele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Conurile mascule",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Ce principii biologic active se conţin în produs vegetal de hamei?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanţe rezinoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulei volatil",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cardiotonice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulei gras",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Derivați ai antracenului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Selectați componenţii principali de natură floroglucinică din produsul vegetal de hamei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cineolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Humulona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carvona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lupulona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Limonenul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Extractul obţinut din hamei intră în compoziţia preparatelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Valocordin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Urolesan",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Valosedin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Novo-passit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hepatobil",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Selectați ce proprietăţi farmacologice manifestă produsul vegetal de hamei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sedative",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anafrodisiace",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Afrodisiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antispastice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stimulente",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Substanţele amare sunt substanțele, care prin gustul lor stimulează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Secreţia gastrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Secreţia biliară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Secreţia salivară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea glandelor sexuale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secreția glandelor mamare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Substanţele amare determină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mărirea poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea secreţiei gastrice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Îmbunătățirea digestiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea secreției bronșice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Creșterea capacității intelectuale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "În ce familii sunt întâlnite mai frecvent substanţele amare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Malvaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gentianaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rosaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "După nucleul ce stă la baza substanţelor amare ele se pot clasifica în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lactone monoterpenice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lactone diterpenice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lactone steroidice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lactone sesquiterpenice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alantolactone",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Gustul amar al substanțelor amare se datorează prezenței în moleculă a:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Nucleului benzenic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nucleul fenil-gama-pironic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Numărului atomilor de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lactonei nesaturate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ciclului pentavalent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Calitatea produsului vegetal cu conținut de substanțe amare se determină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Macroscopic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "După indicele de amăreală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Organoleptic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Microscopic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Titrometric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Selectați produse vegetale amare mucilaginoase (Amara mucilaginosa):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze de podbal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semințe de in",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de pătlagină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rădăcini de nalbă-mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flori de lumânărică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Selectați produse vegetale amare aromatice (Amara aromatica):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Flori de arnică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Părţi aeriene de pelin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Părţi aeriene de cimbru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rizomi de obligeană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Părţi aeriene de coada şoricelului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Selectați produse vegetale amare simple (Amara pura):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rădăcini de ghinţură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rădăcini de păpădie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de pelin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Părţi aeriene de ţintaură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de trifoişte",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Produsele vegetale cu conținut de substanțe amare se administrează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cu o jumătate de oră înaintea mesei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În timpul mesei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "După masă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Înainte de somn",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Între mese",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Substanțele amare nu se indică în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hipertensiune",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Secreție gastrică mărită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer stomacal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer duodenal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inflamații ale căilor urinare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Selectați denumirea produsului vegetal, plantei producătoare şi familiei la ghinţură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Gentianae folium, Lutea gentiana, Convolvulaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lutei semen, Lutea gentiana, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gentianae radix, Gentiana lutea, Gentianaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gentianae flos, Gentiana luteum, Gentianaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lutei radix, Gentiana luteum, Convolvulaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Produsul vegetal din ghinţură conţine:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Genţiopicrozidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanţe amare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Amarogenină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eritrocentaurină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gipsogenol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Produsul vegetal de ghinţură se utilizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ca hemostatic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pentru a îmbunătăţi digestia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În anorexie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În dispepsie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ca colagog",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați denumirea produsului vegetal, plantei producătoare şi familiei la ţintaură:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Centaurii radix, Centaurium spicatum, Gentianaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Centaurii herba, Centaurium umbellatum, Gentianaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Centurii flos, Erythraea centurium, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Centurii herba, Centurium uliginosum, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Centaurii herba, Centaurium vulgare, Gentianaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Selectați ce principii active au fost identificare şi izolate din produsul vegetal de ţintaură:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Taraxantină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Eritrocentaurină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gențiopicrozidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Geraniol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Erizimină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Produsul vegetal de ţintaură întră în componenţa ceaiurilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antihemoroidal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tonic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gastric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De mărire a poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laxativ",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Produsul vegetal din ţintaură se referă la grupa:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Amara pura",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Amara aromatica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amara alcaloida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amara mucilaginosa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amara rezinosa",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Selectați denumirea produsului vegetal, plantei producătoare şi familiei la schinel:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cardui folium, Cnicus knekos, Gentianaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardui benedicti herba, Cnicus benedictus, Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Cnici benedicti herba, Cnicus knekos, Gentianaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardui radix, Cnicus benedictus, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardui flos, Cnicus benedicta, Asteraceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Indicați ce principii active se conţin în produsul vegetal de schinel:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cnicină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coniină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Benedectină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Berberină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cardiotonice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "În sucul laticifer al păpădiei se conține:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Termopsină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tuionă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Atropină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Camfor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Taraxacină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Indicați ce principii biologic active se conţin în rădăcinile de păpădie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanţe amare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inulină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivații antracenului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Furocumarine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flavonozide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Indicați, în componenţa căror specii intră produsul vegetal de păpădie:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Colagoge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipotensive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gastrice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "De mărire a poftei de mâncare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Selectați denumirea produsului vegetal, plantei producătoare şi familiei la pelin amar:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Artemisii herba, Artemisiae apsintium, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Millefolii herba, Artemisiae millefolium, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Achilleae herba, Achillea absinthium, Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Absinthii herba, Absinthium millefolium, Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Absinthii herba, Artemisia absinthium, Asteraceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Toxicitatea produsului vegetal pelin este manifestată de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Artapsină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anabsintină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Absintină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tuionă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Artabsină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Ce proprietăţi manifestă produsul vegetal de pelin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Purgative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tonic amare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Stomahice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vermifuge",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emenagoge",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Produsul vegetal de pelin amar conține principiile amare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Artabsina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Absintina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aralozida",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Anabsintina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Azarona",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Precizaţi caracterele microscopice a produsului vegetal de pelin amar:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Peri glandulari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glande eterouleioase",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q61_option2.png"
+      },
+      {
+        "text": "Stomate din ambele părţi, înconjurate de 3-5 celule",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Peri în formă de retortă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Peri în formă de T",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [
+      "у вариантов [2] есть и текст, и изображение"
+    ],
+    "question_images": []
+  }
+]

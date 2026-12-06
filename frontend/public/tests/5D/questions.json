@@ -1,0 +1,2154 @@
+[
+  {
+    "id": 1,
+    "question": "Fenolii au următoarele proprietăţi acido-bazice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Puternic alcaline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Slab alcaline",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Puternic acide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Slab acide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Amfotere",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "În rezultatul interacţiunii fenolilor cu bazele alcaline se obţin:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Benzoaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcoolaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenolaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acizi carboxilici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amine aromatice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Fenolul şi rezorcina posedă acţiune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Anticanceroasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Anestezică locală",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antihemoragică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Coloraţia fenolilor cu clorura de fer (III) depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Numărul grupelor hidroxilice fenolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezenţa legăturilor duble",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Poziţia grupelor hidroxilice fenolice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Prezenţa altor grupe funcţionale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentraţia soluţiei de clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "În procesul de oxidare a fenolilor (proba indofenolică) se obţin următorii compuşi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. p-chinone",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Săruri de oxoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Chinonimine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Indofenoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. p-aminofenoli",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Indofenolii se formează la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reducerea fenolilor cu hidrogen atomar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidarea fenolilor cu apă de brom şi amoniac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidarea cu permanganat de potasiu şi acid sulfuric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Substituţie cu halogeni în mediu acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrozarea cu nitrit de sodiu în mediu acid",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "La nitrozarea fenolilor cu nitrit de sodiu în mediu acid (proba Liberman) se obţin următorii compuşi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenolaţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Chinone",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. p-nitrozofenoli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. p-chinoidoxime",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Indofenoli",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Procesul de condensare are la bază interacţiunea fenolilor cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 4-clorimin-2,6-diclorchinona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cloroform în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Halogenii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ninhidrina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Reacţii de substituţie electrofile pentru fenoli sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Halogenarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrozarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Combinarea cu sărurile de diazoniu în mediu bazic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Combinarea cu sărurile de diazoniu în mediu acid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Substanțele medicamentoase care au în structura chimică hidroxil fenolic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rezorcină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de procaină (Novocaină)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "În dependenţă de numărul grupelor hidroxile, fenolii se clasifică în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Monoatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Biatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Triatomici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hexaatomici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Poliatomici",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Compușii care conțin hidroxil fenolic în structură pot fi identificați cu ajutorul reactivilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Diazoreactiv",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Hidroxilul fenolic poate fi identificat cu ajutorul reactivilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluție de clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Marquis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vanilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Diazoreactiv",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Reacția de formare a indofenolului este pozitivă pentru substanțele medicamentoase ce posedă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroxil fenolic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxil alcoolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Grupa aminică alifatică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Poziția para liberă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Poziția orto liberă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Pentru compușii ce conțin hidroxilul fenolic, azocombinarea are loc în pozițiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. orto",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. orto, para",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. meta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. para",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. meta, para",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Fenolul poate fi diferențiat de rezorcina prin reacțiile cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cu clorură de fer (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu apa de brom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea fluoresceinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea azocolorantului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu sulfatul de cupru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Fenolii pot fi obţinuţi din:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Chinolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Anilină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ciclohexan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Piridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Fenolii au proprietatea de a forma:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eteri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenolaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Compuşi complecși",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Esteri",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Produse de policondensare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați reacţiile comune de identificare ale fenolilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reacția cu clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacția cu xanthidrol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reacția cu cloroform în prezenţa hidroxidului de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrozoreacția Liberman",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacția cu acid sulfuric concentrat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Dozarea fenolilor se petrece cu ajutorul metodelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Din punct de vedere chimic rezorcina este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol monoatomic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenol treiiatomic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenol biatomic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. o-chinonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. p-chinonă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Acțiunea farmacologică a rezorcinei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiartimică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antipiretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiemetică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Reacţia specifică de identificare a rezorcinei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Formarea sărurilor de diazoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea coloranţilor aurinici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea fluoresceinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrozarea Liberman",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Halogenarea",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Produsul reacţiei de încălzire a rezorcinei cu anhidrida ftalică în prezenţa acidului sulfuric concentrat este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenolftaleina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxolina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fluoresceina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Xantina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Purina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Rezorcina se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. De neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromatometrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "La dozarea rezorcinei prin metoda bromatometrică indirectă cu sfârșit iodometric punctul de echivalență se de- termină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Potențiometric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cu indicator: amidon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fără indicator până la decolorarea soluției",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu hârtie de iod-amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu indicator metiloranj",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Formula de structură aparţine substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Dobezilat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Etamsilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vicasol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": [
+      "images/q27_prompt_1.png"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Acțiunea farmacologică a etamsilatului este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antihemoragică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiinflamatoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antipiretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Anestezică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Etamsilatul se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutralizare în mediu anhidru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Dobezilat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Etamsilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": [
+      "images/q30_prompt_1.png"
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Denumirea chimică a dobezilatului de calciu este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 2,5-dihidroxibenzen sulfonat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 2,3-dihidroxibenzen sulfonat de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 2,5-dihidroxibenzen sulfonat de dietilamoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1,3-dihidroxibenzen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 2,3-dihidroxibenzen sulfonat de dietilamoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": [
+      "images/q31_prompt_1.png"
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Dobezilatul de calciu poate fi deosebit de etamsilat prin reacția cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfat de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Apa de brom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetat de plumb",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reactivul Marquis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Dobezilatul de calciu poate fi identificat prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spectrul IR",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacţia cu oxalatul de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Spectrul UV-VIS",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Reacţia cu clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacţia cu hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Substanțele ușor solubile în apă sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rezorcina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Etamsilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Dobezilat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Interacționează cu clorură de fer (III) următoarele substanțe medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dobesilat de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Etamsilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vicasol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Substanțele medicamentoase care se dozează prin metoda bromatometrică indirectă sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Etamsilat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid benzoic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Etamsilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vicasol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": [
+      "images/q37_prompt_1.png"
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Acțiunea farmacologică a oxolinei este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antiseptic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiviral",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antibiotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Antiacneic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiartimic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Oxolina poate fi identificată prin reacția cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorură de fer",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tiosulfat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitrit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Apa de brom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reactivul Marquis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Cerimetria se bazează pe următorul tip de reacție:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Substituție",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutralizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroliză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Indicatorul utilizat în metoda cerimetrică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. orto-fenantrolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenolftaleina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tropeolina 00",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Indicatorul utilizat în cerimetrie este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenolftaleina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. o-fenantrolina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Difenilamina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Factorul de echivalență la dozarea vicasolului prin metoda cerimetrică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1/2",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 1/6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 1/4",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1/3",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q43_prompt_1.png"
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rezorcină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Etamsilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vicasol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": [
+      "images/q44_prompt_1.png"
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Fragmentul de structură care se află la baza compuşilor aromatici este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ciclul piridinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilul fenolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Inelul benzenic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Rest de izopren",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Inelul de ß-ionon",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Derivaţii compuşilor aromatici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ciclopentanperhidrofenantrenă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Naftacenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. p-aminofenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Terpenoide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Tipurile de reacţii chimice caracteristice compuşilor aromatici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. De substituţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. De oxido-reducere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acido-bazice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. De condensare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Polimerizare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Grupa aminică aromatică primară poate fi identificată cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluție de clorură de fier (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. p-dimetilaminobenzaldehidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Apa de brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Grupa funcţională, care fiind introdusă în inelul benzenic, duce la scăderea toxicităţii acestuia, este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. –NH₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. –CH₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. –COOH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. –NO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. –SH",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicați grupele funcţionale care, fiind introduse în molecula compuşilor aromatici, contribuie la mărirea toxici- tăţii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Halogen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitro",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Amină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Formarea azocoloranţilor parcurge conform unui mecanism de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Substituţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. De diazotare şi cuplare cu fenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Reducere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formare de compuşi complecşi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Formula de structură corespunde substanţei medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Menadoin (Vicasol)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Citrat de clomifen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mentol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Etamsilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Paracetamol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": [
+      "images/q52_prompt_1.png"
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Formula de structură corespunde substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxolină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Etamsilat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vicasol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": [
+      "images/q53_prompt_1.png"
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Paracetamolul face parte din grupul de substanțe medicamentoase derivați de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acizi aromatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid para-aminobenzoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Chinone",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. p-aminofenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Benzensulfanilamide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Produsul iniţial de sinteză al paracetamolului este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. o-nitrofenolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fenolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. p-aminofenolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. p-chinona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Anilina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Paracetamolul are acțiunile terapeutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Analgezică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiartimică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Paracetamolul posedă acțiunile terapeutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antipiretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Antiseptică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Analgezică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antivirală",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Reacţia paracetamolului cu soluție clorură de fier (III) se datorează prezenţei în moleculă a:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilului alcoolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Grupei carboxilice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroxilului fenolic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilului enolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grupei esterice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Paracetamolul se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dicromat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Apă de brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrit de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Paracetamol se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nitritometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Cerimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Neutralizarea alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Neutralizarea în mediu anhidru",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Paracetamolul poate fi dozat prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spectrofotometrică UV-VIS",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometrică IR",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitritometrică după hidroliză",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Bromatometrică indirectă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  }
+]

@@ -1,0 +1,2280 @@
+[
+  {
+    "id": 1,
+    "question": "Indicați clasificarea glucidelor după structura chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Oze",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Steride",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Saponozide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Lipide",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Selectați poliholozidele mixte:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gliceride",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gume",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Terpenoide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pectine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Selectați acizii care intră în compoziția principiilor poliuronice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Lizergic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Izolizergic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicirizinic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glucuronic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Galacturonic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Selectați clasificarea mucilagiilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Simple",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mixte",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Compuse",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Monociclice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nedeterminate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați clasificarea gumelor după solubilitate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Parţial solubile în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Solubile în alcool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Solubile în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Insolubile în alcool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Insolubile în apă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Selectați proprietățile fizico-chimice ale mucilagiilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Substanțe sticloase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pulberi de culoare roșie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În stare uscată sunt cornoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pot fi precipitate cu alcool",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe neutre",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Indicați în ce cazuri se întrebuințează substanțele pectice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tratamentul hemoptiziilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Profilaxia aterosclerozei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Profilaxia alopeciei areate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tratamentul bolii vitiligo",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tratamentul hemoragiilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați acţiunea terapeutică a gumelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diuretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Topică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sedativă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați acţiunea terapeutică a mucilagiilor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sedativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Laxativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Astringentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coleretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați din ce familie fac parte algele-brune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Liliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Laminariaceae",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Selectați speciile de alge brune cu valoare farmaceutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Laminaria saccharina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laminaria caucasica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Laminaria digitata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laminaria japonica",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laminaria sibirica",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați organul utilizat ca produs vegetal de la alge-brune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cormus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stigmata",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Strobuli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stipites",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Selectați compoziția chimică a produsului vegetal de alge-brune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Poliholozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe tanante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alginați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fucoidină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivați ai antracenului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Selectați ce acțiune au preparatele medicamentoase din alge-brune:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Laxativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sedativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cardiotonică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați în ce cazuri se utilizează algele-brune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "În tratamentul hemoptiziilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiseptic ai căilor urinare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Constipații cronice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În tratamentul obezității",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În industria alimentară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați din ce familie face parte inul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Lamiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Liliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Loranthaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Laminariaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Selectați denumirea latină la in:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inula helenium",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sesamum indicum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linum usitatissimum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Olea europaea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linum anhidricum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Selectați compoziția chimică a produsului vegetal de in:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Albumine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe tanante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulei gras",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivați ai antracenului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați ce acțiune au semințele de in înmuiate:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Laxativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoragică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ocitocică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Numiți produsele medicamentoase obținute din Lini semen:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Seminţe de in, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucaltin, comprimate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linetol, spray",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Livian, spray",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Levovinizol, spray",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Selectați denumirea latină a speciei nalbă-mare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Malva officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Althea major",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malva sylvestris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Althaea officinalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Malva major",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați din ce familie face parte nalbă-mare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Brassicaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Aliaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malvaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laminariaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați forme farmaceutice cu Althaea officinalis:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Rădăcini de nalbă-mare, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lamivit, capsule",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mucaltin, comprimate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sirop de nalbă-mare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alteyka, comprimate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Selectați produsele vegetale utilizate de la nalbă-mare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Radix",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Herba",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Selectați compoziția chimică a frunzelor de nalbă-mare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bufadienolide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tioheterozide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanțe tanante",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Selectați compoziția chimică a rădăcinilor de nalbă-mare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cumarine",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Amidon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați ce acțiuni posedă produsele vegetale de nalbă-mare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hepatoprotectoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoragică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Emenagogă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați în ce specie este inclus produsul vegetal de Althaea officinalis:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Specie antihemoragică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Specie pectorală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Specie astringentă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Specie diuretică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Specie colagogă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați ce se observă pe fractura rădăcinii de nalbă-mare la aplicarea unei picături de bază:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Coloraţie albastră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coloraţie verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coloraţie galbenă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Lipsa schimbărilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Coloraţie roză până la roşie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Selectați denumirea latină a speciei nalbă-de-pădure:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Malva officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Althaea sylvestris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malva sylvestris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Althaea officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malva major",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Indicați din ce familie face parte specia nalba-de-pădure:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Solanaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apiaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malvaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fabaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nymphaeaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Selectați produsele vegetale recoltate de la nalbă-de-pădure:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stipites",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Rhizoma",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați în ce cazuri se întrebuinţează infuzia de nalbă-de-pădure:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gargarisme",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tratamentul psoriazului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni ale bronhiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni reumatice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tratamentul furunculozei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Selectați speciile de tei cu valoare farmaceutică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tilia cordata",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tilia platyphyllos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tilia parvifolia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tilia argentea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tilia recutita",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Selectați produse vegetale de tei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Tiliae officinalis flos cum bracteis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiliae officinalis herba sine bracteis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiliae cordatae flos cum bracteis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tiliae argenteae flos sine bracteis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tiliae officinalis flos cum fructus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Selectați compusul chimic care conferă miros plăcut florilor de tei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Eugenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farnesol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Vanilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Felandren",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Limonen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Indicați compoziţia chimică a florilor de tei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mucilagii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Heterozide cardiotonice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Substanţe amare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri volatile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flavonozide",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Selectați în componența căror specii intră florile de tei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calmante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pectorale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sedative",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sudorifice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antidiareice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați ce acțiuni farmacologice posedă florile de tei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Galactogogă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diaforetică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Spasmolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sedativă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Indicați în tratamentul căror afecțiuni se utilizează produsul vegetal de tei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Diaree",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gripă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Răceală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Miopie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mialgie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Selectați organul utilizat ca produs vegetal de la lumânărică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Flos",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Radix",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Indicați din ce familie face parte lumânărica:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Vacciniaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scrophulariaceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Saxifragaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Apocynaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Caprifoliaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Selectați denumirea latină a speciei de lumânărică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Viscum album",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Veratrum album",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Viburnum opulus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Laminaria japonica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Verbascum thapsiforme",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Selectați compoziţia chimică a produsului vegetal de lumânărică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Mucilagii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Uleiuri grase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flavonozide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Verbascozidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Selectați în componența cărei specii intră florile de lumânărică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Carminative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Pectorale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Antihelmintică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Purgative",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antihemoroidale",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Selectați denumirea latină pentru specia pătlagină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Patlago majoris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plantago major",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Plantaginis majoris",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Patlago major",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plantago majalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectați organul utilizat ca produs vegetal de la pătlagină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cortex",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rhizoma",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectați compoziţia chimică a frunzelor de pătlagină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ulei volatil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Vitamina K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Aucubozida",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Plantaglucida",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Indicaţi în ce produs se conţine heterozida amară aucubozida:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cucurbitae semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sorbi aucupariae fructus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Verbasci flos",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plantaginis majoris folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farfarae folium",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Indicați ce acțiuni farmacologice posedă produsul vegetal de pătlagină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Expectorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Rubefiantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cicatrizantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemostatică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Specificați în tratamentul căror maladii se foloseşte sucul de pătlagină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Cardiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Neurologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gastrointestinale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Urologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Oculare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Indicaţi în ce cazuri se utilizează preparatul Plantaglucida:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Ulcer stomacal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulcer duodenal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gastrită hipoacidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diabet zaharat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gastrită hiperacidă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Selectați preparate medicamentoase pentru Plantago major:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Alteyka, comprimate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de pătlagină, produs vegetal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Plantaglucid, pulbere granulată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Suc de pătlagină, soluție orală",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sirop de pătlagină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Notați timpul recoltării produsului vegetal de pătlagină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pâna la înflorire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În timpul înfloririi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "După ce se ridică roua",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Toamna târziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La maturizarea completă a fructelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Selectați denumirea latină pentru specia podbal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Tanacetum farfara",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tussilago farfara",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Farfara officinalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Farfara sativa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tussilago officinalis",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Indicați din ce familie face parte podbalul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Papaveraceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asteraceae",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Malvaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plantaginaceae",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Fabaceae",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Selectați organul utilizat ca produs vegetal de la podbal:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Stigmata",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cormus",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Semen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Folium",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Flos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Selectați cerinţele de recoltare a produsului vegetal de la podbal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Frunze cu peţioli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze fără peţioli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunzele se colectează după înflorire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La recoltare se preferă plantele expuse soarelui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunzele se usucă la soare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Indicați compoziţia chimică a frunzelor de podbal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Podofilină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Alcaloizi pirolizidinici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mucilagiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Principiu amar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Inulină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Indicați ce acțiune posedă infuzia din frunze de podbal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Expectorantă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Emolientă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Purgativă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Carminativă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Indicaţi în tratamentul căror maladii se utilizează infuzia din frunze de podbal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Cistite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Abcese pulmonare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ateroscleroză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bronșite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Laringite",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Selectați plante cu conținut de poliholozide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dioscorea nipponica",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Linum usitatissimum",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tussilago farfara",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Anisum vulgare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tilia cordata",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Selectați plante cu conținut de poliholozide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Laminaria saccharina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Althaea officinalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Strophanthus Kombe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Malva sylvestris",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Humulus lupulus",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 64,
+    "question": "Selectați plante cu conținut de poliholozide:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Adonis vernalis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Plantago major",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Polemonium coeruleum",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Betula verrucosa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Verbascum thapsiforme",
+        "correct": true,
+        "image_only": false,
+        "image": "images/q64_option5.png"
+      }
+    ],
+    "source_page": 23,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 65,
+    "question": "Selectați produse vegetale cu conținut de mucilagii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Flori de tei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semințe de strofant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de podbal",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Frunze de pătlagină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Semințe de in",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 23,
+    "warnings": [],
+    "question_images": []
+  }
+]

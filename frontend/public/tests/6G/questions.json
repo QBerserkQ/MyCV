@@ -1,0 +1,1965 @@
+[
+  {
+    "id": 1,
+    "question": "Numiți ce se atribui la soluţiile substanțelor macromoleculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Proteinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fermenţii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gumele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Mucilagiile vegetale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Derivații nitrofuranilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Numiți care componenți se referă la soluţiile substanțelor macromoleculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Amidonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fermenţii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Mucilagiile vegetale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Extractele dense şi uscate",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Indicați substanțele macromoleculare de origine naturală:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pectina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amidonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aubazidanul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Polivinilpirolidona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboximetilceluloza sodică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Numiți în calitate de substanțe auxiliare, substanțele macromoleculare sunt utilizate în tehnologia:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Unguentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pulberilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Emulsiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suspensiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Supozitoarelor rectale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați ca substanţe auxiliare, soluțiile substanțelor macromoleculare se folosesc în tehnologia medicamentelor la prepararea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Unguentelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Supozitoarelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Emulsiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Pulberilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţiilor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Numiți pentru care forme medicamentoase se folosesc ca excipienți soluțiile substanțelor macromoleculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Unguente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Supozitoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Emulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suspensii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţii",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Numiți scopul utilizării substanțelor macromoleculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Excipienţi pentru unguente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Excipienţi pentru supozitoare preparate prin metoda modelării manuale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Stabilizanţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Solubilizanţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Materiale pentru ambalaj",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați soluțiile substanțelor macromoleculare se folosesc în calitate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Excipienţi pentru unguente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Excipienţi pentru supozitoare preparate prin metoda modelării manuale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Detergenţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Solubilizanţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Emulgatori",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați soluțiile substanțelor macromoleculare pot fi întrebuinţate la prepararea formelor medicamentoase în calitate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Numai ca substanțe active",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Numai ca substanţe auxiliare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Detergenţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Solubilizanţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Emulgatori",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Indicați ce se referă la soluţiile substanțelor macromoleculare cu turgesciere limitată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Gelatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Colagenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Tripsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Pancreatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Numiți soluţiile substanțelor macromoleculare cu turgescienţă limitată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Tripsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Amidonul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Pectina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Indicați ce se referă la soluţiile substanțelor macromoleculare cu turgesciere nelimitată:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Polivinilpirolidona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tripsina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Pancreatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcoolul polivinilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicați care substanță macromoleculară se dizolvă fără gonflare în apă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Amidonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboximetilceluloza sodică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Gelatoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Pancreatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Metilceluloza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Numiți substanțele macromoleculare care se dizolvă în apă spontan fără gonflare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Colagenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tripsina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcoolul polivinilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gelatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Indicați care substanțe macromoleculare necesită prealabil gonflare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Metilceluloza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Carboximetilceluloza sodică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Polivinilpirolidona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amidonul",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Indicați pentru care substanțe macromoleculare se folosește mențiunea ,,A se încălzi înainte de întrebuinţare” la prepararea soluțiilor substanțelor macromoleculare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Gelatina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metilceluloza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicați la prepararea căror soluții a substanțelor medicamentoase are loc turgescierea la temperatura camerei şi apoi dizolvarea la încălzire:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Furacilina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Gelatina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Indicați ce prezintă gelatina:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Soluţie SMM cu turgesciere limitată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Substanţă de origine proteică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. SMM cu conţinut de săruri de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. SMM ce posedă efect coagulant mărit",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. SMM cu turgesciere nelimitată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Indicați cum se va adăuga pepsina la prepararea mixturilor cu conţinut de apă, pepsină, acid clorhidric şi sirop de zahăr:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. La acidul clorhidric diluat, prealabil amestecat cu apa purificată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. La siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. La apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. La apa potabilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Direct în flaconul de livrare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Indicați cum se adaugă pepsina la prepararea mixturilor cu conţinut de pepsină, acid clorhidric şi sirop de zahăr:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. La acidul clorhidric concentrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. La apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. La apa purificată, după agitarea ei cu soluţie de acid clorhidric diluat (0,82 – 0,84%)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. La apa purificată, după agitarea ei cu acid clorhidric de 24,8%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Indicați cum se va adăuga pepsina la prepararea mixturilor cu conţinut de pepsină, acid clorhidric şi sirop de za- hăr:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. La acidul clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. La apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. La apa purificată, după agitarea ei cu soluţie de 10% de acid clorhidric diluat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. La apa purificată, după agitarea ei cu acid clorhidric diluat (8,2 – 8,4%)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Indicați cum se prepară forma medicamentoasă: Rp.: Sol. Acidi hydrochlorici 1% – 200 ml Pepsini 2,0 M.D.S. Câte 1 lingură de masă de 3 ori pe zi după masă.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În balon de sticlă cu apa acidulată, s-a dizolvat pepsina, s-a strecurat în flaconul de eliberare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. În balon de sticlă s-a dizolvat pepsina în apă, apoi s-a adăugat acidul, s-a strecurat în flaconul de eliberare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. În balon de sticlă cu apă s-a dizolvat pepsina, s-a strecurat în flaconul de eliberare, s-a adăugat acidul clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În balon de sticlă, pepsina s-a dizolvat în acid, s-a strecurat în flaconul de livrare, s-a adăugat apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. În balon de sticlă, s-a dizolvat pepsina în apa acidulată, s-a filtrat în flaconul de eliberare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați la ce pH se manifestă activitatea soluției de pepsină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1,8 – 2,0",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 1,6 – 1,7",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 1,5 – 1,6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 3,0 – 4,0",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 4,0 – 5,0",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Numiți cum se eliberează de impurităţi mecanice la necesitate soluţiile cu conţinut de pepsină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se filtrează prin hârtie de filtru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se strecoare prin tampon de vată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se filtrează prin filtru de sticlă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se strecoare prin strat dublu de tifon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se trece prin cărbune activat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Indicați de ce concentrație se prepară mucilagul de amidon conform cerinţelor DAN:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 1%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 2%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. În concentraţie după masă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. În concentraţie după volum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Indicați în lipsa indicaţiilor în reţetă, de ce concentrație se va prepara mucilagul de amidon conform cerințelor FR X:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 3%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 6%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 2%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. După volum",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Indicați pentru prepararea mucilagului de amidon de 2%, trebuie prealabil de preparat amestecul cu apă rece din amidon în cantitate de:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 4 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 8 ml",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 6 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 10 ml",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 20 ml",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați care este rolul metilcelulozei în picăturile oftlamice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antioxidant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Conservant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Prolongator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Stabilizator al proceselor chimice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Solubilizant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați care este rolul metilcelulozei spre deosebire de substanţele auxiliare nipazol, nipagina, în picăturile of- talmice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Antioxidant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Conservant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Prolongator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Stabilizator al proceselor chimice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Solubilizant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Indicați în tehnologia formelor medicamentoase esterii celulozei se folosesc în calitate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Prolongatori al activităţii substanţelor medicamentoase în picături oftalmice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Prolongatori al activităţii substanţelor medicamentoase în soluţii injectabile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Stabilizatori în emulsii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ca excipienţi pentru unguente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Conservanţi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Numiți rolul alcoolului polivinilic în tehnologia formelor medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Emulgator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Agent de îngroşare în suspensii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Stabilizator al suspensiilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Soluţie 10% – excipient pentru unguente",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Antioxidant",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Enumărați procesele care pot apărea la păstrarea incorectă a soluţiilor substanțelor macromoleculare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Salifiere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea gelurilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Coacervare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatinare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sedimentare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Indicați ce component nu provoacă salifierea în soluțiile substanțelor macromoleculare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Electroliţii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Siropul de zahăr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcoolul etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apele aromatice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Numiți ce indicator nu poate produce coagularea în soluţiile coloidale:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Prezența electroliţilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Prezența glicerinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Prezența alcoolului etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Schimbarea temperaturii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apa purificată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Numiți sub acțiunea căror factori pot coagula soluţiile coloizilor protejaţi:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Luminii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Păstrării limitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Răcirii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Păstrării îndelungate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Electroliţilor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Numiți pentru care substanțe medicamentoase este caracteristică starea coloidală în apă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Colargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Protargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gume",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ihtiol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Numiți la prepararea cărei soluții, substanța medicamentoasă se dispersează cu apă purificată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Colargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de etacridina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Numiți la prepararea cărei soluții, substanța medicamentoasă se dispersează cu apă purificată:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Colargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxid de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mentol",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați tehnologia de preparare a soluţiei de colargol:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Se dizolvă în apă fierbinte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se triturează cu apa până la dizolvare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se presoară pe suprafaţa apei pentru turgesciere şi dizolvarea ulterioară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dizolvă la încălzire pe baia de apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se amestecă cu câteva picături de glicerină şi se adaugă la apa purificată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Numiți cum a fost dizolvat colargolul la prepararea soluției după prescripție: Rp.: Sol. Collargoli 2% – 300 ml M.D.S. Pentru microclisme.",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. L-a triturat în mojar cu apă purificată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. L-a dizolvat în balon cu apă fierbinte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. L-a presurat pe suprafaţa apei într-un vas cu suprafaţă mare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. L-a dizolvat în flaconul de livrare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. L-a dizolvat în ceaşcuţa de porţelan, apoi a transferat în flaconul de livrare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Numiți la prepararea soluției de colargol, ce materiale se vor folosi pentru separarea de impurităţi mecanice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Tampon de vată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Strat dublu de tifon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Filtru de hârtie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Filtru de sticlă N1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Filtru de sticlă N2",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Indicați la prepararea cărei soluții, substanța medicamentoasă se presoară pe suprafaţa apei purificate, neagitând conținutul:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Colargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Pepsina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Amidon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Protargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Furacilina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Indicați tehnologia de preparare a soluţiei de protargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se amestecă cu apă până la dizolvare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se dizolvă în apă fierbinte",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se dizolvă la încălzire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dizolvă la amestecarea intensivă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se presoară pe suprafaţa apei purificate şi se lasă până la dizolvare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Numiți particularitatea tehnologiei soluţiei de protargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Se dizolvă în apă fiind triturat la mojar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Se dizolvă în apă caldă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Se presoară pe suprafaţa apei şi se lasă până la dizolvare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dizolvă în balon de sticlă cu apă rece",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. În flaconul de livrare se cântăreşte protargolul, se măsoară apa, bine se agită",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Indicați conţinutul oxidului de argint în protargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 7-8%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 9-10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 15%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Numiți care este conţinutul de proteine în protargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 20%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 92%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 8%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 7%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Numiți care este conţinutul de proteine în protargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 92%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 100%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 7%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați conţinutul oxidului de argint în colargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 70-80%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 9-10%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 30%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 15%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Numiți care este conţinutul de proteine în colargol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 10-20%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 20-30%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 90%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 70-80%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 92%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Numiți ce substanță medicamentoasă se obține din pește:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Colargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ihtiol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Gelatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Colagen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Indicați ce substanță medicamentoasă prezintă amestecurile de sulfide, sulfaţi, sulfonaţi, obţinuţi la antrenarea uscată a şisturilor cristaline de bitum:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Colargolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Protargolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Ihtiolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gelatina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Indicați ce substanță medicamentoasă prezintă amestecurile de sulfide, sulfaţi, sulfonaţi, obţinuţi la antrenarea uscată a şisturilor cristaline de bitum:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ihtiolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gelatina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Colargolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amidonul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Extractul de mătrăgună",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Indicați ce se obține la antrenarea uscată a şisturilor cristaline de bitum:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ihtiol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Protargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Colargol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Amestecurile de sulfiţi, sulfaţi şi sulfonaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactat de etacridină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Indicați acțiunile farmacistului la prepararea soluţiei de ihtiol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. În flaconul de livrare a cântărit ihtiol, a adăugat apă şi a strecurat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. A cântărit ihtiolul în mojar apoi l-a triturat cu apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. A întrodus în flacon apa purificată, a adăugat ihtiolul, a strecurat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. A cântărit ihtiolul în ceaşcuţa de porţelan amestecând cu o cantitate mică de apă purificată, apoi a adăugat restul apei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. A cântărit ihtiolul în balon de sticlă, a adăugat apa, a dizolvat şi a filtrat conținutul în flaconul de livrare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Numiți sub acțiunea căror factori poate coagula soluţia de ihtiol:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Electroliţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Etanolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Siropului de zahăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Apei purificate calde",
+        "correct": false,
+        "image_only": false,
+        "image": "images/q55_option5.png"
+      }
+    ],
+    "source_page": 20,
+    "warnings": [
+      "у вариантов [5] есть и текст, и изображение"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Numiți sub acțiunea căror factori poate coagula soluţia de colargol:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Apei pentru injecții",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Electroliţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Etanolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Siropului de zahăr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicerinei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  }
+]

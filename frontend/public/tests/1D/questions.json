@@ -1,0 +1,2218 @@
+[
+  {
+    "id": 1,
+    "question": "Criteriul ce stă la baza clasificării chimice a substanțelor medicamentoase este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metodele chimice de analiză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Natura substanței",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Metodele fizico-chimice de analiză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Structura chimică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Analiza funcțională",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": [
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Căile de elaborare a substanţelor medicamentoase noi sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Studierea metabolismului compuşilor chimici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Screening farmacologic a substanţelor chimice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reproducerea compuşilor biologic activi naturali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Studierea efectelor adverse ale substanţelor medicamentoase cunoscute",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Modificarea structurii compuşilor biologic activi naturali",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Criteriile analizei farmaceutice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reproductibilitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Concentrația reagenților",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Selectivitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Exactitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sensibilitatea",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Criteriile subiective de apreciere a calităţii medicamentelor sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Culoarea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mirosul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Indicele de refracţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aspectul exterior (descrierea)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de topire",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Criteriile obiective de apreciere a calităţii substanțelor medicamentoase sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Valoarea pH-lui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Temperatura de fierbere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aspectul exterior (descrierea)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Indicele de refracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de topire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Constantele fizico-chimice care se folosesc în analiza farmaceutică la determinarea identităţii substanţelor me- dicamentoase sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Puterea rotatorie specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solubilitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbanța specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Indicele de refracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Temperatura de topire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Determinările care se referă la controlul purităţii substanțelor medicamentoase conform DAN sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Cenuşa de sulfaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Impurități neorganice şi limita admisibilă de impurităţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Impurități specifice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Temperatura de topire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Pierderea în masă la uscare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Impurităţile neorganice determinarea cărora este prevăzută în DAN sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Zinc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fier",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metale grele",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Grupa funcțională este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică substituită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică enolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": [
+      "images/q9_prompt_1.png"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Grupa funcțională este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Eterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminica alifatică secundară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aldehidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q10_prompt_1.png"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Grupa funcțională este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Carboxilică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Halogen legat covalent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aldehidică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q11_prompt_1.png"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Grupa funcțională este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Eterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Azot terțiar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică alcoolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Esterică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": [
+      "images/q12_prompt_1.png"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Grupa funcțională este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidroxilică alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": [
+      "images/q13_prompt_1.png"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Substanța medicamentoasă care colorează stratul cloroformic în galben-brun la adăugarea cloraminei și acidului clorhidric este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Substanța medicamentoasă care colorează stratul cloroformic în violet la adăugarea nitritului de sodiu și acidu-lui sulfuric diluat este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Substanța medicamentoasă care colorează flacăra în galben este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfat de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Substanțele medicamentoase care colorează flacăra sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromura de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Carbonatul de litiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfatul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorura de calciu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Substanțele medicamentoase care ard cu flacără cu margini verzi la dizolvarea în alcool etilic sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Tiosulfat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Tetraborat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxid de aluminiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Impuritatea de cloruri în apa purificată se determină cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Impuritatea de sulfați în apa purificată se determină cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de bariu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Impuritatea de calciu în apa purificată se determină cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Nitratul de argint se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Mercurimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tiocianometrică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Acidul clorhidric se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iodometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Acidul clorhidric se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Alcalimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Fajans",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Wolhard",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Peroxidul de hidrogen se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bicromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Peroxidul de hidrogen se dozează prin metode:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Argintometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitritometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Permanganatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Peroxidul de hidrogen și sulfatul de fier pot fi determinate cantitativ prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Permanganatometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Sulfatul de zinc și sulfatul de magneziu pot fi determinate cantitativ prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Fajans",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Sulfatul de zinc se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Tetraboratul de sodiu se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Clorura de calciu se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Fajans",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Wolhard",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Substanțele medicamentoase care se dozează prin metoda complexonometrică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulfat de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Tetraborat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de zinc",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Substanțele medicamentoase care se dozează prin metoda alcalimetrică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acid boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidrocarbonat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Tetraborat de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid clorhidric diluat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Reactivul care se adaugă pentru intensificarea proprietăţilor acide ale acidului boric la dozarea alcalimetrică es- te:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acetonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Glicerină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Eter",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Rolul glicerinei la dozarea acidului boric prin metoda alcalimetrică este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Intensifică proprietățile bazice ale acidului boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Intensifică proprietățile acide ale acidului boric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Intensifică proprietățile amfotere ale acidului boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Servește ca soluție titrantă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Servește ca indicator",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Cationul de sodiu se identifică prin reacția chimică cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Zincuranilacetat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Difenilamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de fer (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Cationul de fier bivalent (Fe² ⁺) se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Rodanură de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hexacianoferat de potasiu (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Dimetilglioximă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Sulfatul de fier (II) se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Dimetilglioximă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hexacianoferat de potasiu (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hexacianoferat de potasiu (IV)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de bariu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Cationul de magneziu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidrogenfosfat de sodiu şi amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 8-oxichinolină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid sulfuric",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Acidul boric se identifică prin reacțiile chimice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea esterului etilacetic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Formarea esterului boroetilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea rozocianinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu alizarina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cu ninhidrina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Clorura de potasiu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Zincuranilacetat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hexanitritcobaltit de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Bromura de sodiu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Zincuranilacetat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloramina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Iodura de potasiu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Zincuranilacetat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Nitrit de sodiu în mediu acid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Fluorura de sodiu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Zincuranilacetat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorura de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Alizarinat de zirconiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorura de bariu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Clorura de calciu se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxalat de amoniu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloramina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Zincuranilacetat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Nitratul de argint se identifică prin reacțiile chimice cu:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acid clorhidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid tartric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloramina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Difenilamina în acid sulfuric",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Substanțele medicamentoase care formează precipitat alb cazeos, solubil în soluţie de amoniac la adăugarea soluției de azotat de argint şi acid azotic diluat sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorura de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați concentrația soluției concentrate a peroxidului de hidrogen:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 29-35%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 29-31%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 3-5%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 8,2-8,4%",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 24,8-25,2%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Factorii care contribuie la descompunerea peroxidului de hidrogen sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Temperatura",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Mediul alcalin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Oxidanții și reducătoria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Apa purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lumina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Produșii degradării soluției alcolice de iod 10% sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aldehidă formică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aldehidă acetică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid acetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid iodhidric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid formic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Indicați formula chimică a peroxidului de magneziu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. H ₂O₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. MgO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. CO(NH₂  )₂ ·H₂ O₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. BaO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. MgO + MgO₂",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 18,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Indicați preparatele coloidale ale nitratului de argint:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Colargol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Zinchita",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidroperita",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloramina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Protargol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Indicați compoziția protargolului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 70% de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 8-9% de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 70% de azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 8-9% de azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Albumine",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Indicați compoziția colargolului:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. 70% de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. 8-9% de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 70% de azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 8-9% de azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Substanțe albuminoide",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 19,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 55,
+    "question": "Clorura de calciu are acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Antialergică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Antiinflamatoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Diuretică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hemostatică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Hemolitică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 56,
+    "question": "Sulfat de magneziu are acțiune:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Spasmolitică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Anticonvulsivă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sedativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Analgezică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Antiemetică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 57,
+    "question": "Mediul reacţiei la determinarea cantitativă Argintometrică Mohr trebuie să fie:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Slab bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Neutru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Puternic bazic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Puternic acid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 20,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 58,
+    "question": "Indicatorul utilizat la titrarea argintometrică Mohr este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Bicromat de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromat de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rodanură de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alauni de fier amoniacali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganat de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 59,
+    "question": "Reacțiile chimice ale dozării clorurii de sodiu prin metoda Argintometrică Mohr sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. AgNO₃ + NH ₄SCN → AgSCN + NH ₄NO₃",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. NaCl + AgNO₃ → AgCl↓ + NaNO₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 2AgNO₃ + K ₂CrO₄ → Ag ₂CrO₄ + 2KNO₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. NaCl + Zn[(UO ₂ )₃ (CH ₃COO)₈ ] + CH ₃COOH + H ₂O → NaZn[(UO ₂ )₃ (CH ₃COO)₉ ]·9H₂ O + HCl",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 3NH ₄SCN + FeNH ₄(SO ₄ )₂ → Fe(SCN)₃ + 2(NH ₄ )₂ SO₄",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Metoda de dozare în care se utilizează indicatorii de adsorbţie este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bromatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Titrarea acido-bazică în mediu anhidru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Fajans",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Titrarea acido-bazică în mediu apos",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 21,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Indicatorul utilizat la titrarea iodurilor prin metoda argintometrică Fajans este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Albastru de bromfenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Fenolftaleină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Murexid",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Eozinat de sodiu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 62,
+    "question": "Indicatorii utilizați în metoda argintometrică Fajans sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Eozionat de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Fluoresceină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Albastru de bromfenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fenolftaleină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Murexid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 63,
+    "question": "Indicatorii utilizați în titrarea complexonometrică sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenolftalină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Murexid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Metiloranj",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Eroicrom negru",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Eroicrom albastru",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 22,
+    "warnings": [],
+    "question_images": []
+  }
+]

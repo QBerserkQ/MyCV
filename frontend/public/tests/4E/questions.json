@@ -1,0 +1,1682 @@
+[
+  {
+    "id": 1,
+    "question": "La cromoproteine se referă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Nucleoproteinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Metaloproteinele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Flavoproteinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hemoproteinele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fosfoproteinele",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Hemoproteinele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Sunt proteine simple",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Toate hemoproteinele conţin protoporfirina IX şi Fe²⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "La hemoproteine se referă hemoglobina şi mioglobina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La hemoproteine se referă catalaza, citocromii, peroxidazele",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mioglobina este o proteină oligomeră",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Biosinteza hemului (selectaţi substanţele necesare):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glutamina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glicina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Succinil-CoA",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fe²⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Acidul aspartic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 2,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Biosinteza hemului (prima reacţie):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Gly + succinil-CoA → acid delta-aminolevulinic + HS-CoA + CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gly + succinil-CoA + ATP → acid delta-aminolevulinic + HS-CoA + CO₂ + ADP + H ₃PO₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de delta-aminolevulinat sintaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de delta-aminolevulinat decarboxilaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este reglată prin inducţie-represie de hem",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Biosinteza hemului (a doua reacţie):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "2 molecule de acid delta-aminolevulinic + ATP → porfobilinogen + ADP + H ₃PO₄ + H ₂O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "2 molecule de acid delta-aminolevulinic → porfobilinogen + 2H ₂O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de porfobilinogen sintetaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de delta-aminolevulinat dehidrataza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Coenzima este piridoxalfosfatul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Biosinteza hemului (transformarea protoporfirinei IX în hem):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Protoporfirina IX + Fe³⁺ → hem + 2H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Protoporfirina IX + Fe²⁺ → hem + 2H⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de enzima fierochelataza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este activată alosteric de hem",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Deficienţa enzimei conduce la protoporfirie primară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 3,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Porfiriile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Porfiriile primare sunt determinate de deficienţele enzimelor implicate în catabolismul hemului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Porfiriile primare sunt determinate de deficienţele enzimelor implicate în biosinteza hemului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Porfiriile primare sunt determinate de deficienţele enzimelor implicate în catabolismul bazelor azotate purinice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Se caracterizează prin excreţia crescută de porfirine şi precursori ai acestora",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Porfiriile sunt exclusiv cutanate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Porfiriile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Porfiriile primare sunt determinate de deficienţele enzimelor implicate în catabolismul hemului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Porfiriile primare sunt determinate de deficienţele enzimelor implicate în biosinteza hemului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Se mai numesc ictere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Mai frecvente sunt porfiriile hepatice şi eritropoietice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Porfiriile sunt exclusiv cutanate",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Hemoglobina (Hb) participă la:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Transportul sangvin al O₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Transportul sangvin al CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reglarea echilibrului fluido-coagulant",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Transportul sangvin al fierului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reglarea echilibrului acido-bazic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 4,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Catabolismul hemoglobinei (Hb):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Succesiunea corectă a transformărilor este: Hb → verdoglobină → biliverdină → bilirubină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Succesiunea corectă a transformărilor este: Hb → biliverdină → verdoglobină → bilirubină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile au loc în celulele sistemului reticulo-endotelial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile au loc în hepatocite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţiile au loc în sânge",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Catabolismul hemoglobinei (Hb) (transformarea Hb în biliverdină):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Iniţial are loc detaşarea globinei de la hem",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ulterior are loc oxidarea fierului şi desfacerea inelului porfinic cu obţinerea biliverdinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Iniţial are loc oxidarea fierului şi desfacerea inelului porfinic cu obţinerea verdoglobinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ulterior de la verdoglobină se detaşează globina şi Fe³⁺ cu obţinerea biliverdinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hb se transformă direct în biliverdină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Catabolismul hemoglobinei (Hb) (transformarea biliverdinei în bilirubină):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc în hepatocite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Are loc în celulele sistemului reticulo-endotelial",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Biliverdină + NAD⁺ → bilirubină + NADH + H⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Biliverdină + NADPH + H⁺ → bilirubină + NADP⁺",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de biliverdin dehidrogenaza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 5,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Selectați coenzima necesară pentru transformarea biliverdinei în bilirubină:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "NADPH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "NADH",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "NAD⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "NADP⁺",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "FADH₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Bilirubina indirectă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o substanţă foarte solubilă în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Circulă în plasmă în stare liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este transportată de albumine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-albumină se numeşte bilirubină liberă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-albumină se numeşte bilirubină conjugată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Bilirubina indirectă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este o substanţă puţin solubilă în apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Circulă în plasmă în stare liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este transportată de albumine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-albumină se numeşte bilirubină liberă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-albumină se numeşte bilirubină conjugată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 6,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "Bilirubina indirectă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este captată din sânge prin intermediul receptorilor specifici ai hepatocitelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este transportată în microzomi de ligandine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În microzomi se supune fosforilării pentru a preveni reîntoarcerea în sânge",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În microzomi se supune conjugării cu acidul glucuronic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Agent de conjugare este UDP-glucoza",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "Indicați unde are loc conjugarea bilirubinei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Enterocite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hepatocite",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Eritrocite",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Intestinul gros",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sânge",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Conjugarea bilirubinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Agent de conjugare este UDP-glucuronatul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima ce catalizează conjugarea este UDP-glucuronil-transferaza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În rezultatul conjugării bilirubina devine mai puţin solubilă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-acid glucuronic se numeşte bilirubină liberă (indirectă)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Complexul bilirubină-acid glucuronic se numeşte bilirubină conjugată (directă)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 7,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "Excreţia renală a pigmenţilor biliari:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Urina persoanelor sănătoase nu conţine pigmenţi biliari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stercobilinogenul urinar este cel reabsorbit prin vena porta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Stercobilinogenul urinar este cel reabsorbit prin venele hemoroidale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "O parte din urobilinogenul reabsorbit din intestin în sânge trece în urină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bilirubina conjugată poate trece în urină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Bilirubina serică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Constituie 8,5-20,5 μmol/L",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşterea concentraţiei bilirubinei serice se manifestă prin ictere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În condiţii fiziologice în ser predomină bilirubina conjugată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În condiţii fiziologice în ser este prezentă exclusiv bilirubina liberă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Determinarea fracţiilor bilirubinei permite diagnosticul diferenţial al icterelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Cauzele icterelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Creşterea vitezei de formare a bilirubinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diminuarea degradării hemoproteinelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea capacităţii de captare a bilirubinei de către ficat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scăderea capacităţii ficatului de a conjuga bilirubina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mărirea capacităţii ficatului de a conjuga bilirubina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 8,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "Cauzele icterelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Perturbarea eliminării bilirubinei din hepatocite în bilă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Mărirea capacităţii de captare a bilirubinei de către ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Diminuarea sintezei hemoglobinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tulburări extrahepatice ale fluxului biliar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Diminuarea formării bilirubinei în celulele sistemului reticulo-endotelial",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Icterul neonatal:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este determinat de o hemoliză intensă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este determinat de o „imaturitate” a ficatului de a prelua, conjuga şi excreta bilirubina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Creşte preponderent concentraţia bilirubinei conjugate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bilirubina neconjugată trece bariera hemato-encefalică şi provoacă encefalopatie toxică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În icterul neonatal fenobarbitalul nu influenţează metabolizarea bilirubinei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Icterul prehepatic (hemolitic):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este determinat de diminuarea capacităţii de captare a bilirubinei de către ficat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este determinat de hemoliza acută şi hemoliza cronică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "În ser se măreşte preponderent concentraţia bilirubinei conjugate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Conjugarea bilirubinei în ficat este dereglată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În ser creşte preponderent cantitatea bilirubinei libere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 9,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "Icterul hepatic este determinat de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Hemolize masive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hepatite virale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Ciroze hepatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Afecţiuni biliare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Hepatopatii alcoolice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "Icterul hepatic premicrozomial:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este specific sindromului Gilbert şi sindromului Crigler-Najjar I şi II",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sindromul Crigler-Najjar este cauzat de deficienţa UDP-glucuronil-transferazei specifice pentru conjugarea bilirubinei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sindromul Crigler-Najjar este cauzat de o hemoliză intensă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În sindromul Crigler-Najjar I fenobarbitalul ameliorează metabolizarea bilirubinei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sindromul Gilbert este cauzat de deficienţa captării bilirubinei de către ficat",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Icterul hepatic (modificările pigmenţilor biliari):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Bilirubina totală – cantitatea micşorată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Bilirubina liberă – cantitatea mărită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Bilirubina conjugată – cantitatea mărită",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pigmenţi biliari în intestin – cantitatea crescută",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "În urină apare bilirubina conjugată",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 10,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Digestia nucleoproteinelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Componenta proteică se scindează exclusiv în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acizii nucleici se scindează în stomac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acizii nucleici se scindează în intestinul subţire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scindarea acizilor nucleici are loc preponderent hidrolitic sub acţiunea DNA-zelor şi RNA-zelor pancreatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Scindarea acizilor nucleici are loc preponderent fosforilitic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Inozinmonofosfatul (IMP):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Este intermediar în sinteza nucleotidelor pirimidinice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este intermediar în sinteza nucleotidelor purinice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este precursor în sinteza AMP-lui şi GMP-lui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este precursor în sinteza UMP-lui şi CMP-lui",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este produsul catabolismului AMP-lui şi GMP-lui",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "Sinteza GMP-lui din inozinmonofosfat (IMP):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc prin patru reacţii succesive",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru GMP este glutamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru GMP este acidul aspartic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesită consum de energie sub formă de GTP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Procesul este activat de ATP",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 11,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Sinteza GMP-lui din inozinmonofosfat (IMP):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Are loc prin două reacţii succesive",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru GMP este glutamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru GMP este acidul aspartic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Necesită consum de energie sub formă de GTP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Procesul este activat de ATP",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "Reglarea sintezei nucleotidelor purinice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Fosforibozil-pirofosfat-sintetaza (PRPP-sintetaza) este enzimă alosterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Amidofosforiboziltransferaza este enzimă alosterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "AMP şi GMP activează PRPP-sintetaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "ATP şi GTP activează amidofosforiboziltransferaza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Nucleotidele adenilice şi guanilice inhibă enzimele reglatoare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Reglarea sintezei nucleotidelor purinice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "GMP activează sinteza proprie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMP activează sinteza proprie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "AMP inhibă sinteza proprie şi sinteza inozinmonofosfatului (IMP)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "GMP inhibă sinteza proprie şi sinteza IMP-lui",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "ATP este utilizat la sinteza GMP-lui, iar GTP este utilizat la sinteza AMP-lui",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 12,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Reutilizarea bazelor purinice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Calea majoră este condensarea bazei purinice cu fosforibozil-pirofosfatul (PRPP)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "PRPP + adenină → AMP + H ₄ P ₂O ₇; enzima adenin-fosforibozil-transferaza (APRT)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "PRPP + guanină → GMP + H ₄ P ₂O ₇; enzima hipoxantin-guanin-fosforibozil-transferaza (HGPRT)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Activitatea înaltă a HGPRT poate cauza guta",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "HGPRT posedă specificitate absolută de substrat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Produsul final în catabolismul purinelor este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Uree",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acid uric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Hipoxantină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Xantină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "IMP",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Guta:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Principala modificare biochimică în gută este uremia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Principala modificare biochimică în gută este hiperuricemia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este cauzată de defecte ereditare ale enzimelor implicate în sinteza ureei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Este cauzată de defecte ereditare ale enzimelor implicate în sinteza nucleotidelor purinice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Este cauzată de defecte ereditare ale enzimelor implicate în catabolismul nucleotidelor purinice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 13,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Selectaţi manifestările clinice ale gutei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Artrită gutoasă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Xantoame cutanate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Tofi gutoşi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Nefrolitiază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Litiază biliară",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "Indicați sursele atomilor N și C pentru inelul purinic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Gln, Asp, Gly, CO₂ , formil-THF",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Gln, Ala, metilen-THF",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Cys, Arg, Tyr, metil-THF",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Asn, piruvat, Ser, S-adenozilmetionina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Glu, Asn, Gly, CO₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Indicați sursele atomilor C și N pentru inelul pirimidinic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Gln, Asp, CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Glu, Ala, CO₂",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ser, acetil-CoA, Gly",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Gln, acetil-CoA, Met",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Ala, acetil-CoA, succinil-CoA",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 14,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Sursele atomilor inelului pirimidinic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Glicina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul aspartic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Derivaţii tetrahidrofolatului (THF)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "CO₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Asparagina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Sinteza nucleotidelor pirimidinice (formarea carbamoilfosfatului):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Pentru sinteza carbamoilfosfatului se utilizează o moleculă de ATP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru carbamoilfosfat este amoniacul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru carbamoilfosfat este glutamina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Pentru sinteza carbamoilfosfatului se utilizează o legătură macroergică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Carbamoilfosfatul este un compus macroergic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Sinteza nucleotidelor pirimidinice (formarea carbamoilfosfatului):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "HCO₃⁻ + Gln + 2ATP + H ₂O → carbamoilfosfat + Glu + 2ADP + H ₃PO₄",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "HCO₃⁻ + NH₄⁺ + 2ATP + H ₂O → carbamoilfosfat + 2ADP + H ₃PO₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "HCO₃⁻ + NH₄⁺ + ATP + H ₂O → carbamoilfosfat + ADP + H ₃PO₄",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este carbamoilfosfatsintetaza II (citoplasmatică)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Enzima este carbamoilfosfatsintetaza I (mitocondrială)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 15,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Biosinteza nucleotidelor citidilice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "CTP se sintetizează din UTP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "CMP se sintetizează din UMP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru citozină este amoniacul liber",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Sursă de grupare amino pentru citozină este Gln",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Sinteza este cuplată cu hidroliza ATP-lui până la ADP şi H ₃PO₄",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Biosinteza nucleotidelor timidilice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Precursorul nucleotidelor timidilice este UMP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Precursorul nucleotidelor timidilice este dUMP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Donator de grupare –CH₃ pentru timină este S-adenozilmetionina (SAM)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Donator de grupare –CH₃ pentru timină este N ⁵,N¹ ⁰-CH₂ -THF (tetrahidrofolat)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Donator de grupare –CH₃ pentru timină este metionina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Biosinteza nucleotidelor timidilice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Precursorul nucleotidelor timidilice este UMP",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Precursorul nucleotidelor timidilice este dUMP",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Donator de grupare –CH₃ pentru timină este S-adenozilmetionina (SAM)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Donator de grupare –CH₃ pentru timină este N ⁵,N¹ ⁰-CH₂ -THF (tetrahidrofolat)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Fluoruracilul inhiba ireversibil timidilatsintaza",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 16,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Biosinteza dezoxiribonucleotidelor:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Dezoxiribonucleotidele se formează prin reducerea ribonucleotidelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Iniţial are loc formarea dezoxiribozei din riboză, care ulterior interacţionează cu baza azotată corespunzătoare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Reacţia este catalizată de o reductază care conţine tioredoxină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Tioredoxina este o proteină ce conţine 2 grupări –SH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "La reducerea tioredoxinei participă FADH₂",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Selectaţi produşii catabolismului uracilului şi al citozinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "CО₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "NH₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-alanina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul beta-aminoizobutiric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Beta-alanina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Selectaţi produşii catabolismului timinei:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "CО₂",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "NH₃",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Alfa-alanina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "Acidul beta-aminoizobutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "Beta-alanina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": 17,
+    "warnings": [],
+    "question_images": []
+  }
+]
