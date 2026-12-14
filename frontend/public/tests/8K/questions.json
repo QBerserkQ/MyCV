@@ -1,0 +1,1857 @@
+[
+  {
+    "id": 1,
+    "question": "Sursa primordială de energie a celulei nervoase este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. glicogenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. trigliceridele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. glucoza",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. aminoacizii esenţiali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. acizii graşi liberi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Macronutrienții de bază în alimentația omului sănătos sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. glucide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. lipide",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. proteine",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. alcool",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. vitamine",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 3,
+    "question": "Care dintre următorii acizi graşi sunt esenţiali?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. acidul alfa linolenic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. acidul erucic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. acidul linoleic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. acidul palmitic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. acidul stearic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Cele mai mari grupe de carbohidrați sunt reprezentate de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. zaharuri simple",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. carbohidrați complecși",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. aminoacizi esențiali",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. acizi garși polinesaturați",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. fibre alimentare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Acizii grași se clasifică în:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. saturați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. nesaturați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. transnesaturați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. simpli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. compuși",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Corpii cetonici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. acetona",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. leucina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. acidul aceto-acetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. acidul beta-hidroxibutiric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. acidul glutamic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Simptomele asociate pancreatitei cronice pot cuprinde:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. dureri abdominale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. meteorism",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. creșterea în greutate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. diaree cu steatoree",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. icter",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Factorii care scadriscul cardiovascular:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. fumatul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. sedentarismul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. vitaminele antioxidante",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. fibrele alimentare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. aportul crescut de acizi grași nesaturați trans",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "La alimente permise în sarcină se referă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. carne crudă sau incomplet gătită termic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. ouă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. ceai verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. băuturi energizante",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. băuturi alcoolice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 10,
+    "question": "Selectați parametrul care stă la baza evaluării creșterii în greutate pe parcursul sarcinii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. necesitățile calorice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. indicele masei corporale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. cantitatea alimentelor ingerate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. necesitățile fiziologice ale organismului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. necesitățile fiziopatologice ale organismului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Care dintre următoarele afirmații referitoare la diversificare sunt adevărate?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. se începe cu copilul în perfectă stare de sănătate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. se poate efectua şi cu două sau chiar mai multe alimente noi administrate simultan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. dacă un aliment nu este tolerat, acesta nu va putea fi administrat copilului decât după vârsta de 3 ani",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. în caz de refuz al unui aliment recomandat pentru vârsta respectivă, părintele va insista cu administrarea lui, deoarece în caz contrar pot surveni carenţe nutriţionale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. introducerea unui aliment nou se va face progresiv, iar administrarea lui se va realiza cu linguriţa",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Începând cu vârsta de 10 luni (nu mai devreme) se pot administra copilului următoarele alimente:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. orez",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. biscuiţi",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. pește",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. carnea de vită",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. albuș de ou",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 13,
+    "question": "Indicați situațiile necesității suplinirii dietei în perioada de sarcină:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. risc de avort spontan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. sarcină în adolescență",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. istoric familial de malformații cauzate de deficit de nutrient",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. regim alimentar divers",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. regim alimentar vegan",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 14,
+    "question": "Depășirea dozei zilnice recomandate de acest nutrient prezintă risc de teratogenitate:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. vitamina B12",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. acidul L-ascorbic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. vitamina K",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. vitamina A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 15,
+    "question": "Unul din factori, care poate scădea riscul de interacțiune dintre alimente și medicamente este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. micșorarea dozei de medicament",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. administrarea nutraceuticelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. administrarea medicamentelor doar cu apă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. administrarea medicamentelor înainte de masă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. divizarea medicamentelor în jumătăți",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 16,
+    "question": "În managementul nutrițional al osteoporozei, care dintre următoarele asocieri de suplimente optimizează cel mai eficient absorbția și fixarea calciului în matricea osoasă?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Calciu + Vitamina C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Calciu + Vitamina D3 + Vitamina K2",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Calciu + Zinc + Fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Calciu + Vitamina E + Magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Calciu + Vitamina B12",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 17,
+    "question": "La un pacient cu boală cronică de rinichi în stadiu avansat, ce supliment alimentar este contraindicat din cauza riscului de hipercalemie severă?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina B6",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Coenzima Q10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. CaCO3",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. KCl / suplimente cu potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid folic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 18,
+    "question": "Care dintre următoarele suplimente este recomandat în mod specific pentru reducerea nivelului de trigliceride la pacienții cu hipertrigliceridemie severă și risc de pancreatită?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acizi grași Omega-3 în doze farmacologice (2-4 g/zi)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina E în doze mari",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Picolinat de crom",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Extract de ceai verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Spirulină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 19,
+    "question": "În anemia feroprivă, administrarea concomitentă a cărei vitamine crește absorbția intestinală a fierului non-hemic prin reducerea Fe3+ la Fe2+?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina D3",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina B9",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina C",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina K1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina B1",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 20,
+    "question": "Ce supliment nutrițional manifestă efect demonstrat de scădere a homocisteinelor plasmatice (factor de risc cardiovascular) la pacienții cu hiperhomocisteinemie?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina A",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina B9 combinat cu Vitamina B6 și B12",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Seleniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lecitină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Coenzima Q10",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Un pacient aflat sub tratament cronic cu anticoagulante orale de tip antivitamina K (ex. Acenocumarol/Warfarină) trebuie să evite suplimentarea excesivă cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vitamina C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina D",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina K",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Magneziu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 22,
+    "question": "În degenerescența maculară legată de vârstă (DMLV), formula AREDS2 recomandă suplimentarea carotenoidelor specifice care se acumulează la nivelul maculei. Acestea sunt:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Beta-caroten și Licopen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Luteină și Zeaxantină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Astaxantină și Retinol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Fitoen și Fitofluen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alpha-caroten și Betaină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Ce aminoacid este utilizat ca supliment alimentar pentru stimularea sintezei de oxid nitric (NO), fiind indicat ca adjuvant în disfuncția erectilă ușoară și hipertensiunea arterială ușoară?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. L-Triptofan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. L-Glutamină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. L-Metionină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. L-Lizină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. L-Arginină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "La pacienții cu diabet zaharat de tip 2, ce oligoelement este frecvent suplimentat pentru îmbunătățirea sensibilității receptorilor la insulină și potențarea semnalizării insulinice?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Iod",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Mangan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Crom (picolinat de crom)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Fluor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 25,
+    "question": "În sindromul de intestin iritabil (SII) cu predominanța balonării și a meteorismului, care dintre următoarele măsuri nutriționale și suplimente au dovedit eficiență?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Probioticele din tulpinile Bifidobacterium și Lactobacillus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dieta bogată în carbohidrați ușor fermentabili",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dieta săracă în oligozaharide, dizaharide, monozaharide și polioli fermentabili",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suplimentarea cu ulei de mentă în capsule enterosolubile",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Doze mari de fier oral necomplexat",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 26,
+    "question": "La pacienții cu alcoolism cronic sau malnutriție severă, deficitul căror vitamine necesită corectare?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vitamina B1",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina B6",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Vitamina B12",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina B9",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Vitamina K2",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 27,
+    "question": "Care dintre următoarele afirmații legate de suplimentarea cu Magneziu în patologia cardiovasculară și neurologică sunt corecte?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Magneziul contribuie la prevenirea crampelor musculare și a spasmofiliei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Magneziul este contraindicat în aritmiile cardiace",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Magneziul actionează ca un blocant natural al canalelor de calciu, favorizând vasodilatația",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Deficitul de magneziu poate agrava hipertensiunea arterială",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Magneziul reduce excitabilitatea neuronală",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "În boala cronică de ficat, ce suplimente hepatoprotectoare și antioxidante sunt utilizate ca adjuvant?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Silimarină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Phospholipide esențiale",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. N-Acetilcisteină (NAC)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Doze toxice de Vitamina A sintetizată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Acid alfa-lipoic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Ce suplimente și nutrienți sunt recomandate pacienților cu gută pentru reducerea frecvenței atacurilor de gută?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Suplimentare excesivă cu purine și fructoză concentrată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Vitamina C (favorizează excreția urinară a acidului uric)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hidratare optimă cu ape minerale bicarbonatate (alcalinizarea urinei)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Extract de cireșe (rich în antocianine)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Omega-3 cu efect antiinflamator",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 30,
+    "question": "În prevenția defectelor de tub neural la făt, ce recomandări nutriționale și de suplimentare se aplică femeilor aflate în perioada de preconcepție și în primul trimestru de sarcină?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Suplimentarea cu Acid folic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Utilizarea formei active 5-MTHF (5-methyltetrahydrofolate) la persoanele cu mutație MTHFR",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Evitarea completă a tuturor vitaminelor din grupul B",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. O dietă bogată în legume cu frunze verzi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Suplimentarea cu doze teratogene de Vitamina A",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 31,
+    "question": "Care dintre următoarele suplimente pot interacționa negativ cu tratamentul anticoagulant cu Warfarină / Acenocumarol prin creșterea riscului de sângerare?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Vitamina K1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Extract de usturoi în doze mari",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Ginkgo biloba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Ginseng",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Doze mari de Vitamina E",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 32,
+    "question": "În managementul sarcopeniei și al pierderii de masă musculară la pacienții vârstnici sau oncologici, ce suplimente nutriționale stimulează anabolismul proteic?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Proteine din ser lactat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. HMB (Beta-hidroxi-beta-metilbutirat)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminoacizi cu lanț ramificat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamina D3",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Suplimentare cu laxative osmotice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 33,
+    "question": "Care sunt manifestările clinice tipice ale deficitului sever de Vitamina C?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sângerări gingivale și fragilitate capilară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Vindecare defectuoasă a rănilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rahitism și deformări osoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hiperkeratoză foliculară și peteșii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Anemie",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "În litiaza renală, ce măsuri și suplimente nutriționale sunt recomandate în funcție de compoziția calculilor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Restricție de sodiu și consum moderat/normal de calciu alimentar",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Citrat de potasiu / magneziu pentru alcalinizarea urinei și inhibarea cristalizării oxalatului de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Deshidratare severă pentru reducerea volumului urinar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Alcalinizarea urinei cu citrat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Consum excesiv de suplimente cu vitamina C în doze de peste 2000 mg/zi",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Care este definiția primară a termenului „nutraceutic” formulată de Dr. Stephen DeFelice în 1989?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. O substanță sintetică utilizată exclusiv pentru îmbunătățirea gustului alimentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Orice aliment sau parte dintr-un aliment, ce oferă beneficii medicale sau de sănătate, inclusiv prevenirea și tratamentul bolilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Un medicament de sinteză chimică prescris strict în regim de urgență",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. O substanță lipsită de valoare nutrițională utilizată doar ca excipient farmaceutic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Un aditiv alimentar folosit pentru prelungirea termenului de valabilitate al produselor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 36,
+    "question": "Care dintre următoarele nutraceutice este un ester polifenolic solubil în apă, extras din ceaiul verde (Camellia sinensis), recunoscut pentru proprietățile sale antioxidante și chemopreventive?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Epigallocatechin gallate (EGCG)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Curcumina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sulforafanul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Resveratrolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Capsaicina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Ce compus nutraceutic stilbenoidic, prezent în coaja strugurilor roșii și în vinul roșu, este intens studiat pentru activarea sirtuinelor și efectele sale anti-îmbătrânire?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Quercetina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Resveratrolul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Coenzima Q10",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Licopenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Genisteina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 38,
+    "question": "În terapia osteoartritei, ce combinație de nutraceutice este utilizată frecvent pentru stimularea sintezei de glicozaminoglicani și protejarea cartilajului articular?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Omeg-3 + Vitamina B12",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulfat de glucozamină + Sulfat de condroitină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. L-Carnitină + Creatină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Melatonină + Valeriană",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Cafeină + Teobromină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Care dintre următorii compuși carotenoizi liposolubili, responsabil pentru culoarea roșie a tomatelor, este asociat cu reducerea riscului de adenom și cancer de prostată?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Beta-carotenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Luteina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Licopenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Zeaxantina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Astaxantina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 40,
+    "question": "Ce compuși nutraceutici aparțin clasei Flavonoizilor și prezintă acțiune antioxidantă și venotonică?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Quercetina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rutozida (RUTIN)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Hesperidina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidul eicosapentaenoic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Diosmina",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 41,
+    "question": "Care sunt beneficiile clinice documentate ale acizilor grași esențiali Omega-3 utilizați ca nutraceutice?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Scăderea nivelului trigliceridelor plasmatice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Creșterea semnificativă a tensiunii arteriale",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Susținerea funcției cognitive și a dezvoltării retiniene",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Efect antiinflamator prin reducerea producției de eicosanoizi proinflamatori",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea agregării plachetare și protecție cardiovasculară",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Ce nutraceutice de origine vegetală sau fungică sunt încadrate în categoria Adaptogenilor (substanțe care cresc rezistența organismului la stres fizic și psihic)?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Extractul de Panax ginseng",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Extractul de Withania somnifera (Ashwagandha)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Paracetamolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Extractul de Rhodiola rosea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ciuperca Reishi (Ganoderma lucidum)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Care dintre următorii compuși nutraceutici au rol dovedit în prevenirea și reducerea riscului de boli cardiovasculare prin metabolizarea sau reducerea lipidelor?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Dozele mari de glucoză rafinată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Monacolina K – prin inhibarea enzimei HMG-CoA reductază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Coenzima Q10 – prin susținerea funcției mitocondriale miocardice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Fitosterolii – prin inhibarea absorbției intestinale a colesterolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Policosanolii – prin reglarea sintezei hepatice a colesterolului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 44,
+    "question": "Care este caracteristica fundamentală a unui „aliment funcțional”?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Este un aliment clasic care, pe lângă valoarea nutrițională de bază, conține componente bioactive ce oferă beneficii suplimentare pentru sănătate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Este un medicament sub formă de capsulă sau comprimate cu acțiune rapidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Este un aliment obținut exclusiv prin sinteză chimică în laborator",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Este un aliment lipsit de orice valoare calorică sau nutrițională",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este un aditiv alimentar folosit doar pentru îmbunătățirea aspectului vizual al preparatelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 45,
+    "question": "Ce sunt prebioticele, componente frecvent adăugate în alimentele funcționale?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Microorganisme vii care populează tractul digestiv",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ingrediente alimentare nedigerabile care stimulează selectiv creșterea și activitatea bacteriilor benefice din colon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Enzime pancreatice utilizate pentru digestia lipidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Vitamine liposolubile sintetizate la nivelul pielii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Substanțe minerale care blochează absorbția glucidelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 46,
+    "question": "Laptele sau produsele lactate fortificate cu fitosteroli sunt încadrate ca alimente funcționale recomandate în principal pentru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Creșterea densității minerale osoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Prevenirea deficitului de fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Tratamentul de urgență al hipoglicemiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Stimularea secreției de tiroxină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Scăderea absorbției intestinale a colesterolului și reducerea nivelului de LDL-colesterol",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 47,
+    "question": "Ce componentă bioactivă din ouăle funcționale fortificate le oferă proprietăți de protecție cardiovasculară și dezvoltare cerebrală?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidul uric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sulforafanul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Lactoza",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acizii grași polinesaturați Omega-3",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Amidonul rezistent",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Care dintre următoarele alimente funcționale naturale conține alicină, un compus organosulfurat cu proprietăți antimicrobiene, antihipertensive și hipolipemiante demonstrat clinic?",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Broccoli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Orzul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sfecla roșie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Usturoiul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Roșiile",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 49,
+    "question": "Care dintre următoarele ingrediente bioactive sunt utilizate în formularea alimentelor funcționale cu rol probiotic?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lactobacillus acidophilus",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Bifidobacterium animalis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Saccharomyces boulardii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Inulina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Lactobacillus casei",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 50,
+    "question": "Ce reprezintă alimentele fortificate sau îmbogățite (o categorie importantă de alimente funcționale)?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sare alimentară iodată pentru prevenirea gușei endemice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pâine albă obținută exclusiv din amidon rafinat fără adaosuri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Făină de grâu îmbogățită cu acid folic pentru prevenirea defectelor de tub neural",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Suc de portocale fortificat cu Calciu și Vitamina D",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Lapte fortificat cu Vitamina A și D",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 51,
+    "question": "Care sunt beneficiile clinice ale consumului de alimente bogate în beta-glucani (polizaharide solubile prezente în ovăz și orz)?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Inducerea hipertensiunii arteriale severe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Modularea răspunsului glicemic postprandial (scăderea glicemiei)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Îmbunătățirea tranzitului intestinal și creșterea senzației de sațietate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Reducerea nivelului de colesterol seric total și LDL",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Susținerea microbiotei intestinale benefice",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 52,
+    "question": "Care dintre următoarele surse naturale sunt considerate alimente funcționale datorită conținutului ridicat de antioxidanți polifenolici?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fructele de pădure (afine, mure, zmeură)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Zahărul rafinat de sfeclă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Ceaiul verde",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Uleiul de măsline extravirgin",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ciocolata neagră (cu conținut ridicat de cacao)",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 53,
+    "question": "Ce condiții trebuie să îndeplinească un produs pentru a fi încadrat oficial ca aliment funcțional?",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Să fie consumat ca parte a unei diete normale (să aibă formă de aliment, nu de pilulă)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Să înlocuiască complet orice tratament medicamentos prescris de medic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Să fie susținut de dovezi științifice și studii clinice privind siguranța și eficacitatea sa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Să demonstreze un efect benefic asupra uneia sau mai multor funcții ale organismului, dincolo de nutriția de bază",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Să contribuie la menținerea stării de sănătate sau la reducerea riscului de îmbolnăvire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  }
+]
