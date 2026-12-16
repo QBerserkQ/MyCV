@@ -1,0 +1,5638 @@
+[
+  {
+    "id": 3,
+    "question": "Selectați parametrul fizico-chimic ce poate contribui la identificarea unei substanțe medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Indicele de refracție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Volumul ambalajului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Masa recipientului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Viteza de agitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Durata transportului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 4,
+    "question": "Prin reacția de esterificare, un alcool va reacționa cu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acid carboxilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sare neutră",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Metal alcalin",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Oxid bazic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 5,
+    "question": "Indicați care este scopul principal al analizei farmaceutice a unei substanțe medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Determinarea exclusivă a masei moleculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Verificarea identității, purității și conținutului substanței medicamentoase",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea exclusivă a solubilității",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Stabilirea exclusivă a originii substanței",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Determinarea vitezei de absorbție în organism",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 6,
+    "question": "Indicați ce reprezintă un Document Analitic de Normare (DAN):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. descrie exclusiv procesul de fabricație",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. stabilește cerințele de calitate și metodele de control ale medicamentului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. este destinat exclusiv depozitării medicamentelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. conține numai formula chimică a substanței medicamentoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. descrie efectele farmacologice ale medicamentului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 7,
+    "question": "Selectați la ce se referă Indicele „Descriere” din DAN:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Solubilitatea substanței în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Concentrația soluției medicamentoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Aspectul exterior, culoarea și forma fizică a substanței",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Temperatura de fierbere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Conținutul de impurități organice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 8,
+    "question": "Indicați importanța indicelui „Solubilitate” în analiza farmaceutică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Identificarea exclusivă a metalelor grele",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Evaluarea comportării substanței în diferiți solvenți și contribuția la identificarea acesteia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea punctului de inflamabilitate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Determinarea masei atomice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Stabilirea exclusivă a culorii substanței",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 9,
+    "question": "Indicați ce exprimă indicația „foarte solubil” în terminologia farmacopeică utilizată pentru clasificarea solubilității:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Este necesar peste 1000 părți solvent pentru o parte substanță",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Este necesar între 100 și 1000 părți solvent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Este necesar între 30 și 100 părți solvent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Este necesar între 1 și 10 părți solvent",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este necesar mai puțin de 1 parte solvent",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 21,
+    "question": "Reacția cu ninhidrină, cu apariția unei colorații violet, este caracteristică pentru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Esteri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizi alifatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcooli",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Eteri",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Halogenuri",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 24,
+    "question": "Grupa funcțională ce favorizează procesul de hidroliză este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q24_prompt_1.png"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Grupa funcțională ce conferă proprietăți acide substanței medicamentoase este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q25_prompt_1.png",
+      "images/q25_prompt_2.png"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Selectați grupa funcțională ce conferă proprietăți bazice substanței medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q26_prompt_1.png"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Indicați efectul analitic al reacției ionului sulfat cu ionii de bariu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. precipitat alb de sulfat de bariu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. precipitat galben de sulfat de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. precipitat negru de sulfură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. gaz incolor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. precipitat roșu de oxid de bariu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 28,
+    "question": "Indicați gazul care se degajă la identificarea ionului carbonat (CO₃²⁻) prin reacția cu acidul clorhidric:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Oxigen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Hidrogen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dioxid de carbon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Azot",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 29,
+    "question": "Indicați scopul determinării limitei admisibile de impurități:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Eliminarea completă a tuturor componentelor din substanță",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Stabilirea cantității maxime admise pentru anumite impurități",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea exclusivă a masei moleculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Creșterea concentrației substanței active",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Determinarea activității farmacologice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 37,
+    "question": "Indicați care dintre următoarele grupe funcționale pot conferi caracter bazic:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Amină primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Amină secundară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amină terțiară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Carboxil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Eter",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Aminele sunt baze organice; eterii se protonează doar în mediu suficient de acid și nu sunt considerați aici grupări bazice uzuale."
+  },
+  {
+    "id": 38,
+    "question": "Cu ajutorul reacţiei cu clorură de fier (III) pot fi identificate substanţele medicamentoase:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Rezorcină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Aldehida formică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 39,
+    "question": "Pentru identificarea ionului salicilat se folosesc reactivii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorură de fier (III) soluţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de potasiu-soluţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acid sulfuric conc. și formaldehida (Reactivul Marquis)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorură de calciu-soluţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apă de brom",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul confirmă FeCl₃ și Marquis (p. 251–252); bromurarea este folosită la analiza acidului salicilic, inclusiv bromatometrie. E este o variantă didactică plauzibilă, dar nu este enumerată explicit ca test de identificare în monografie."
+  },
+  {
+    "id": 40,
+    "question": "Prezenţa grupării amine aromatice primare în molecula substanțelor medicamentoase condiţionează reacţiile de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Oxidare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Diazotare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromurare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea sărurilor complexe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea hidroxamaților",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 42,
+    "question": "Se supun oxidării la păstrarea necorespunzătoare, substanţele medicamentoase cu următoarele grupări funcţionale în structura chimică:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aldehidică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. α-Cetolică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Esterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxil fenolic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ceto",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 43,
+    "question": "Selectați grupele funcţionale din molecula Acidului glutamic care-i conferă caracterul amfoter sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Hidroxil alcoolic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ceto (carbonilică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Imidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aminică alifatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Carboxilică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 48,
+    "question": "Indicați metoda titrimetrică bazată pe formarea compușilor complecși solubili în apă dintre ionii metalelor bi-, tri- sau tetravalente și Trilon B:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Nitritometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Complexonometria",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cerimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Bromatometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodometria",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 60,
+    "question": "Pentru determinarea cantitativă a substanţelor medicamentoase se folosesc următoarele metode chimice de analiză:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Potențiometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Biologică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Titrimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Elementelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Funcţională",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 61,
+    "question": "Metoda Kjeldahl poate fi folosită la determinarea cantitativă a:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Uretanilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Amidelor acizilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aldehidelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Heterociclurilor cu conţinut de azot",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul confirmă metoda Kjeldahl pentru aminoacizi și amide (p. 200, 242), iar pentru alte clase cu azot sunt necesare condiții adecvate de mineralizare. Nu toate formele de azot heterociclic sunt recuperate complet prin metoda clasică."
+  },
+  {
+    "id": 62,
+    "question": "Noţiunile utilizate la efectuarea analizei volumetrice titrimetice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Factorul de echivalenţă (1/z)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Masa molară echivalentă - M(1/z A)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Titrul soluției titrante B în raport cu substanţa analizat A – T B/A",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Volumul soluției standarde (titrate) - V",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Soluţie etalon",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Soluția etalon poate fi soluție standard pentru titrare; termenul mai precis este soluție titrantă standardizată."
+  },
+  {
+    "id": 63,
+    "question": "Metoda argentometrică de titrare poate fi folosită la dozarea substanţelor, ce conţin în moleculă ionii şi grupele funcţionale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Ionii de clor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ionii de brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Gruparea imidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Halogen legat organic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Gruparea alcoolică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul p. 57–59 confirmă titrarea prin precipitare; halogenii legați covalent necesită eliberare/mineralizare (p. 132–134). Imidele pot forma săruri de argint în condiții adecvate; nu toate sunt dozabile direct."
+  },
+  {
+    "id": 73,
+    "question": "Treo- şi eritro- stereoizomeria este condiţionată de prezenţa în structura moleculei a:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilului alcoolic secundar",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Radicalului de ciclohexan",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Atomului chiralic de carbon",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Câtorva atomi chiralici de carbon, care sunt situaţi la distanţă unul faţă de altul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Doi atomi chiralici de carbon vecini",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 74,
+    "question": "În titrarea potenţiometrică se stabileşte volumul echivalent de soluţie titrantă prin măsurarea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Gradului de disociere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Puterii ionice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Reacţiei mediului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Forţei electromotoare a perechii de electrozi special selectaţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Volumului de indicator",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 75,
+    "question": "Valoarea absorbanței specifice se determină în baza formulei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q75_prompt_1.png"
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Indicați metoda fizico-chimică care are la bază următoarea schemă de lucru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q76_prompt_1.png"
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Indicați metoda fizico-chimică care are la bază următoarea schemă de lucru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q77_prompt_1.png"
+    ],
+    "note": "Schema prezintă polarizator, tub pentru probă și analizor."
+  },
+  {
+    "id": 78,
+    "question": "Indicați metoda fizico-chimică care are la bază următoarea schemă de lucru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q78_prompt_1.png"
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Indicați metoda fizico-chimică care are la bază următoarea schemă de lucru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q79_prompt_1.png",
+      "images/q79_prompt_2.png"
+    ]
+  },
+  {
+    "id": 80,
+    "question": "Metoda fizico-chimică realizată cu ajutorul dispozitivului din imagine este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q80_prompt_1.png"
+    ],
+    "note": "Aparatul ilustrat este un titrator potențiometric cu sistem de dozare."
+  },
+  {
+    "id": 81,
+    "question": "Aparatul din imagine se numește:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q81_prompt_1.png"
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Precizați ce reprezintă următoarea imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q82_prompt_1.png",
+      "images/q82_prompt_2.png"
+    ]
+  },
+  {
+    "id": 83,
+    "question": "Precizați ce reprezintă următoarea imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q83_prompt_1.png"
+    ]
+  },
+  {
+    "id": 84,
+    "question": "Precizați ce reprezintă următoarea imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q84_prompt_1.png"
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Precizați ce reprezintă următoarea imagine:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q85_prompt_1.png"
+    ]
+  },
+  {
+    "id": 87,
+    "question": "În spectrometria IR, pentru pregătirea probelor se utilizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Vazelină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Acetonă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Apă purificată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcool etilic",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "KBr este răspunsul unic cel mai potrivit. Uleiul de vaselină (nu vaselina semisolidă) este și el utilizat la prepararea suspensiilor IR; vezi nr. 116."
+  },
+  {
+    "id": 88,
+    "question": "Absorbţia specifică caracterizează:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Natura substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacţia mediului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Grosimea stratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Natura solventului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 89,
+    "question": "În calitate de constantă fizică, prevăzută în monografiile farmacopeice particulare, poate fi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Solubilitatea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Culoarea soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Conţinutul de substanţe volatile",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Tulbureala soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Putere rotatorie specifică",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 90,
+    "question": "Valoarea devierii planului de polarizare de la poziţia iniţială se numeşte:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Indice de refracţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Unghiul de rotaţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Putere rotatorie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbanţă (densitate optică)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Indice molar de absorbţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 91,
+    "question": "Rotaţia optică - este capacitatea substanţelor să:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Rotească planul de polarizare la trecerea prin el a luminii polarizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Rotească planul de polarizare la trecerea prin el a luminii difuze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absoarbă radiaţia electromagnetică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Refracte planul de polarizare la trecerea prin el a luminii de polarizare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reflecte lumina de polarizare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 92,
+    "question": "Indicele molar de absorbţie (ε ) se prezintă ca absorbanţa soluţiei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Unimolare de substanţă la grosimea stratului de 10 cm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Conţine 1 g substanţă în 100 ml soluţie la grosimea stratului de 10 mm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Dimolare de substanţă la grosimea stratului de 10 mm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Conţine 1 g substanţă în 100 ml soluţie la grosimea stratului de 10 cm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. 1 mol de substanţă la grosimea stratului de 10 mm",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "E: soluție cu 1 mol/L și strat de 1 cm; textul omite explicit volumul de 1 L."
+  },
+  {
+    "id": 93,
+    "question": "Indicele specific de absorbție se prezintă ca absorbanța soluției:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q93_prompt_1.png"
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Transmitanța se calculează după formula:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q94_prompt_1.png"
+    ],
+    "note": "B și C sunt algebric identice (100·I/I₀). Fiind CS, am ales B, forma convențională. Nu există o soluție unică matematică."
+  },
+  {
+    "id": 95,
+    "question": "Trecerea de la absorbanța specifică la cea molară se efectuează în baza formulei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q95_prompt_1.png"
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Pentru identificarea spoturilor pe cromatogramă se calculează Rf în baza formulei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q96_prompt_1.png"
+    ]
+  },
+  {
+    "id": 110,
+    "question": "Pentru calcularea concentrației prin metoda spectrometrică UV-VIS folosim formulele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": true,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q110_prompt_1.png"
+    ]
+  },
+  {
+    "id": 111,
+    "question": "Pentru determinările cantitative spectrele de absorbţie trebuie să respecte condiţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Banda aleasă să nu fie suprapusă de o altă bandă a altor componenţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrul de absorbţie trebuie să fie în limita 300-350 nm",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbanţa în λmax trebuie să fie destul de mare pentru un compus individual",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbanţa să fie direct proporţională cu concentraţia",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentraţia soluţiei analizate să fie 1%",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 112,
+    "question": "Spectrul în IR este caracterizat de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lungimea de undă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Serii de benzi de absorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Număr de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Transmitanţa în %",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbanţa specifică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "B, C, D descriu reprezentarea IR uzuală. Lungimea de undă (A) este o axă alternativă echivalentă numărului de undă; manualul nu stabilește un barem pentru această formulare."
+  },
+  {
+    "id": 114,
+    "question": "Separarea substanţelor pe strat subţire poate fi efectuată prin următoarele mecanisme:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. De reducere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Precipitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Repartiţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Adsorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. De oxidare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 115,
+    "question": "Indicaţi constantele optice, folosite la identificarea substanţelor prin metoda spectrometrică UV-VIS:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Raportul absorbanţei către grosimea stratului de substanţă analizată",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lungimea de undă, corespunzătoare maximului de adsorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Raportul absorbanţei către lungimea de undă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Raportul absorbanţelor la diferite lungimi de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Raportul absorbanţei către concentraţie şi grosimea stratului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "E reprezintă coeficientul de absorbție; B folosește impropriu termenul „adsorbție” în loc de „absorbție”."
+  },
+  {
+    "id": 116,
+    "question": "La pregătirea probelor pentru analiza spectrometrică în IR se folosesc:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Benzen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Ulei de vazelină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromură de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxid de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amoniac",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 118,
+    "question": "Spectrometria în IR se deosebeşte de spectrometria în UV prin:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aspectul spectrului de absorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Domeniul spectrului electromagnetic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Mirosul substanței medicamentoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Gustul substanței medicamentoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Metodele de calcul ale concentraţiei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 122,
+    "question": "Gradul relativ de puritate ale substanţelor medicamentoase caracterizează constantele fizice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Punct de topire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Gradul de albeaţă a pulberilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Vâscozitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Interval de distilare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Punct de solidificare",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Vâscozitatea poate fi o constantă/criteriu de control al purității pentru anumite produse; nu este universală."
+  },
+  {
+    "id": 123,
+    "question": "Spectrele IR- sunt utilizate pentru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Identificarea substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Determinarea impurităţilor comune",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea cantitativă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cercetarea moleculelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Determinarea stării de agregare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "IR permite identificare, cuantificare și studiu structural; poate diferenția uneori stări fizice/polimorfi, dar E nu este scopul standard al acestei grile."
+  },
+  {
+    "id": 124,
+    "question": "Metoda fotometrică pe bază de extracţie are următoarele avantaje:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Selectivitate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reduce hidroliza compuşilor complecşi coloraţi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Reduce influenţa altor substanţe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Creşte sensibilitatea, pentru că permite concentrarea substanţelor de analizat",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Spectru larg de radiaţie UV",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 125,
+    "question": "Cromatografia în faza gazoasa este o varianta a cromatogfiei pe coloana în care:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Faza mobila este un gaz, iar faza staţionară este un lichid absorbit pe un suport solid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Atât faza mobilă, cât şi faza staţionară, sunt gazoase",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Faza mobilă este gazoasă, iar faza staţionară este o răşină schimbatoare de ioni",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Faza mobilă este lichidă, iar faza staţionară este gazoasă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Faza mobilă este gazoasă, iar faza staţionară este solidă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 126,
+    "question": "Indicați metodele fizico-chimice care au la bază următoarea schemă de lucru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q126_prompt_1.png"
+    ],
+    "note": "Schema I₀ → probă → I ilustrează absorbția radiației, aplicabilă UV-Vis și IR."
+  },
+  {
+    "id": 127,
+    "question": "Indicați metodele fizico-chimice care au la bază următoarea schemă de lucru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке",
+      "помечен CM, но правильный ответ один"
+    ],
+    "question_images": [
+      "images/q127_prompt_1.png"
+    ],
+    "note": "Schema arată separarea pe coloană; B este singura opțiune aplicabilă clar dintre cele date, deși enunțul este CM. Manualul p. 65–68 descrie mecanismele, nu imaginea exactă."
+  },
+  {
+    "id": 128,
+    "question": "Constantele fizice utilizate în FR-X pentru controlul calităţii substanţelor medicamentoase sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Putere rotatorie specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Proprietățile acide",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Absorbanţa specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Indice de refracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Potenţialul redox",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 129,
+    "question": "Indicați metodele fizico-chimice care au la bază următoarea schemă de lucru:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q129_prompt_1.png"
+    ],
+    "note": "Separare pe coloană cu cromatogramă – atât GC, cât și HPLC."
+  },
+  {
+    "id": 130,
+    "question": "Factorii care influenţează valoarea absorbanţei specifice sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Natura substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Lungimea de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Grosimea stratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Indicele de refracţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 131,
+    "question": "Absorbanţă specifică depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Absorbanţă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Solvent",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei (1g în 100 ml)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentraţia soluţiei (g/mol în 1 l)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grosimea stratului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "помечен CM, но правильный ответ один"
+    ],
+    "question_images": [],
+    "note": "În sens fizico-chimic, numai B este factor independent dintre variante. A, C și E sunt mărimile din formula A¹%₁cm = A/(c·l), nu factori independenți ai constantei. Dacă se cere calculul, A, C și E pot fi urmărite de autor. Manualul p. 61–62 nu oferă baremul acestei formulări."
+  },
+  {
+    "id": 132,
+    "question": "Produsele reacţiilor, folosite în determinările cantitative prin metoda fotocolorimetrică, trebuie să respecte următoarele cerinţe:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Stabilitatea culorii soluţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Stabilitatea componenţei structurale a produsului reacţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Respectarea stoichiometriei reacţiilor de culoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Dependenţa proporţională între absorbanţă şi lungimea de undă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Dependenţa proporţională între absorbanţă şi temperatură",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 133,
+    "question": "În cromatografia planară (pe hârtie) pot avea loc mecanisme de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Repartiţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Precipitare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Adsorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Schimb cationic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Schimb anionic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Corectare după manual, p. 66–67: mecanismul de repartiție, uneori adsorbție și schimb ionic pe hârtie impregnată cu reactivi. Schimbul ionic poate fi cationic sau anionic."
+  },
+  {
+    "id": 138,
+    "question": "Pentru determinarea identităţii substanţelor medicamentoase se folosesc următoarele constante fizice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Puterea rotatorie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Solubilitatea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Indicele de absorbţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Indicele de refracţie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Punct de topire",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 139,
+    "question": "Pentru determinarea cantitativă a substanțelor medicamentoase antiinflamatoare steroidiene se utilizează metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Gravimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Spectrofotometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Refractometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cromatografia de lichide de înaltă performanţă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Cromatografia de gaze",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 141,
+    "question": "În monografiile farmacopeice particulare se consideră constante fizice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solubilitatea",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Putere rotatorie specifică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Punct de topire",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Culoarea soluţiei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbanţa specifica",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 143,
+    "question": "Refractometria se utilizează pentru determinarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Identităţii substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Purităţii substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Structurii substanţelor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Conţinutului substanţelor în soluţii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Activităţii optice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 144,
+    "question": "Valoarea unghiului de rotaţie depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reacţia mediului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Natura substanţei optic active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimea drumului parcurs de lumina polarizată într-un mediu optic activ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lungimea de undă a luminii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Intensitatea luminii de polarizare",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "pH-ul (A) poate influența rotația dacă modifică forma chimică/ionizarea analitului; B,C,D sunt factori generali."
+  },
+  {
+    "id": 145,
+    "question": "Valoarea unghiului de rotaţie depide de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Natura substanţei optic active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Reacţia mediului soluţiei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimea drumului parcurs de lumina polarizată într-un mediu optic activ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lungimea de undă a luminii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentraţia substanţei optic active",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "pH-ul (B) are efect dacă schimbă forma chimică a substanței; ceilalți sunt factori uzuali. Grila este formulată larg."
+  },
+  {
+    "id": 146,
+    "question": "Determinarea puterii rotatorii, în lipsa altor specificaţii, se petrece:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. În regiunea ultravioletă a spectrului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. La temperatura de 20 oС",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. La temperatura de 30 oС",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. La lungimea de undă ale liniilor D a spectrului sodiului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. În regiunea infraroşie a spectrului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 147,
+    "question": "Valoarea unghiului de rotaţie depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lungimea drumului parcurs de lumina polarizată într-un mediu optic activ",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Natura substanţei optic active",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Conţinutul umedităţii în substanţa optic activă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lungimea de undă a luminii",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Natura solventului",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Natura solventului (E) poate influența rotația. Umiditatea substanței poate altera concentrația efectivă, dar nu este factor direct general."
+  },
+  {
+    "id": 148,
+    "question": "Părţile principale ale spectrofotometrelor UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sursa de iradiere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Monocromatorul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Secţiunea pentru cuve",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aparatul fotometric, bazat pe utilizarea fotoelementelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Pompa",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 149,
+    "question": "Părţile principale ale spectrofotometrelor UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sursa de iradiere",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Monocromatorul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Secţiunea pentru cuve",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Aparatul fotometric, bazat pe utilizarea fotoelementelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Polarizator",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 150,
+    "question": "Părţile principale ale polarimetrului sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sursa de lumină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Pompă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Polarizator",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Tubul, umplut cu proba cercetată",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Analizator",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 151,
+    "question": "Analiza cromatografică se utilizează pentru determinarea:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Activităţii farmacologice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Identităţii substanţelor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Identităţii impurităţilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cantitativă a principiilor activi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Separarea ingredienţilor în forma medicamentoasă",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 152,
+    "question": "Valoarea absorbanței specifice depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Natura chimică a substanţei de interes",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Grosimea sratului de proba traversată de radiaţie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Natura solventului în care este dizolvată substanta de interes",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lungimea de undă a radiaţiei care traversează proba",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Concentraţia substanţei de interes în proba investigată",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Coeficientul specific este proprietatea analitului la lungime de undă și solvent determinate, independent de grosimea stratului și de concentrație în domeniul liniar."
+  },
+  {
+    "id": 163,
+    "question": "Indicați care dintre următoarele substanțe este halogenură de metal alcalin:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sulfatul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorura de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Carbonatul de calciu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Oxidul de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Sulfatul de fier",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 164,
+    "question": "Indicați precipitatul de halogenură de argint care este galben intens:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. clorură de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. bromură de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. iodură de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. oxid de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 165,
+    "question": "Indicați care dintre următoarele substanțe medicamentoase se identifică cu alizarinatul de zirconiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fluorura de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Bromura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Iodura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorura de calciu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 166,
+    "question": "Indicați care dintre următoarele substanțe este utilizată ca antiacid:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorura de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Oxidul de magneziu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Iodura de potasiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfatul de fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitratul de argint",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 167,
+    "question": "Indicați efectul analitic obținut la identificarea ionului aluminiu prin reacția cu hidroxid de sodiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. precipitat alb gelatinos de hidroxid de aluminiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. precipitat negru de sulfat de aluminiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. precipitat galben de clorură de aluminiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. degajarea oxigenului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. formarea unui precipitat roșu de oxalate de aluminiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 168,
+    "question": "Indicați ce reprezintă transparența unei soluții medicamentoase:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Absența particulelor vizibile care produc tulburarea soluției",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Intensitatea mirosului soluției",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentrația substanței active",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Aciditatea soluției",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Densitatea soluției",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 169,
+    "question": "Indicați ce urmărește determinarea colorației unei soluții farmaceutice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Stabilirea masei moleculare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Compararea intensității culorii cu un etalon sau cu o soluție de referință",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea punctului de topire",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Determinarea densității vaporilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Stabilirea conținutului de apă exclusiv",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 170,
+    "question": "Indicați formula chimică a sulfatului de zinc heptahidrat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. ZnCl₂· 7H2O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. ZnSO₄ · 7H2O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. ZnCO₃ · 7H2O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. ZnO₂ · 7H2O",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Zn(NO₃)₂ · 7H2O",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 171,
+    "question": "Indicați efectul analitic obținut la identificarea ionului de zinc (Zn²⁺) prin reacția cu hidroxidul de sodiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. precipitat alb de hidroxid de zinc",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. precipitat negru de sulfură de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. precipitat galben de oxid de zinc",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. gaz incolor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. precipitat roșu de clorură de zinc",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 172,
+    "question": "Indicați care este proprietatea caracteristică a precipitatului alb de clorură de argint:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. este foarte solubilă în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. este insolubilă în apă și se închide la culoare la lumină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. este un gaz la temperatura camerei",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. este complet miscibilă cu etanolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. are culoare verde intens",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 173,
+    "question": "Indicați culoarea ce se formează la interacțiunea ionului de fier(III) cu tiocianatul de potasiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. albastru deschis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. verde",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. roșu-sângerie",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. galben pal",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. alb",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 186,
+    "question": "Indicați caracteristicile apei pentru injecții (Aqua ad iniectabile):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Poate conține endotoxine bacteriene, dar sub limita admisă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Nu conține conservanți antimicrobieni adăugați",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se obține doar prin fierbere în vas deschis",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Se păstrează în condiții care previn contaminarea microbiană",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se utilizează la prepararea soluțiilor parenterale",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 187,
+    "question": "Selectați proprietățile peroxidului de hidrogen (Hydrogenii peroxidum):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Are atât acțiune oxidantă, cât și reducătoare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se dozează permanganatometric în mediu acid",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Este stabil la temperaturi înalte și la lumină directă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cu dicromatul de potasiu în mediu acid și eter formează un complex albastru în stratul eteric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Se păstrează la loc răcoros, ferit de lumină",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 188,
+    "question": "Menționați proprietățile acidului boric (Acidum boricum):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este un acid slab",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Formează un acid mai tare în prezența glicerolului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu etanol și acid sulfuric concentrat arde cu flacără cu margini verzi",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se administrează frecvent intravenos ca antibiotic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se utilizează preponderent extern ca antiseptic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 189,
+    "question": "Selectați caracteristicile clorurii de sodiu (Natrii chloridum):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Colorează flacăra în galben",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se poate identifica cu nitrat de argint prin formarea unui precipitat alb",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se dozează argentometric",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Se dozează complexonometric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Este un electrolit esențial pentru echilibrul hidro-electrolitic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 190,
+    "question": "Selectați metodele argentometrice de dozare caracteristice pentru halogenuri:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Mohr",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Volhard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Fajans-Hodakov",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Beilstein",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Arrhenius",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 191,
+    "question": "Pentru identificarea nitratului de argint se pot folosi reactivii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Difenilamină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorură de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehida formică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Cromatul de potasiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Tiocianatul de amoniu",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "A, B și C sunt susținute de reacțiile pentru nitrat și Ag⁺ (p. 72–73, 79, 115). D și E formează precipitate caracteristice cu Ag⁺; manualul folosește tiocianatul la dozare, nu îl enumeră aici drept test oficial de identificare. Toate sunt chimic posibile, dar baremul exact rămâne incert."
+  },
+  {
+    "id": 192,
+    "question": "Pentru identificarea iodurii de potasiu se folosesc reacţiile:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. KI + H2C4H4O6 → KHC4H4O6 + HI",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. KI + AgNO3 → KNO3 + AgI",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. 2NaNO2 + 2KI + 2H2SO4→ I2 + 2NO + 2Na2SO4 + 2H2O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. 2KI + Na 3[Co(NO3)6] → K2Na[Co(NO2)6] + 2NaI",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. I2 + 2 Na2S2O3 → 2 NaI + Na2S4O6",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "A și B sunt corecte; C exprimă reacția de oxidare cu nitrit, confirmată la p. 78, dar ecuația tipărită are produși greșiți: K₂SO₄ + Na₂SO₄. D ar fi corectă numai dacă Na₃[Co(NO₃)₆] se înlocuiește cu Na₃[Co(NO₂)₆] (p. 80); E privește iodul liber, nu identificarea directă a KI."
+  },
+  {
+    "id": 193,
+    "question": "Pentru determinarea identităţii Glucozei se utilizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Sulfat de cupru (II) și tartrat de potasiu și sodiu-soluție (Reactivul Fehling)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Soluţia de nitrat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţia amoniacală de nitrat de argint (Reactivul Tollens)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Iod iodurat-soluție (Reactivul Bouchardat)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Tetraiodomercurat (II) de potasiu-soluție alcalină (Reactivul Nessler)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Corectare pe baza manualului p. 163 și 174: Fehling și Tollens sunt reacții descrise explicit pentru glucoză. Nessler (E) este descris la aldehide (p. 156), dar nu ca test specific al glucozei; nu îl marchez drept confirmat pentru această grilă."
+  },
+  {
+    "id": 194,
+    "question": "Conservantul în fluorotan (halotan) este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fenol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Bisulfit de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Timol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Semicarbazidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Rezorcină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 197,
+    "question": "Reacția specifică de identificare a cloroformului este formarea:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Sărurilor de cupru",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sărurilor de fier",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Sărurilor de oxoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Azocolorantului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Colorantului aurinic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Reacția aurinică este răspunsul didactic din grilele anterioare. Manualul consultat tratează în special halotanul și mineralizarea cloroformului (p. 132–136), nu confirmă explicit acest test."
+  },
+  {
+    "id": 199,
+    "question": "Selectați produsul toxic rezultat prin oxidarea cloroformului la acțiunea luminii și aerului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Fosgenul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodoformul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Eterul etilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acetona",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glicerolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Fosgenul este produsul toxic al degradării cloroformului. Răspuns din chimia derivaților halogenați și grilele anterioare; manualul nu are monografie separată pentru cloroform."
+  },
+  {
+    "id": 200,
+    "question": "Selectați substanța adăugată în cantitate mică în cloroform pentru a inactiva eventualul fosgen format:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Timolul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcoolul etilic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Acidul boric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfatul de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Amoniacul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Etanolul este stabilizatorul cloroformului. Răspuns din grilele didactice anterioare; manualul nu are monografie separată pentru cloroform."
+  },
+  {
+    "id": 201,
+    "question": "Indicați care dintre următoarele substanțe este un anestezic inhalator halogenat:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Paracetamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Halotan (Fluorotan)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid acetilsalicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucoză",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 202,
+    "question": "Indicați care dintre următoarele metode poate fi utilizată pentru identificarea halogenilor dintr-o substanță organică:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Mineralizarea probei urmată de identificarea ionilor halogenură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Determinarea exclusivă a pH-ului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea punctului de topire fără alte reacții",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Determinarea exclusivă a densității",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reacția cu clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 203,
+    "question": "Indicați raportul prin care se determină densitatea relativă a unui lichid:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Volumului lichidului la temperatura de fierbere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Masei unui volum de lichid la masa unui volum egal de substanță de referință, la temperaturi precizate",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Punctului de topire la punctul de fierbere",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. pH-ului la concentrația soluției",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Vâscozității la tensiunea superficială",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Definiția raportului densității relative este cea din chimia fizică; manualul p. 142–144 folosește această constantă la analiza etanolului."
+  },
+  {
+    "id": 215,
+    "question": "Elementele structurale din molecula fluorotanului (halotanului), care contribuie la mărirea acțiunii anestezice generale față de cloroform sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Grupei hidroxilică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Fluor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Brom",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Iod",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "B și D sunt elementele care diferențiază halotanul de cloroform; manualul p. 131–132 discută tendințele structură–activitate ale halogenării, nu comparația exactă din grilă."
+  },
+  {
+    "id": 217,
+    "question": "Indicați regulile generale de păstrare pentru derivații halogenați volatili și fotosensibili (halotan):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Păstrare în recipiente bine închise sau etanșe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Protejare față de lumină, folosind recipiente din sticlă brună",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Păstrare la loc răcoros, departe de surse de căldură sau flacără deschisă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Păstrare în vase deschise la temperaturi peste 400C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Evitarea contactului cu agenți oxidanți puternici",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 218,
+    "question": "Selectați metodele de mineralizare a legăturii covalente dintre carbon și halogen în derivații halogenați organici:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Fierberea cu soluție apoasă de hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Combustia (arderea) în balonul cu oxigen",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Încălzirea cu amestec de calcinare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Titrarea directă fără mineralizare prin metoda complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reducerea cu pulbere de zinc în mediu bazic",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "A și E necesită derivați și condiții adecvate; B și C sunt procedee generale de mineralizare. PDF 8, nr. 40 confirmă principiul A,C,E."
+  },
+  {
+    "id": 219,
+    "question": "Selectați metodele pri care ionul clorură se poate identifica după mineralizare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Formarea unui precipitat alb cazeos cu nitratul de argint (în prezența acidului azotic diluat)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Dizolvarea precipitatului de clorură de argint în soluție de amoniac",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Apariția unei flăcări galbene intense la tratarea cu sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea unui precipitat alb cu oxalatul de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Apariția unei colorații roșii la adăugarea clorurii de bariu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 220,
+    "question": "Selectați afirmațiile corecte referitoare la halotan (Halothanum):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Conține fluor, clor și brom în moleculă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Se stabilizează cu soluție de timol 0,01%",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Se păstrează ferit de lumină, la loc răcoros, în recipiente bine închise/etanșe",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este o pulbere cristalină albă, solubilă în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se utilizează ca anestezic general inhalator",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul p. 135–136 confirmă adăugarea timolului 0,01% din cantitatea produsului, nu precizează o soluție de timol de concentrația respectivă."
+  },
+  {
+    "id": 221,
+    "question": "Selectați reacțiile utilizate pentru identificarea fluorului după mineralizare:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reacția cu alizarinatul de zirconiu (viraj spre galben)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Decolorarea soluției roșii, obținute cu sulfat de magneziu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Formarea opalescenței sau precipitatului alb cu sărurile de calciu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Formarea unui precipitat galben, cazeos cu oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Formarea unei colorații albastre cu clorura de fier (III)",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 233,
+    "question": "Selectați grupa funcțională care favorizează intensificarea caracterului bazic al clorhidratului de difenhidramină în mediu anhidru protogen:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q233_prompt_1.png"
+    ]
+  },
+  {
+    "id": 234,
+    "question": "Menționați substanța medicamentoasă din clasa esterilor polialcoolici ai acidului azotic cu acțiune antianginoasă:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Etanol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Nitroglicerină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de difenhidramină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorură de potasiu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 235,
+    "question": "Indicați produsul volatil cu miros iritant format la deshidratarea glicerolului cu hidrogensulfat de potasiu:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acroleină",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Acetaldehidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acetat de etil",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Cloroform",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fosgen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 248,
+    "question": "Indicați proprietățile alcoolului etilic (Ethanolum):",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Este un lichid incolor, volatil, inflamabil, miscibil cu apa în orice proporție",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. La încălzirea cu acid sulfuric concentrat și etanol formează acetat de etil cu miros plăcut de fructe",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Cu iodul în mediu alcalin formează precipitat galben de iodoform",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Este o substanță solidă, cristalizată, insolubilă în apă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Se utilizează ca antiseptic, solvent și dezinfectant",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "B este greșită ca atare: acetatul de etil se formează din etanol și acid acetic, în prezența acidului sulfuric (p. 137)."
+  },
+  {
+    "id": 250,
+    "question": "Menționați substanța cu rol de pro-medicament care, în mediu acid, eliberează formaldehidă cu acțiune antiseptică la nivelul căilor urinare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metenamină (hexametilentetramină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Halotan (Fluorotan)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Glicerol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lactoză monohidrat",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitroglicerină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 260,
+    "question": "Indicați care dintre următoarele reacții este caracteristică aldehidelor:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. cu soluție amoniacală de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. precipitarea cu clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. cu azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. cu clorură de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. cu oxalat de amoniu",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 265,
+    "question": "Metenamina (hexametilentetramina) se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică după hidroliza acidă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul p. 172 descrie explicit iodclorimetria, alcalimetria indirectă după hidroliză acidă și acidimetria."
+  },
+  {
+    "id": 271,
+    "question": "Hexametilentetramina (metenamina) se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Acidimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodclorimetrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Argintometrică Wolhard",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Argintometrică Mohr",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Argintometrică Fajans",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul p. 172–173 descrie explicit acidimetria, iodclorimetria și argentometria Volhard."
+  },
+  {
+    "id": 275,
+    "question": "Indicați valoarea pH-ului unei soluții apoase neutre la 25°C:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. 1",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. 3",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. 5",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. 7",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. 10",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 276,
+    "question": "Indicați prin ce mod se poate determinara aciditatea unei soluții farmaceutice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Titrare cu o soluție standard de hidroxid de sodiu",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Titrare exclusiv cu clorură de sodiu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea densității vaporilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Reacția cu azotat de argint",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Determinarea punctului de topire",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 281,
+    "question": "Gluconatul de calciu se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Acidimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcalimetrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Iodometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 299,
+    "question": "Indicați fragmentul de structură al acidului ascorbic, ce îi conferă proprietăți reducătoare:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Grupării carboxilice",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Sistemului endiolic din structura sa",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Grupării amino",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Atomului de clor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grupării sulfonice",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 300,
+    "question": "Indicați care dintre următoarele substanțe este un aminoacid alifatic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Glicina",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Benzenul",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Naftalina",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Acidul salicilic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fenolul",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 301,
+    "question": "Indicați ce reprezintă punctul de topire al unei substanțe medicamentoase pure:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Un interval foarte larg de temperatură",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Un interval îngust de temperatură",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Independent de puritatea substanței",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Întotdeauna egal cu 100°C",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Identic cu punctul de fierbere",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 317,
+    "question": "Aminoacizii alifatici se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Neutralizare",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Iodometrică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea azotului total (metode Kjeldahl)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Complexonometrică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Permanganatometrică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul p. 200–201 confirmă neutralizarea, Kjeldahl și iodometria pentru aminoacizii cu grupări tio/tiometil."
+  },
+  {
+    "id": 368,
+    "question": "Indicați care dintre următoarele substanțe este un derivat de p-aminofenol:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Paracetamol",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Diclofenac",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Ketoprofen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 369,
+    "question": "Indicați grupările funcționale din structura chimică a paracetamolului:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q369_prompt_1.png"
+    ],
+    "note": "A este singura grupă dintre opțiuni; paracetamolul conține și grupă amidică."
+  },
+  {
+    "id": 370,
+    "question": "Indicați clasa din care face parte acidul acetilsalicilic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Derivaților acizilor aromatici",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminoacizilor alifatici",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Alcoolilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Eterilor",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Glucidelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 435,
+    "question": "Indicați care dintre următoarele substanțe este un anestezic local din grupa esterilor acidului p-aminobenzoic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Clorhidrat de procaină (novocaină)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorhidrat de lidocaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorhidrat de bupivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Clorhidrat de mepivacaină",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Clorhidrat de prilocaină",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 436,
+    "question": "Indicați grupa funcțională prezentă în structura chimică a clorhidratului de procaină (novocaină):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q436_prompt_1.png"
+    ]
+  },
+  {
+    "id": 502,
+    "question": "Indicați care dintre următoarele substanțe este un glucocorticoid:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Ibuprofen",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Diclofenac sodic",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Acetat de hidrocortizon",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Paracetamol",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Naproxen",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 503,
+    "question": "Indicați care este caracteristica structurală specifică hormonilor corticosteroizi:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Structură de tip steroidian, cu nucleu tetraciclic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Structură de tip monozaharidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Structură de tip aminoacid simplu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Structură de tip polipeptidă",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Structură de tip nucleotid",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 2,
+    "question": "Criteriul ce stă la baza clasificării chimice a substanțelor medicamentoase este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Metoda de administrare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Structura chimică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Forma farmaceutică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Culoarea substanței",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Mirosul substanței",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 11,
+    "question": "Căile de obținere a substanţelor medicamentoase noi sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Screening farmacologic",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Modificarea structurii compușilor activi naturali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Studierea metabolismului compușilor",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sinteza analogilor structurali",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Schimbarea culorii comprimatelor",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 12,
+    "question": "Selectați criteriile analizei farmaceutice:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Exactitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Selectivitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Sensibilitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Reproductibilitatea",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Densitatea ambalajului",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 23,
+    "question": "Indicați grupa funcțională pentru care este caracteristică reacția de formare a hidroxamaților de fier sau cupru:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Hidroxilică alcoolică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Esterică",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aldehidică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Eterică",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Hidroxilică fenolică",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 34,
+    "question": "Pentru identificarea grupei aldehidice se utilizează:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Reactivul Nessler",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Clorura de fier (III)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Soluţia amoniacală de nitrat de argint",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Acid clorhidric",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Reactivul Fehling",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 35,
+    "question": "Pentru identificarea grupei carboxilice în structura substanţelor medicamentoase, se utilizează reactivii:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Clorura de bariu",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Alcooli",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Clorură de fier (III)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Sulfat de cupru (II)",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Ninhidrina",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 54,
+    "question": "Indicați grupele funcționale ce condiționează folosirea metodei nitritometrice pentru analiza cantitativă:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Aminică alifatică primară",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Aminică aromatică primară",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Aminică aromatică secundară după hidroliză",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Hidroxilică fenolică după oxidare",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Nitro în ciclul aromatic după reducere",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Manualul (p. 57, 244, 263) confirmă amina aromatică primară și derivații acilați după hidroliză. E este posibil după reducerea nitrogrupei; C este imprecis formulată: nu orice amină secundară este hidrolizabilă. B și E sunt alegerea probabilă."
+  },
+  {
+    "id": 70,
+    "question": "Metoda fotometrică de analiză se bazează pe:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A. Determinarea unghiului de rotaţie a luminii poralizate",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Separarea între două faze",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Determinarea spectrelor de emisie",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Absorbţia selectivă a radiaţiei electromagnetice",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Măsurarea indicelui de refracţie",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 86,
+    "question": "Conținutul de substanță prin metoda refractometrică se calculează în baza formulei:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q86_prompt_1.png"
+    ]
+  },
+  {
+    "id": 108,
+    "question": "Alegeți expresiile matematice corecte pentru legea Bouguer-Lambert-Beer:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q108_prompt_1.png"
+    ],
+    "note": "B și C sunt formele complete ale legii Beer–Lambert; E poate descrie transmitanța dacă k include concentrația. Manualul p. 62 confirmă legea, dar nu prezintă acest set de formule."
+  },
+  {
+    "id": 117,
+    "question": "Indicaţi factorii care determină condiţiile optime de dozare a substanţelor medicamentoase prin metoda spectrometrică în UV- VIS:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Solventul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Valoarea pH-ului",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Lungimea de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Structura chimică a substanţei",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. Punctul de topire al substanței medicamentoase",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 120,
+    "question": "Selectați metodele optice spectrale:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Refractometria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Cromatografia",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Spectrometria UV-Vis",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Polarimetria",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Fotocolorimetria",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": []
+  },
+  {
+    "id": 134,
+    "question": "Pentru legea Bouguer-Lambert-Beer, alegeți expresiile matematice corecte:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q134_prompt_1.png",
+      "images/q134_prompt_2.png"
+    ],
+    "note": "C este valid dacă a reprezintă absorptivitatea în unitățile compatibile cu concentrația c."
+  },
+  {
+    "id": 135,
+    "question": "Factorii ce determină condiţile optime de dozare a substanţelor medicamentoas prin metoda spectometrică UV-VIS sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Temperatura",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Solventul",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. pH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. Lungimea de undă, ce corespunde minimului de absorbţie a luminii",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Structura chimică a substanţelor",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "B, C și E sunt factorii principali oferiți de variante; D este minimul, nu maximul absorbției. Temperatura (A) poate influența spectrul, dar manualul nu precizează setul cerut de grilă."
+  },
+  {
+    "id": 136,
+    "question": "Absorbtivitatea molară depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Lungimea de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "B. Absorbanţa",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei (1 g în 100 ml)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentraţia soluţiei (g/mol în 1 l)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Grosimea stratului soluţiei",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "помечен CM, но правильный ответ один"
+    ],
+    "question_images": [],
+    "note": "A este singurul factor independent dat. B, D și E sunt mărimi folosite la calculul ε = A/(c·l), nu factori independenți; D ar trebui să fie exprimată în mol/L. Grila CM este ambiguă."
+  },
+  {
+    "id": 140,
+    "question": "Valoarea absorbţiei specifice depinde de:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. Grosimea stratului",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. Lungime de undă",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. Concentraţia soluţiei (1g în 100 ml)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "D. Concentraţia soluţiei (g/mol în 1 l)",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "E. Absorbanţă",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "помечен CM, но правильный ответ один"
+    ],
+    "question_images": [],
+    "note": "B este singurul factor independent oferit. A, C și E sunt mărimi din relația de calcul a absorbanței specifice. Grila CM nu distinge între factor fizic și mărime de calcul."
+  },
+  {
+    "id": 256,
+    "question": "Substanța medicamentoasă este:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "A.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "B.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "C.",
+        "correct": true,
+        "image_only": true
+      },
+      {
+        "text": "D.",
+        "correct": false,
+        "image_only": true
+      },
+      {
+        "text": "E.",
+        "correct": false,
+        "image_only": true
+      }
+    ],
+    "source_page": null,
+    "warnings": [
+      "текст вопроса и варианты находятся только на картинке (question_images); формулировка вопроса набрана вручную по картинке"
+    ],
+    "question_images": [
+      "images/q256_prompt_1.png"
+    ]
+  },
+  {
+    "id": 376,
+    "question": "Substituienţii de gradul II sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "A. – OH",
+        "correct": false,
+        "image_only": false
+      },
+      {
+        "text": "B. – HC=NН",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "C. – COOH",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "D. – НC=O",
+        "correct": true,
+        "image_only": false
+      },
+      {
+        "text": "E. – NH2",
+        "correct": false,
+        "image_only": false
+      }
+    ],
+    "source_page": null,
+    "warnings": [],
+    "question_images": [],
+    "note": "Substituenți de gradul II: B, C, D (orientanți meta în convenția didactică); manualul p. 243–244 discută substituenții aromatici, dar nu enumeră explicit toate cele cinci opțiuni."
+  },
+  {
+    "id": 280,
+    "question": "Lactatul de calciu se dozează prin metoda:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Complexonometrică (titrare cu EDTA / Trilon B).",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Complexonometrică (titrare cu EDTA / Trilon B).",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 309,
+    "question": "Gruparea aminică alifatică primară conferă aminoacizilor proprietăți chimice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Bazice – gruparea aminică acceptă protoni.",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Bazice – gruparea aminică acceptă protoni.",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 310,
+    "question": "Gruparea carboxilică conferă aminoacizilor proprietăți chimice:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Acide – gruparea carboxilică poate ceda protoni.",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Acide – gruparea carboxilică poate ceda protoni.",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 316,
+    "question": "Derivaţii aminoacizilor alifatici sunt:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Metionină, acid glutamic, acetilcisteină (exemplele din PDF 4, întrebarea 27).",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Metionină, acid glutamic, acetilcisteină (exemplele din PDF 4, întrebarea 27).",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 321,
+    "question": "Acidul glutamic se dozează prin metodele:",
+    "type": "multi_select",
+    "options": [
+      {
+        "text": "Kjeldahl (azot total), neutralizare și metoda formolică Sierens (PDF 4, întrebarea 35).",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Kjeldahl (azot total), neutralizare și metoda formolică Sierens (PDF 4, întrebarea 35).",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 483,
+    "question": "Indicați care dintre următoarele substanțe medicamentoase aparține grupei antiinflamatoarelor nesteroidiene:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Exemple: ibuprofen, diclofenac, naproxen, acid acetilsalicilic. Fără variante nu se poate selecta un singur răspuns.",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Exemple: ibuprofen, diclofenac, naproxen, acid acetilsalicilic. Fără variante nu se poate selecta un singur răspuns.",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 484,
+    "question": "Indicați mecanismul farmacologic al antiinflamatoarelor nesteroidiene (AINS):",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Inhibarea ciclooxigenazelor COX-1 și/sau COX-2, cu reducerea sintezei prostaglandinelor; aspirina inhibă ireversibil COX.",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Inhibarea ciclooxigenazelor COX-1 și/sau COX-2, cu reducerea sintezei prostaglandinelor; aspirina inhibă ireversibil COX.",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  },
+  {
+    "id": 485,
+    "question": "Indicați prin ce se caracterizează Acidul acetilsalicilic:",
+    "type": "single_select",
+    "options": [
+      {
+        "text": "Derivat salicilic, AINS; conține grupări carboxilică și esterică. Acțiuni analgezică, antipiretică, antiinflamatoare și antiagregantă plachetară (inhibare ireversibilă COX-1 plachetară). Fără variante, nu se poate stabili ce caracteristică este solicitată.",
+        "correct": true,
+        "image_only": false
+      }
+    ],
+    "answer": "Derivat salicilic, AINS; conține grupări carboxilică și esterică. Acțiuni analgezică, antipiretică, antiinflamatoare și antiagregantă plachetară (inhibare ireversibilă COX-1 plachetară). Fără variante, nu se poate stabili ce caracteristică este solicitată.",
+    "source_page": null,
+    "warnings": [
+      "в источнике нет вариантов ответа; правильный ответ дан текстом в поле answer"
+    ],
+    "question_images": []
+  }
+]

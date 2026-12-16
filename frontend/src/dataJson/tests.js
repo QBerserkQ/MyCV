@@ -120,6 +120,12 @@ export const tests = [
         description: "Partea Generală și Substanțe Medicamentoase Anorganice",
     },
     {
+        id: "9D",
+        category: "Chimie Farmaceutică I",
+        title: "Chimie Farmaceutică I - 9",
+        description: "Partea Generală și Substanțe Medicamentoase Anorganice",
+    },
+    {
         id: "1E",
         category: "BiochimieExamen",
         title: "Biochimie I - 1E",
